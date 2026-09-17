@@ -28,7 +28,7 @@ Statuts :
                       largeur -15 pts en 8 sem.
   LEADER              top 3 actuel
 
-/!\ Seuils = choix de conception, NON calibrés (pas de backtest). Univers non
+Attention : seuils = choix de conception, NON calibrés (pas de backtest). Univers non
 point-in-time (survivants seulement). Travail d'analyse, pas un conseil.
 """
 
