@@ -15,13 +15,13 @@ Largeur du marché : **59 %** des titres au-dessus de leur MM50.
 |---:|---:|---|---:|---:|---:|---:|---|
 | 1 | 3 ▲ | Santé | +7,0 % | 63 % | +23 pts | 17 % | LEADER |
 | 2 | 7 ▲ | Conso. de base | +5,3 % | 84 % | +75 pts | 13 % | **ROTATION ENTRANTE** |
-| 3 | 11 ▲ | Services publics | +4,8 % | 80 % | +73 pts | 10 % | À SURVEILLER |
+| 3 | 11 ▲ | Services publics | +4,9 % | 80 % | +73 pts | 10 % | À SURVEILLER |
 | 4 | 9 ▲ | Conso. discrétionnaire | +4,0 % | 70 % | +56 pts | 7 % | **ROTATION ENTRANTE** |
 | 5 | 10 ▲ | Immobilier | +1,0 % | 84 % | +82 pts | 5 % |  |
-| 6 | 5 ▼ | Communication | +0,5 % | 67 % | +49 pts | 7 % |  |
+| 6 | 5 ▼ | Communication | +0,3 % | 67 % | +49 pts | 7 % |  |
 | 7 | 8 ▲ | Industrie | −0,5 % | 58 % | +31 pts | 4 % |  |
 | 8 | 4 ▼ | Finance | −0,7 % | 64 % | +56 pts | 8 % |  |
-| 9 | 2 ▼ | Énergie | −2,9 % | 17 % | −11 pts | 0 % |  |
+| 9 | 2 ▼ | Énergie | −2,8 % | 17 % | −11 pts | 0 % |  |
 | 10 | 6 ▼ | Matériaux | −5,2 % | 61 % | +51 pts | 7 % |  |
 | 11 | 1 ▼ | Technologie | −8,6 % | 28 % | −41 pts | 4 % | **LEADER ESSOUFFLÉ** |
 
@@ -435,7 +435,7 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | CPNG | Coupang | +1,2 pts | 61 → 19 ▲ | ✓ | · | −42 % |
 | TPR | Tapestry, Inc. | +1,1 pts | 62 → 20 ▲ | ✓ | · | −22 % |
 | BYD | Boyd Gaming | +0,8 pts | 63 → 34 ▲ | ✓ | · | −13 % |
-| NKE | Nike, Inc. | +0,2 pts | 64 → 82 | ✓ | · | −43 % |
+| NKE | Nike, Inc. | +0,1 pts | 64 → 82 | ✓ | · | −43 % |
 | MTN | Vail Resorts | +0,1 pts | 65 → 96 ▼ | · | · | −11 % |
 | AMZN | Amazon | +0,0 pts | 66 → 83 | · | · | −11 % |
 | QSR | Restaurant Brands International | +0,0 pts | 67 → 71 | ✓ | · | −5 % |
@@ -457,7 +457,7 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | WYNN | Wynn Resorts | −5,3 pts | 83 → 8 ▲ | ✓ | · | −32 % |
 | MAT | Mattel | −5,5 pts | 84 → 98 | · | · | −37 % |
 | YETI | Yeti Holdings | −5,7 pts | 85 → 106 | · | · | −27 % |
-| HRB | H&R Block | −7,2 pts | 86 → 90 | ✓ | ✓ | −15 % |
+| HRB | H&R Block | −7,3 pts | 86 → 90 | ✓ | ✓ | −15 % |
 | WSM | Williams-Sonoma, Inc. | −7,7 pts | 87 → 111 ▼ | · | · | −21 % |
 | F | Ford Motor Company | −7,8 pts | 88 → 61 ▲ | ✓ | · | −28 % |
 | LVS | Las Vegas Sands | −7,8 pts | 89 → 24 ▲ | ✓ | · | −39 % |
@@ -868,16 +868,16 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | EEFT | Euronet Worldwide | +4,1 pts | 51 → 5 ▲ | ✓ | · | −14 % |
 | CHYM | Chime Financial | +3,9 pts | 52 → 6 ▲ | ✓ | ✓ | −3 % |
 | EVR | Evercore | +3,8 pts | 53 → 88 ▼ | ✓ | · | −22 % |
-| AMG | Affiliated Managers Group | +3,8 pts | 54 → 128 ▼ | · | · | −7 % |
-| OZK | Bank OZK | +3,3 pts | 55 → 110 ▼ | ✓ | ✓ | −6 % |
+| AMG | Affiliated Managers Group | +3,8 pts | 54 → 127 ▼ | · | · | −7 % |
+| OZK | Bank OZK | +3,3 pts | 55 → 109 ▼ | ✓ | ✓ | −6 % |
 | L | Loews Corporation | +2,8 pts | 56 → 84 | ✓ | · | −7 % |
 | HIG | Hartford (The) | +2,7 pts | 57 → 42 | ✓ | · | −4 % |
 | BLK | BlackRock | +2,4 pts | 58 → 87 | ✓ | ✓ | −5 % |
-| FCNCA | First Citizens BancShares | +2,3 pts | 59 → 138 ▼ | · | · | −9 % |
+| FCNCA | First Citizens BancShares | +2,3 pts | 59 → 137 ▼ | · | · | −9 % |
 | VOYA | Voya Financial | +2,2 pts | 60 → 58 | ✓ | ✓ | −3 % |
 | PFG | Principal Financial Group | +2,0 pts | 61 → 99 ▼ | · | · | −6 % |
 | CNA | CNA Financial | +1,8 pts | 62 → 75 | ✓ | ✓ | −10 % |
-| FRHC | Freedom Holding | +1,6 pts | 63 → 123 ▼ | · | · | −10 % |
+| FRHC | Freedom Holding | +1,6 pts | 63 → 122 ▼ | · | · | −10 % |
 | AON | Aon plc | +1,1 pts | 64 → 22 ▲ | ✓ | · | −8 % |
 | BEN | Franklin Templeton Investments | +1,0 pts | 65 → 34 ▲ | ✓ | ✓ | −6 % |
 | AGO | Assured Guaranty | +0,9 pts | 66 → 32 ▲ | ✓ | · | −18 % |
@@ -885,90 +885,90 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | PB | Prosperity Bancshares | +0,6 pts | 68 → 92 | ✓ | ✓ | −5 % |
 | WTFC | Wintrust Financial | +0,4 pts | 69 → 93 | ✓ | · | −10 % |
 | ORI | Old Republic International | +0,2 pts | 70 → 28 ▲ | ✓ | · | −7 % |
-| COLB | Columbia Banking System | −0,1 pts | 71 → 122 ▼ | · | · | −11 % |
+| COLB | Columbia Banking System | −0,1 pts | 71 → 121 ▼ | · | · | −11 % |
 | FNF | Fidelity National Financial | −0,4 pts | 72 → 9 ▲ | ✓ | · | −18 % |
 | ARES | Ares Management | −0,5 pts | 73 → 24 ▲ | ✓ | ✓ | −20 % |
 | WFC | Wells Fargo | −0,5 pts | 74 → 103 | · | · | −13 % |
-| SSB | SouthState Corporation | −0,5 pts | 75 → 108 ▼ | ✓ | ✓ | −7 % |
+| SSB | SouthState Corporation | −0,5 pts | 75 → 107 ▼ | ✓ | ✓ | −7 % |
 | LNC | Lincoln Financial | −0,6 pts | 76 → 78 | ✓ | ✓ | −11 % |
 | PNFP | Pinnacle Financial Partners | −0,6 pts | 77 → 101 | ✓ | ✓ | −9 % |
 | TFC | Truist Financial | −0,9 pts | 78 → 83 | ✓ | · | −9 % |
-| EWBC | East West Bancorp | −0,9 pts | 79 → 124 ▼ | · | · | −8 % |
+| EWBC | East West Bancorp | −0,9 pts | 79 → 123 ▼ | · | · | −8 % |
 | PYPL | PayPal | −1,7 pts | 80 → 60 | ✓ | ✓ | −5 % |
 | TROW | T. Rowe Price | −1,7 pts | 81 → 76 | ✓ | ✓ | −11 % |
 | XP | XP Inc. | −2,2 pts | 82 → 54 | · | · | −48 % |
 | USB | U.S. Bancorp | −2,3 pts | 83 → 97 | ✓ | ✓ | −9 % |
-| FITB | Fifth Third Bancorp | −2,3 pts | 84 → 114 | · | · | −12 % |
+| FITB | Fifth Third Bancorp | −2,3 pts | 84 → 113 | · | · | −12 % |
 | MCO | Moody's Corporation | −2,5 pts | 85 → 77 | ✓ | ✓ | −9 % |
-| FNB | FNB Corporation | −2,6 pts | 86 → 125 ▼ | · | · | −10 % |
+| FNB | FNB Corporation | −2,7 pts | 86 → 124 ▼ | · | · | −10 % |
 | SEIC | SEI Investments Company | −3,0 pts | 87 → 81 | · | · | −6 % |
 | AXP | American Express | −3,2 pts | 88 → 96 | ✓ | · | −17 % |
 | OMF | OneMain Financial | −3,3 pts | 89 → 71 | ✓ | ✓ | −12 % |
 | RJF | Raymond James Financial | −3,8 pts | 90 → 59 ▲ | ✓ | ✓ | −9 % |
-| KEY | Keycorp | −3,9 pts | 91 → 119 | · | · | −14 % |
+| KEY | Keycorp | −3,9 pts | 91 → 118 | · | · | −14 % |
 | XYZ | Block, Inc. | −4,1 pts | 92 → 70 | · | · | −12 % |
-| WEX | WEX Inc. | −4,3 pts | 93 → 109 | ✓ | ✓ | −9 % |
+| WEX | WEX Inc. | −4,3 pts | 93 → 108 | ✓ | ✓ | −9 % |
 | TPG | TPG Inc. | −4,5 pts | 94 → 23 ▲ | ✓ | ✓ | −27 % |
-| CBSH | Commerce Bancshares | −4,6 pts | 95 → 106 | · | · | −10 % |
-| ZION | Zions Bancorporation | −4,7 pts | 96 → 117 | · | · | −13 % |
-| RF | Regions Financial Corporation | −5,1 pts | 97 → 102 | ✓ | · | −12 % |
-| FHN | First Horizon Corporation | −5,1 pts | 98 → 115 | · | · | −13 % |
-| APO | Apollo Global Management | −5,1 pts | 99 → 31 ▲ | ✓ | · | −18 % |
-| BNY | BNY Mellon | −5,4 pts | 100 → 89 | ✓ | ✓ | −9 % |
-| ALLY | Ally Financial | −5,7 pts | 101 → 86 | ✓ | · | −17 % |
-| PNC | PNC Financial Services | −5,7 pts | 102 → 113 | · | · | −13 % |
-| RITM | Rithm Capital | −5,7 pts | 103 → 116 | ✓ | · | −19 % |
-| LAZ | Lazard | −6,4 pts | 104 → 82 | ✓ | · | −30 % |
-| JPM | JPMorgan Chase | −6,5 pts | 105 → 129 | · | · | −11 % |
-| BOKF | BOK Financial Corporation | −6,7 pts | 106 → 118 | · | · | −13 % |
-| FAF | First American Financial Corpora | −6,7 pts | 107 → 61 ▲ | ✓ | · | −15 % |
-| UNM | Unum | −6,7 pts | 108 → 142 ▼ | · | · | −14 % |
-| FHB | First Hawaiian, Inc. | −6,8 pts | 109 → 141 ▼ | · | · | −22 % |
-| AMP | Ameriprise Financial | −6,8 pts | 110 → 62 ▲ | ✓ | ✓ | −11 % |
-| NTRS | Northern Trust | −6,9 pts | 111 → 104 | · | · | −11 % |
-| MTB | M&T Bank | −7,2 pts | 112 → 105 | · | · | −14 % |
-| WAL | Western Alliance Bancorporation | −7,4 pts | 113 → 133 | · | · | −24 % |
-| CFR | Frost Bank | −7,5 pts | 114 → 139 | · | · | −13 % |
-| TFSL | Third Federal S&L | −7,5 pts | 115 → 130 | · | · | −13 % |
-| GL | Globe Life | −7,9 pts | 116 → 98 | · | · | −15 % |
-| CFG | Citizens Financial Group | −8,2 pts | 117 → 120 | · | · | −16 % |
-| HBAN | Huntington Bancshares | −8,4 pts | 118 → 126 | · | · | −20 % |
-| MTG | MGIC Investment Corporation | −8,7 pts | 119 → 107 | · | · | −12 % |
-| IVZ | Invesco | −9,0 pts | 120 → 80 ▲ | ✓ | ✓ | −12 % |
-| KKR | KKR & Co. Inc. | −9,1 pts | 121 → 72 ▲ | ✓ | · | −32 % |
-| BPOP | Popular, Inc. | −9,6 pts | 122 → 135 | · | · | −16 % |
-| SYF | Synchrony Financial | −9,7 pts | 123 → 140 | · | · | −20 % |
-| VIRT | Virtu Financial | −10,1 pts | 124 → 69 ▲ | ✓ | ✓ | −15 % |
-| C | Citigroup | −10,6 pts | 125 → 136 | · | · | −20 % |
-| SCHW | Charles Schwab Corporation | −11,3 pts | 126 → 48 ▲ | ✓ | · | −17 % |
-| BX | Blackstone Inc. | −11,6 pts | 127 → 55 ▲ | ✓ | · | −22 % |
-| SF | Stifel | −11,9 pts | 128 → 73 ▲ | · | · | −21 % |
-| STT | State Street Corporation | −12,1 pts | 129 → 131 | · | · | −15 % |
-| COF | Capital One | −12,1 pts | 130 → 144 | · | · | −27 % |
-| NU | Nubank | −12,5 pts | 131 → 33 ▲ | · | · | −31 % |
-| CACC | Credit Acceptance | −13,5 pts | 132 → 143 | · | · | −24 % |
-| CG | Carlyle Group (The) | −13,8 pts | 133 → 57 ▲ | ✓ | · | −37 % |
-| HLNE | Hamilton Lane | −14,0 pts | 134 → 53 ▲ | ✓ | · | −42 % |
-| OWL | Blue Owl Capital | −16,4 pts | 135 → 100 ▲ | ✓ | · | −39 % |
-| NLY | Annaly Capital Management | −16,5 pts | 136 → 112 | · | · | −22 % |
-| UWMC | United Wholesale Mortgage | −16,8 pts | 137 → 148 | · | · | −79 % |
-| IBKR | Interactive Brokers | −16,9 pts | 138 → 137 | · | · | −20 % |
-| MS | Morgan Stanley | −17,3 pts | 139 → 145 | · | · | −24 % |
-| AGNC | AGNC Investment | −17,3 pts | 140 → 127 | · | · | −23 % |
-| BAC | Bank of America | −18,3 pts | 141 → 121 | · | · | −24 % |
-| BHF | Brighthouse Financial | −18,6 pts | 142 → 132 | · | · | −38 % |
-| GS | Goldman Sachs | −19,1 pts | 143 → 146 | · | · | −29 % |
-| LPLA | LPL Financial | −20,1 pts | 144 → 63 ▲ | · | · | −29 % |
-| JEF | Jefferies Financial Group | −20,3 pts | 145 → 147 | · | · | −37 % |
-| STWD | Starwood Property Trust | −22,5 pts | 146 → 134 | · | · | −33 % |
-| FIGR | Figure Technology Solutions | −25,6 pts | 147 → 14 ▲ | ✓ | · | −64 % |
-| SOFI | SoFi | −26,6 pts | 148 → 149 | · | · | −55 % |
-| FIS | Fidelity National Information Se | −27,4 pts | 149 → 150 | · | · | −57 % |
-| SLM | Sallie Mae | −32,7 pts | 150 → 111 ▲ | · | · | −43 % |
-| HOOD | Robinhood Markets | −35,0 pts | 151 → 151 | · | · | −50 % |
-| BLSH | Bullish | −37,4 pts | 152 → 152 | · | · | −59 % |
-| COIN | Coinbase | −38,7 pts | 153 → 153 | · | · | −61 % |
-| GLXY | Galaxy Digital | −50,1 pts | 154 → 154 | · | · | −66 % |
+| ZION | Zions Bancorporation | −4,7 pts | 95 → 116 | · | · | −13 % |
+| RF | Regions Financial Corporation | −5,1 pts | 96 → 102 | ✓ | · | −12 % |
+| FHN | First Horizon Corporation | −5,1 pts | 97 → 114 | · | · | −13 % |
+| APO | Apollo Global Management | −5,1 pts | 98 → 31 ▲ | ✓ | · | −18 % |
+| BNY | BNY Mellon | −5,4 pts | 99 → 89 | ✓ | ✓ | −9 % |
+| ALLY | Ally Financial | −5,7 pts | 100 → 86 | ✓ | · | −17 % |
+| PNC | PNC Financial Services | −5,7 pts | 101 → 112 | · | · | −13 % |
+| RITM | Rithm Capital | −5,7 pts | 102 → 115 | ✓ | · | −19 % |
+| LAZ | Lazard | −6,4 pts | 103 → 82 | ✓ | · | −30 % |
+| JPM | JPMorgan Chase | −6,5 pts | 104 → 128 | · | · | −11 % |
+| BOKF | BOK Financial Corporation | −6,7 pts | 105 → 117 | · | · | −13 % |
+| FAF | First American Financial Corpora | −6,7 pts | 106 → 61 ▲ | ✓ | · | −15 % |
+| UNM | Unum | −6,7 pts | 107 → 141 ▼ | · | · | −14 % |
+| FHB | First Hawaiian, Inc. | −6,8 pts | 108 → 140 ▼ | · | · | −22 % |
+| AMP | Ameriprise Financial | −6,8 pts | 109 → 62 ▲ | ✓ | ✓ | −11 % |
+| NTRS | Northern Trust | −6,9 pts | 110 → 104 | · | · | −11 % |
+| MTB | M&T Bank | −7,2 pts | 111 → 105 | · | · | −14 % |
+| WAL | Western Alliance Bancorporation | −7,4 pts | 112 → 132 | · | · | −24 % |
+| CFR | Frost Bank | −7,5 pts | 113 → 138 | · | · | −13 % |
+| TFSL | Third Federal S&L | −7,5 pts | 114 → 129 | · | · | −13 % |
+| GL | Globe Life | −7,9 pts | 115 → 98 | · | · | −15 % |
+| CFG | Citizens Financial Group | −8,2 pts | 116 → 119 | · | · | −16 % |
+| HBAN | Huntington Bancshares | −8,4 pts | 117 → 125 | · | · | −20 % |
+| MTG | MGIC Investment Corporation | −8,7 pts | 118 → 106 | · | · | −12 % |
+| IVZ | Invesco | −9,0 pts | 119 → 80 ▲ | ✓ | ✓ | −12 % |
+| KKR | KKR & Co. Inc. | −9,1 pts | 120 → 72 ▲ | ✓ | · | −32 % |
+| BPOP | Popular, Inc. | −9,6 pts | 121 → 134 | · | · | −16 % |
+| SYF | Synchrony Financial | −9,7 pts | 122 → 139 | · | · | −20 % |
+| VIRT | Virtu Financial | −10,1 pts | 123 → 69 ▲ | ✓ | ✓ | −15 % |
+| C | Citigroup | −10,6 pts | 124 → 135 | · | · | −20 % |
+| SCHW | Charles Schwab Corporation | −11,3 pts | 125 → 48 ▲ | ✓ | · | −17 % |
+| BX | Blackstone Inc. | −11,6 pts | 126 → 55 ▲ | ✓ | · | −22 % |
+| SF | Stifel | −11,9 pts | 127 → 73 ▲ | · | · | −21 % |
+| STT | State Street Corporation | −12,1 pts | 128 → 130 | · | · | −15 % |
+| COF | Capital One | −12,1 pts | 129 → 143 | · | · | −27 % |
+| NU | Nubank | −12,5 pts | 130 → 33 ▲ | · | · | −31 % |
+| CACC | Credit Acceptance | −13,5 pts | 131 → 142 | · | · | −24 % |
+| CG | Carlyle Group (The) | −13,8 pts | 132 → 57 ▲ | ✓ | · | −37 % |
+| HLNE | Hamilton Lane | −14,0 pts | 133 → 53 ▲ | ✓ | · | −42 % |
+| OWL | Blue Owl Capital | −16,4 pts | 134 → 100 ▲ | ✓ | · | −39 % |
+| NLY | Annaly Capital Management | −16,5 pts | 135 → 111 | · | · | −22 % |
+| UWMC | United Wholesale Mortgage | −16,8 pts | 136 → 147 | · | · | −79 % |
+| IBKR | Interactive Brokers | −16,9 pts | 137 → 136 | · | · | −20 % |
+| MS | Morgan Stanley | −17,3 pts | 138 → 144 | · | · | −24 % |
+| AGNC | AGNC Investment | −17,3 pts | 139 → 126 | · | · | −23 % |
+| BAC | Bank of America | −18,3 pts | 140 → 120 | · | · | −24 % |
+| BHF | Brighthouse Financial | −18,6 pts | 141 → 131 | · | · | −38 % |
+| GS | Goldman Sachs | −19,1 pts | 142 → 145 | · | · | −29 % |
+| LPLA | LPL Financial | −20,1 pts | 143 → 63 ▲ | · | · | −29 % |
+| JEF | Jefferies Financial Group | −20,3 pts | 144 → 146 | · | · | −37 % |
+| STWD | Starwood Property Trust | −22,5 pts | 145 → 133 | · | · | −33 % |
+| FIGR | Figure Technology Solutions | −25,6 pts | 146 → 14 ▲ | ✓ | · | −64 % |
+| SOFI | SoFi | −26,6 pts | 147 → 148 | · | · | −55 % |
+| FIS | Fidelity National Information Se | −27,4 pts | 148 → 149 | · | · | −57 % |
+| SLM | Sallie Mae | −32,7 pts | 149 → 110 ▲ | · | · | −43 % |
+| HOOD | Robinhood Markets | −35,0 pts | 150 → 150 | · | · | −50 % |
+| BLSH | Bullish | −37,4 pts | 151 → 151 | · | · | −59 % |
+| COIN | Coinbase | −38,7 pts | 152 → 152 | · | · | −61 % |
+| GLXY | Galaxy Digital | −50,1 pts | 153 → 153 | · | · | −66 % |
+| CBSH | Commerce Bancshares | — pts | — → — | · | · | — % |
 
 </details>
 
@@ -1034,7 +1034,7 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | CCK | Crown Holdings | +7,9 pts | 12 → 15 | ✓ | ✓ | +0 % |
 | GPK | Graphic Packaging | +7,6 pts | 13 → 1 ▲ | ✓ | · | −24 % |
 | BALL | Ball Corporation | +7,4 pts | 14 → 21 | ✓ | ✓ | −1 % |
-| APD | Air Products | +7,2 pts | 15 → 26 ▼ | ✓ | ✓ | +0 % |
+| APD | Air Products | +7,1 pts | 15 → 26 ▼ | ✓ | ✓ | +0 % |
 | SMG | Scotts Miracle-Gro Company | +6,9 pts | 16 → 16 | ✓ | · | −12 % |
 | SHW | Sherwin-Williams | +6,8 pts | 17 → 7 | ✓ | ✓ | −2 % |
 | CE | Celanese | +6,7 pts | 18 → 35 ▼ | · | · | −33 % |
@@ -1098,13 +1098,13 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | APP | AppLovin | +32,0 pts | 11 → 1 | ✓ | · | −46 % |
 | SAIL | SailPoint | +31,5 pts | 12 → 21 | ✓ | ✓ | +0 % |
 | BILL | Bill.com | +30,7 pts | 13 → 3 | ✓ | ✓ | −6 % |
-| CDW | CDW | +29,6 pts | 14 → 13 | ✓ | ✓ | +0 % |
+| CDW | CDW | +29,5 pts | 14 → 13 | ✓ | ✓ | +0 % |
 | PCOR | Procore | +27,3 pts | 15 → 6 | ✓ | ✓ | −3 % |
 | S | SentinelOne | +25,7 pts | 16 → 36 | ✓ | ✓ | −4 % |
 | TYL | Tyler Technologies | +22,2 pts | 17 → 10 | ✓ | ✓ | −10 % |
 | PCTY | Paylocity | +21,5 pts | 18 → 17 | ✓ | ✓ | −2 % |
 | BSY | Bentley Systems | +20,1 pts | 19 → 14 | ✓ | ✓ | −4 % |
-| RBRK | Rubrik | +19,9 pts | 20 → 89 ▼ | · | · | −17 % |
+| RBRK | Rubrik | +19,8 pts | 20 → 89 ▼ | · | · | −17 % |
 | MANH | Manhattan Associates | +19,8 pts | 21 → 20 | ✓ | ✓ | −3 % |
 | CRWD | CrowdStrike | +17,2 pts | 22 → 99 ▼ | · | · | −22 % |
 | AAPL | Apple Inc. | +16,9 pts | 23 → 25 | ✓ | ✓ | +0 % |
@@ -1209,7 +1209,7 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | FN | Fabrinet | −27,3 pts | 122 → 86 ▲ | · | · | −59 % |
 | MKSI | MKS Instruments | −27,7 pts | 123 → 75 ▲ | · | · | −57 % |
 | AUR | Aurora Innovation | −27,8 pts | 124 → 113 | · | · | −52 % |
-| SITM | SiTime | −28,3 pts | 125 → 94 ▲ | · | · | −54 % |
+| SITM | SiTime | −28,4 pts | 125 → 94 ▲ | · | · | −54 % |
 | SMTC | Semtech | −28,4 pts | 126 → 142 | · | · | −51 % |
 | GLW | Corning Inc. | −28,5 pts | 127 → 108 | · | · | −59 % |
 | MU | Micron Technology | −28,6 pts | 128 → 143 | · | · | −47 % |
@@ -1253,4 +1253,4 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 - **Un secteur en rotation n'est pas un achat.** C'est un endroit où chercher : croiser avec les screeners et setups du marché.
 
 ---
-*Dernière séance : 27/11/2026. Généré le 28/11/2026 02:38 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
+*Dernière séance : 27/11/2026. Généré le 30/11/2026 09:12 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
