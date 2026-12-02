@@ -1,7 +1,7 @@
 """
 rotation_fr.py - Rotation sectorielle FR (Euronext Paris + Growth, industries ICB)
 ============================================================
-Lancé chaque soir (GitHub Actions, 22 h Paris) ; lecture hebdomadaire.
+Lancé chaque soir (GitHub Actions) ; lecture hebdomadaire.
 Usage local : python rotation_fr.py
 
 Question : quel secteur est en train de MONTER dans le classement, et quel leader
@@ -10,6 +10,7 @@ s'essouffle ? Pas « qui est premier » : le premier a déjà tourné.
 Input  : universe_fr.csv    colonnes ticker (Yahoo), name, sector
 Output : rotation_fr.md     rapport lisible (s'affiche tel quel sur GitHub)
          history_fr.csv     historique hebdo par secteur (reconstruit à chaque run)
+         journal_fr.csv     signaux détectés, ajoutés au fil de l'eau, jamais réécrits
          alert_fr.txt       créé UNIQUEMENT si un signal apparaît ce soir
                              (indicateur interne, sans notification)
 
@@ -49,10 +50,13 @@ TITLE          = "Euronext Paris + Growth, industries ICB"
 UNIVERSE_CSV   = os.path.join(ROOT, "universe_fr.csv")
 REPORT_MD      = os.path.join(ROOT, "rotation_fr.md")
 HISTORY_CSV    = os.path.join(ROOT, "history_fr.csv")
+JOURNAL_CSV    = os.path.join(ROOT, "journal_fr.csv")
 ALERT_TXT      = os.path.join(ROOT, "alert_fr.txt")
 
 CURRENCY       = "€"
 MIN_TURNOVER   = 300_000   # échanges quotidiens médians (60 séances), en €
+MARKET_TZ      = "Europe/Paris"
+SESSION_READY  = (18, 0)   # clôture 17 h 35 + marge : avant, la séance du jour est ignorée
 MIN_PER_SECTOR = 5          # un secteur de moins de titres liquides est ignoré
 
 SECTOR_FR = {
@@ -78,6 +82,7 @@ BREADTH_DELTA   = 15.0     # points de % de titres > MM50
 PERSIST         = (3, 4)   # 3 semaines sur 4
 MAX_WEEKLY_MOVE = 0.5      # rendement hebdo écrêté à ±50 % (données aberrantes)
 MAX_STALE_DAYS  = 5        # garde : refus d'imprimer si les cours sont périmés
+MIN_SESSION     = 0.5      # garde : part des titres liquides cotés pour garder une séance
 MIN_COVERAGE    = 0.80     # garde : au moins 80 % des tickers téléchargés
 
 STATUS_IN    = "ROTATION ENTRANTE"
@@ -145,14 +150,28 @@ def download_prices(tickers, chunk=150, passes=3):
     return px["Close"], px["Volume"]
 
 
+def drop_open_session(close, volume, now=None):
+    """Retire la séance du jour tant que le marché n'est pas clos : Yahoo y sert le cours
+    en direct, qui serait pris pour une clôture."""
+    now = now if now is not None else pd.Timestamp.now(tz=MARKET_TZ)
+    today = now.tz_localize(None).normalize()
+    if (now.hour, now.minute) < SESSION_READY and close.index.max() >= today:
+        print(f"Séance du {today:%d/%m} en cours : ignorée")
+        keep = close.index < today
+        close, volume = close[keep], volume[keep]
+    return close, volume
+
+
 # ======================
 # CALCUL
 # ======================
-def compute_history(close, sectors):
+def compute_history(close, sectors, liquid):
     """close : cours quotidiens (dates x tickers). sectors : Series ticker → secteur.
+    liquid : booléens (dates x tickers), liquidité connue à chaque date.
     Retourne un DataFrame long, une ligne par (semaine, secteur)."""
     sectors = sectors[sectors.index.isin(close.columns)]
     close = close[sectors.index]
+    liquid = liquid.reindex(index=close.index, columns=close.columns, fill_value=False)
 
     # --- Hebdo : clôture du dernier jour de cotation de la semaine ---
     last = close.index.max()
@@ -163,17 +182,19 @@ def compute_history(close, sectors):
         return out
 
     wk = _weekly(close, "last")
+    wk_liq = _weekly(liquid.astype(float), "last") == 1
     wret = wk.pct_change(fill_method=None).clip(-MAX_WEEKLY_MOVE, MAX_WEEKLY_MOVE)
+    wret = wret.where(wk_liq.shift(1, fill_value=False))   # composition connue en début de semaine
 
     # --- Largeur : % > MM50 (quotidien, relevé en fin de semaine) ---
     ma50 = close.rolling(50, min_periods=40).mean()
     above50 = (close > ma50).astype(float).where(close.notna() & ma50.notna())
-    wk_above = _weekly(above50, "last")
+    wk_above = _weekly(above50.astype(float).where(liquid), "last")
 
     # --- Plus hauts 52 sem. atteints dans la semaine (affiché, non filtrant) ---
     hi252 = close.rolling(252, min_periods=200).max()
     at_high = (close >= hi252).astype(float).where(hi252.notna() & close.notna())
-    wk_high = _weekly(at_high, "max")
+    wk_high = _weekly(at_high.astype(float).where(liquid), "max")
 
     univ_ret = wret.mean(axis=1)
     univ_idx = (1 + univ_ret.fillna(0)).cumprod()
@@ -183,13 +204,15 @@ def compute_history(close, sectors):
     for sec, tks in sectors.groupby(sectors).groups.items():
         tks = list(tks)
         idx = (1 + wret[tks].mean(axis=1).fillna(0)).cumprod()
-        rs = idx / univ_idx
+        n_liq = (wk[tks].notna() & wk_liq[tks]).sum(axis=1)
+        rs = (idx / univ_idx).where(univ_ret.notna())
+        mom = (rs / rs.shift(MOM_WEEKS) - 1).where(n_liq >= MIN_PER_SECTOR)   # trop peu de titres : pas classé
         frames.append(pd.DataFrame({
             "week": wk.index,
             "sector": sec,
-            "n": wk[tks].notna().sum(axis=1).values,
+            "n": n_liq.values,
             "rs": rs.values,
-            "rs_mom13": (rs / rs.shift(MOM_WEEKS) - 1).values * 100,
+            "rs_mom13": mom.values * 100,
             "rs_above_ma26": (rs > rs.rolling(RS_MA_WEEKS).mean()).values,
             "breadth": (wk_above[tks].mean(axis=1) * 100).values,
             "pct_52w_high": (wk_high[tks].mean(axis=1) * 100).values,
@@ -410,11 +433,20 @@ def main():
     close, volume = download_prices(tickers)
     if close.empty:
         sys.exit("ÉCHEC : aucun cours téléchargé (Yahoo inaccessible ou limite de débit).")
+    close, volume = drop_open_session(close, volume)
     # Jours fantômes : Yahoo sert parfois une ligne où presque tous les titres sont vides
-    # (jour férié, séance du jour pas encore publiée). Ils cassaient la largeur (« — % »).
-    dense = close.notna().mean(axis=1) >= 0.5
+    # (jour férié, séance pas encore publiée). Mesuré sur les titres liquides seulement :
+    # les illiquides n'ont souvent aucun cours le jour même.
+    recent = (close * volume).tail(60).median()
+    core = recent[recent >= MIN_TURNOVER].index
+    if core.empty:
+        sys.exit("ÉCHEC : aucun titre liquide, rapport non généré.")
+    filled, filled_core = close.notna().mean(axis=1), close[core].notna().mean(axis=1)
+    for d in close.index[-3:]:
+        print(f"Remplissage {d:%d/%m} : tous {filled[d]:.0%}, liquides {filled_core[d]:.0%}")
+    dense = filled_core >= MIN_SESSION
     if (~dense).any():
-        print(f"Séances ignorées (moins de 50 % des titres cotés) : "
+        print(f"Séances ignorées (moins de {MIN_SESSION:.0%} des titres liquides cotés) : "
               f"{', '.join(d.strftime('%d/%m') for d in close.index[~dense][-5:])}")
     close, volume = close[dense].ffill(limit=3), volume[dense]
     coverage = close.shape[1] / len(tickers)
@@ -428,6 +460,8 @@ def main():
 
     # Liquidité : les titres trop peu échangés ajoutent du bruit sans information
     turnover = (close * volume).tail(60).median()
+    liquid_hist = (close * volume).rolling(60, min_periods=20).median() >= MIN_TURNOVER
+    full = close
     liquid = turnover[turnover >= MIN_TURNOVER].index
     close = close[liquid]
     sectors = uni.set_index("ticker")["sector"]
@@ -439,7 +473,10 @@ def main():
           f"secteurs retenus : {sectors.nunique()}"
           + (f" (exclus, < {MIN_PER_SECTOR} titres : {', '.join(small.index)})" if len(small) else ""))
 
-    h = compute_history(close, sectors)
+    # Historique : liquidité réévaluée à chaque date, dans les secteurs retenus aujourd'hui
+    hist = uni.set_index("ticker")["sector"]
+    hist = hist[hist.isin(sectors.unique()) & hist.index.isin(full.columns[liquid_hist.any()])]
+    h = compute_history(full, hist, liquid_hist)
     stocks = stock_table(close, sectors, uni.set_index("ticker")["name"])
     report, new = build_report(h, last_date, stocks)
 
@@ -462,6 +499,13 @@ def main():
     out.to_csv(HISTORY_CSV, index=False, encoding="utf-8-sig", date_format="%Y-%m-%d")
     with open(REPORT_MD, "w", encoding="utf-8") as f:
         f.write(report)
+
+    # Journal : uniquement des ajouts, jamais recalculé
+    if new:
+        ranks = h[h["week"] == h["week"].max()].set_index("sector")["rank"]
+        pd.DataFrame([{"run_utc": f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M}", "session": f"{last_date:%Y-%m-%d}",
+                       "sector": sec, "status": st, "rank": int(ranks[sec])} for st, sec in new]).to_csv(
+            JOURNAL_CSV, mode="a", header=not os.path.exists(JOURNAL_CSV), index=False, encoding="utf-8")
 
     if os.path.exists(ALERT_TXT):
         os.remove(ALERT_TXT)
