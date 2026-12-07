@@ -115,7 +115,7 @@ _115 titres dans le secteur ; les 15 plus forts sur 13 semaines. 70 sur 115 au-d
 
 ### Technologie — LEADER ESSOUFFLÉ
 
-_157 titres dans le secteur ; les 15 plus faibles — à surveiller si tu en détiens. 51 sur 157 au-dessus de leur MM50._
+_156 titres dans le secteur ; les 15 plus faibles — à surveiller si tu en détiens. 51 sur 156 au-dessus de leur MM50._
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
@@ -1081,7 +1081,7 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 </details>
 
 <details>
-<summary><b>11. Technologie</b> — 157 titres — LEADER ESSOUFFLÉ</summary>
+<summary><b>11. Technologie</b> — 156 titres — LEADER ESSOUFFLÉ</summary>
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
@@ -1241,7 +1241,6 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | CRCL | Circle Internet Group | −49,6 pts | 154 → 154 | · | · | −66 % |
 | AAOI | Applied Optoelectronics | −62,0 pts | 155 → 153 | · | · | −82 % |
 | IREN | IREN | −63,5 pts | 156 → 152 | · | · | −79 % |
-| SITM | SiTime | — pts | — → — | · | · | — % |
 
 </details>
 
@@ -1253,4 +1252,4 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 - **Un secteur en rotation n'est pas un achat.** C'est un endroit où chercher : croiser avec les screeners et setups du marché.
 
 ---
-*Dernière séance : 04/12/2026. Généré le 07/12/2026 08:45 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
+*Dernière séance : 04/12/2026. Généré le 07/12/2026 17:33 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
