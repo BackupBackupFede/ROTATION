@@ -1,4 +1,4 @@
-# Rotation sectorielle US — 17/12/2026
+# Rotation sectorielle US — 18/12/2026
 
 Classement des 11 secteurs — Russell 1000, secteurs GICS — **à parts égales**, sur la variation de leur force relative en 13 semaines. **Ce qui compte : qui monte**, pas qui est premier.
 
@@ -6,23 +6,23 @@ Classement des 11 secteurs — Russell 1000, secteurs GICS — **à parts égale
 
 - Aucun nouveau signal. C'est le cas normal la plupart des semaines.
 
-Largeur du marché : **35 %** des titres au-dessus de leur MM50.
+Largeur du marché : **40 %** des titres au-dessus de leur MM50.
 
 ## Classement
 
 | Rang | Il y a 8 sem. | Secteur | RS 13 sem. | % > MM50 | Δ 8 sem. | % plus haut 52 s. | Statut |
 |---:|---:|---|---:|---:|---:|---:|---|
-| 1 | 1 | Santé | +6,5 % | 49 % | −19 pts | 3 % | LEADER |
-| 2 | 9 ▲ | Services publics | +5,0 % | 28 % | −52 pts | 0 % | LEADER |
-| 3 | 5 ▲ | Communication | +4,6 % | 63 % | +30 pts | 0 % | LEADER |
-| 4 | 4 | Conso. de base | +4,5 % | 33 % | −33 pts | 0 % |  |
-| 5 | 7 ▲ | Conso. discrétionnaire | +2,7 % | 28 % | −24 pts | 2 % |  |
-| 6 | 10 ▲ | Immobilier | +2,2 % | 51 % | +3 pts | 3 % |  |
-| 7 | 11 ▲ | Industrie | +2,1 % | 41 % | +4 pts | 0 % |  |
-| 8 | 3 ▼ | Technologie | −5,5 % | 45 % | +0 pts | 2 % |  |
-| 9 | 6 ▼ | Finance | −5,8 % | 17 % | −29 pts | 1 % |  |
-| 10 | 8 ▼ | Matériaux | −5,9 % | 16 % | −30 pts | 0 % |  |
-| 11 | 2 ▼ | Énergie | −8,5 % | 9 % | −71 pts | 0 % | **LEADER ESSOUFFLÉ** |
+| 1 | 1 | Santé | +5,5 % | 52 % | −16 pts | 4 % | LEADER |
+| 2 | 5 ▲ | Communication | +5,4 % | 71 % | +38 pts | 0 % | LEADER |
+| 3 | 9 ▲ | Services publics | +4,7 % | 32 % | −48 pts | 0 % | LEADER |
+| 4 | 4 | Conso. de base | +4,6 % | 38 % | −27 pts | 2 % |  |
+| 5 | 7 ▲ | Conso. discrétionnaire | +2,9 % | 37 % | −16 pts | 3 % |  |
+| 6 | 11 ▲ | Industrie | +2,3 % | 50 % | +13 pts | 0 % |  |
+| 7 | 10 ▲ | Immobilier | +1,2 % | 48 % | +0 pts | 3 % |  |
+| 8 | 3 ▼ | Technologie | −5,1 % | 50 % | +4 pts | 5 % |  |
+| 9 | 6 ▼ | Finance | −6,0 % | 19 % | −27 pts | 1 % |  |
+| 10 | 8 ▼ | Matériaux | −6,2 % | 19 % | −26 pts | 0 % |  |
+| 11 | 2 ▼ | Énergie | −7,5 % | 20 % | −60 pts | 0 % | **LEADER ESSOUFFLÉ** |
 
 ## Signaux des 12 derniers mois
 
@@ -31,44 +31,44 @@ _Première semaine de chaque épisode confirmé. Sert à juger si le signal a eu
 | Semaine | Secteur | Signal | Rang alors | Rang aujourd'hui |
 |---|---|---|---:|---:|
 | 11/12/2026 | Énergie | LEADER ESSOUFFLÉ | 11 | 11 |
-| 04/12/2026 | Services publics | ROTATION ENTRANTE | 3 | 2 |
+| 04/12/2026 | Services publics | ROTATION ENTRANTE | 3 | 3 |
 | 27/11/2026 | Technologie | LEADER ESSOUFFLÉ | 11 | 8 |
 | 20/11/2026 | Conso. de base | ROTATION ENTRANTE | 2 | 4 |
 | 20/11/2026 | Conso. discrétionnaire | ROTATION ENTRANTE | 4 | 5 |
 | 16/10/2026 | Finance | LEADER ESSOUFFLÉ | 7 | 9 |
-| 11/09/2026 | Immobilier | LEADER ESSOUFFLÉ | 8 | 6 |
+| 11/09/2026 | Immobilier | LEADER ESSOUFFLÉ | 8 | 7 |
 | 10/07/2026 | Santé | ROTATION ENTRANTE | 2 | 1 |
 | 03/07/2026 | Énergie | LEADER ESSOUFFLÉ | 11 | 11 |
-| 29/05/2026 | Services publics | LEADER ESSOUFFLÉ | 10 | 2 |
+| 29/05/2026 | Services publics | LEADER ESSOUFFLÉ | 10 | 3 |
 | 01/05/2026 | Technologie | ROTATION ENTRANTE | 2 | 8 |
 | 13/02/2026 | Conso. de base | ROTATION ENTRANTE | 4 | 4 |
 | 13/02/2026 | Santé | LEADER ESSOUFFLÉ | 7 | 1 |
 | 09/01/2026 | Matériaux | ROTATION ENTRANTE | 1 | 10 |
-| 19/12/2025 | Services publics | LEADER ESSOUFFLÉ | 7 | 2 |
+| 19/12/2025 | Services publics | LEADER ESSOUFFLÉ | 7 | 3 |
 
 ## Les actions des secteurs en signal
 
 ### Énergie — LEADER ESSOUFFLÉ
 
-_35 titres dans le secteur ; les 15 plus faibles — à surveiller si tu en détiens. 3 sur 35 au-dessus de leur MM50._
+_35 titres dans le secteur ; les 15 plus faibles — à surveiller si tu en détiens. 7 sur 35 au-dessus de leur MM50._
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| MTDR | Matador Resources | −24,8 pts | 35 → 33 | · | · | −33 % |
-| DINO | HF Sinclair | −23,7 pts | 34 → 30 | · | · | −33 % |
-| TPL | Texas Pacific Land Corporation | −20,4 pts | 33 → 12 ▲ | · | · | −49 % |
-| CHRD | Chord Energy | −19,1 pts | 32 → 35 | · | · | −25 % |
-| BKR | Baker Hughes | −17,7 pts | 31 → 9 ▲ | · | · | −34 % |
-| FTI | TechnipFMC | −16,9 pts | 30 → 13 ▲ | · | · | −25 % |
-| DVN | Devon Energy | −16,3 pts | 29 → 18 ▲ | · | · | −23 % |
-| OXY | Occidental Petroleum | −15,9 pts | 28 → 31 | · | · | −25 % |
-| HAL | Halliburton | −15,8 pts | 27 → 23 | · | · | −32 % |
-| SLB | Schlumberger | −15,8 pts | 26 → 27 | · | · | −27 % |
-| NOV | NOV Inc. | −15,2 pts | 25 → 3 ▲ | · | · | −20 % |
-| MPC | Marathon Petroleum | −13,8 pts | 24 → 25 | · | · | −27 % |
-| PR | Permian Resources | −13,7 pts | 23 → 28 | · | · | −25 % |
-| FANG | Diamondback Energy | −13,2 pts | 22 → 15 ▲ | · | · | −21 % |
-| VLO | Valero Energy | −12,8 pts | 21 → 11 ▲ | · | · | −24 % |
+| DINO | HF Sinclair | −25,2 pts | 35 → 22 ▲ | · | · | −32 % |
+| MTDR | Matador Resources | −24,3 pts | 34 → 35 | · | · | −32 % |
+| TPL | Texas Pacific Land Corporation | −21,3 pts | 33 → 23 ▲ | · | · | −49 % |
+| CHRD | Chord Energy | −17,5 pts | 32 → 34 | · | · | −24 % |
+| BKR | Baker Hughes | −16,2 pts | 31 → 12 ▲ | · | · | −31 % |
+| FTI | TechnipFMC | −16,2 pts | 30 → 16 ▲ | · | · | −24 % |
+| DVN | Devon Energy | −15,4 pts | 29 → 13 ▲ | · | · | −21 % |
+| OXY | Occidental Petroleum | −15,1 pts | 28 → 26 | · | · | −23 % |
+| MPC | Marathon Petroleum | −14,6 pts | 27 → 20 ▲ | · | · | −26 % |
+| PR | Permian Resources | −14,5 pts | 26 → 28 | · | · | −24 % |
+| NOV | NOV Inc. | −14,5 pts | 25 → 4 ▲ | · | · | −19 % |
+| SLB | Schlumberger | −13,5 pts | 24 → 27 | · | · | −25 % |
+| FANG | Diamondback Energy | −13,3 pts | 23 → 17 | · | · | −19 % |
+| HAL | Halliburton | −13,2 pts | 22 → 25 | · | · | −31 % |
+| VLO | Valero Energy | −13,1 pts | 21 → 3 ▲ | · | · | −22 % |
 
 
 ## Toutes les actions par secteur
@@ -82,211 +82,211 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| MRNA | Moderna | +66,9 pts | 1 → 7 | ✓ | ✓ | −10 % |
-| INSM | Insmed | +39,6 pts | 2 → 3 | ✓ | ✓ | −14 % |
-| IDXX | Idexx Laboratories | +38,3 pts | 3 → 41 ▼ | ✓ | ✓ | −2 % |
-| BIIB | Biogen | +38,0 pts | 4 → 6 | ✓ | ✓ | −4 % |
-| SMMT | Summit Therapeutics | +36,2 pts | 5 → 1 | ✓ | ✓ | −19 % |
-| VKTX | Viking Therapeutics | +35,6 pts | 6 → 2 | ✓ | · | −5 % |
-| BBIO | BridgeBio Pharma | +35,5 pts | 7 → 5 | ✓ | ✓ | +0 % |
-| REGN | Regeneron Pharmaceuticals | +33,0 pts | 8 → 22 | ✓ | ✓ | −3 % |
-| TFX | Teleflex | +29,9 pts | 9 → 37 ▼ | ✓ | ✓ | −2 % |
-| MDLN | Medline Inc. | +27,8 pts | 10 → 13 | ✓ | · | −16 % |
-| AMGN | Amgen | +26,8 pts | 11 → 36 ▼ | ✓ | ✓ | −3 % |
-| CRL | Charles River Laboratories | +25,4 pts | 12 → 40 ▼ | ✓ | ✓ | −9 % |
-| GEHC | GE HealthCare | +21,6 pts | 13 → 83 ▼ | · | · | −13 % |
-| A | Agilent Technologies | +21,4 pts | 14 → 21 | ✓ | ✓ | +0 % |
-| MTD | Mettler Toledo | +21,1 pts | 15 → 63 ▼ | · | · | −6 % |
-| EXEL | Exelixis | +20,4 pts | 16 → 50 ▼ | ✓ | ✓ | −7 % |
-| EW | Edwards Lifesciences | +19,8 pts | 17 → 45 ▼ | ✓ | ✓ | −1 % |
-| STE | Steris | +18,8 pts | 18 → 71 ▼ | ✓ | ✓ | −7 % |
-| LH | Labcorp | +18,6 pts | 19 → 31 | ✓ | ✓ | −1 % |
-| LLY | Lilly (Eli) | +17,3 pts | 20 → 84 ▼ | · | · | −8 % |
-| MCK | McKesson Corporation | +17,0 pts | 21 → 79 ▼ | · | · | −7 % |
-| ELAN | Elanco | +16,8 pts | 22 → 39 | ✓ | ✓ | −7 % |
-| VTRS | Viatris | +16,6 pts | 23 → 70 ▼ | ✓ | ✓ | −6 % |
-| WAT | Waters Corporation | +16,4 pts | 24 → 20 | ✓ | ✓ | −0 % |
-| RPRX | Royalty Pharma | +15,3 pts | 25 → 62 ▼ | ✓ | ✓ | −8 % |
-| BDX | Becton Dickinson | +15,3 pts | 26 → 67 ▼ | ✓ | ✓ | −6 % |
-| CAH | Cardinal Health | +14,6 pts | 27 → 78 ▼ | ✓ | ✓ | −7 % |
-| QGEN | Qiagen | +14,3 pts | 28 → 59 ▼ | · | · | −12 % |
-| DHR | Danaher Corporation | +13,3 pts | 29 → 35 | ✓ | ✓ | −3 % |
-| HCA | HCA Healthcare | +13,2 pts | 30 → 68 ▼ | ✓ | ✓ | −11 % |
-| UTHR | United Therapeutics | +12,6 pts | 31 → 73 ▼ | · | · | −8 % |
-| HUM | Humana | +12,5 pts | 32 → 66 ▼ | ✓ | ✓ | −7 % |
-| THC | Tenet Healthcare | +11,7 pts | 33 → 28 | ✓ | ✓ | +0 % |
-| DOCS | Doximity | +11,3 pts | 34 → 85 ▼ | · | · | −38 % |
-| DGX | Quest Diagnostics | +10,9 pts | 35 → 25 | ✓ | ✓ | −0 % |
-| COR | Cencora | +10,6 pts | 36 → 48 | ✓ | ✓ | −6 % |
-| TMO | Thermo Fisher Scientific | +10,6 pts | 37 → 33 | ✓ | ✓ | −1 % |
-| ABBV | AbbVie | +9,9 pts | 38 → 61 ▼ | · | · | −5 % |
-| ENSG | Ensign Group | +9,9 pts | 39 → 30 | ✓ | ✓ | −10 % |
-| ZTS | Zoetis | +9,2 pts | 40 → 80 ▼ | · | · | −39 % |
-| ASND | Ascendis Pharma | +9,2 pts | 41 → 51 | ✓ | ✓ | −4 % |
-| BAX | Baxter International | +9,1 pts | 42 → 52 | · | · | −10 % |
-| NBIX | Neurocrine Biosciences | +9,1 pts | 43 → 60 | ✓ | ✓ | −13 % |
-| RVTY | Revvity | +8,9 pts | 44 → 23 ▲ | ✓ | ✓ | −5 % |
-| MOH | Molina Healthcare | +8,9 pts | 45 → 56 | ✓ | ✓ | −10 % |
-| ZBH | Zimmer Biomet | +8,6 pts | 46 → 42 | ✓ | ✓ | −6 % |
-| ISRG | Intuitive Surgical | +8,0 pts | 47 → 75 ▼ | · | · | −31 % |
-| ROIV | Roivant Sciences | +7,6 pts | 48 → 17 ▲ | ✓ | ✓ | −10 % |
-| COO | Cooper Companies (The) | +6,7 pts | 49 → 74 ▼ | · | · | −31 % |
-| GILD | Gilead Sciences | +5,9 pts | 50 → 91 ▼ | · | · | −13 % |
-| RMD | Resmed | +4,9 pts | 51 → 47 | · | · | −13 % |
-| WST | West Pharmaceutical Services | +4,3 pts | 52 → 94 ▼ | · | · | −10 % |
-| BSX | Boston Scientific | +3,9 pts | 53 → 26 ▲ | ✓ | · | −54 % |
-| VRTX | Vertex Pharmaceuticals | +3,6 pts | 54 → 55 | · | · | −6 % |
-| GMED | Globus Medical | +3,3 pts | 55 → 14 ▲ | ✓ | · | −20 % |
-| SYK | Stryker Corporation | +3,2 pts | 56 → 88 ▼ | · | · | −24 % |
-| MEDP | Medpace | +3,1 pts | 57 → 69 | · | · | −9 % |
-| EHC | Encompass Health | +3,0 pts | 58 → 87 ▼ | · | · | −11 % |
-| PEN | Penumbra, Inc. | +2,9 pts | 59 → 43 | ✓ | · | −9 % |
-| ABT | Abbott Laboratories | +2,6 pts | 60 → 53 | · | · | −17 % |
-| PODD | Insulet | +2,6 pts | 61 → 57 | ✓ | · | −52 % |
-| RGEN | Repligen | +2,6 pts | 62 → 18 ▲ | ✓ | ✓ | −9 % |
-| GH | Guardant Health | +2,5 pts | 63 → 4 ▲ | ✓ | ✓ | −5 % |
-| MDT | Medtronic | +2,4 pts | 64 → 90 ▼ | · | · | −11 % |
-| CHE | Chemed Corporation | +1,9 pts | 65 → 81 | · | · | −9 % |
-| ILMN | Illumina, Inc. | +1,7 pts | 66 → 9 ▲ | · | · | −21 % |
-| BMRN | BioMarin Pharmaceutical | +1,6 pts | 67 → 11 ▲ | ✓ | ✓ | −7 % |
-| UHS | Universal Health Services | +1,5 pts | 68 → 76 | · | · | −22 % |
-| VEEV | Veeva Systems | +0,9 pts | 69 → 86 | · | · | −18 % |
-| IQV | IQVIA | +0,7 pts | 70 → 29 ▲ | ✓ | ✓ | −4 % |
-| JAZZ | Jazz Pharmaceuticals | −1,5 pts | 71 → 54 | ✓ | ✓ | −9 % |
-| SOLV | Solventum | −1,8 pts | 72 → 46 ▲ | ✓ | ✓ | −6 % |
-| HSIC | Schein (Henry) | −2,2 pts | 73 → 44 ▲ | · | · | −7 % |
-| BRKR | Bruker | −2,2 pts | 74 → 72 | ✓ | ✓ | −12 % |
-| PFE | Pfizer | −3,2 pts | 75 → 89 | · | · | −14 % |
-| MRK | Merck & Co. | −3,5 pts | 76 → 65 | · | · | −11 % |
-| JNJ | Johnson & Johnson | −4,2 pts | 77 → 93 | · | · | −11 % |
-| INCY | Incyte | −4,4 pts | 78 → 49 ▲ | ✓ | ✓ | −9 % |
-| ALGN | Align Technology | −4,9 pts | 79 → 98 | · | · | −28 % |
-| CNC | Centene | −5,0 pts | 80 → 100 ▼ | · | · | −18 % |
-| TEM | Tempus AI | −5,3 pts | 81 → 34 ▲ | · | · | −23 % |
-| HALO | Halozyme | −5,3 pts | 82 → 24 ▲ | · | · | −22 % |
-| NTRA | Natera | −5,4 pts | 83 → 10 ▲ | · | · | −26 % |
-| UNH | UnitedHealth Group | −5,7 pts | 84 → 95 | · | · | −19 % |
-| BIO | Bio-Rad Laboratories | −6,5 pts | 85 → 58 ▲ | · | · | −10 % |
-| RVMD | Revolution Medicines | −6,7 pts | 86 → 12 ▲ | · | · | −18 % |
-| DXCM | Dexcom | −8,3 pts | 87 → 64 ▲ | · | · | −14 % |
-| CI | Cigna | −8,3 pts | 88 → 99 | · | · | −19 % |
-| NVST | Envista | −9,0 pts | 89 → 77 | · | · | −26 % |
-| ELV | Elevance Health | −10,0 pts | 90 → 101 | · | · | −17 % |
-| MDGL | Madrigal Pharmaceuticals | −11,4 pts | 91 → 15 ▲ | ✓ | · | −23 % |
-| AVTR | Avantor | −12,1 pts | 92 → 96 | · | · | −21 % |
-| SHC | Sotera Health | −12,4 pts | 93 → 27 ▲ | · | · | −14 % |
-| CVS | CVS Health | −13,4 pts | 94 → 92 | · | · | −28 % |
-| BMY | Bristol Myers Squibb | −13,6 pts | 95 → 97 | · | · | −20 % |
-| DVA | DaVita | −15,3 pts | 96 → 82 | · | · | −32 % |
-| CORT | Corcept Therapeutics | −27,4 pts | 97 → 8 ▲ | · | · | −35 % |
-| ALNY | Alnylam Pharmaceuticals | −27,8 pts | 98 → 16 ▲ | · | · | −59 % |
-| ARWR | Arrowhead Pharmaceuticals | −28,7 pts | 99 → 19 ▲ | · | · | −48 % |
-| AXSM | Axsome Therapeutics | −32,8 pts | 100 → 32 ▲ | · | · | −45 % |
-| IONS | Ionis Pharmaceuticals | −37,3 pts | 101 → 38 ▲ | · | · | −68 % |
-| CAI | Caris Life Sciences | −40,8 pts | 102 → 102 | · | · | −54 % |
+| MRNA | Moderna | +52,2 pts | 1 → 4 | ✓ | ✓ | −10 % |
+| IDXX | Idexx Laboratories | +40,2 pts | 2 → 42 ▼ | ✓ | ✓ | −2 % |
+| INSM | Insmed | +37,4 pts | 3 → 3 | ✓ | ✓ | −4 % |
+| BBIO | BridgeBio Pharma | +36,7 pts | 4 → 7 | ✓ | ✓ | −0 % |
+| BIIB | Biogen | +36,3 pts | 5 → 6 | ✓ | ✓ | −3 % |
+| SMMT | Summit Therapeutics | +32,2 pts | 6 → 1 | ✓ | ✓ | −19 % |
+| VKTX | Viking Therapeutics | +32,0 pts | 7 → 2 | ✓ | · | −8 % |
+| TFX | Teleflex | +31,9 pts | 8 → 56 ▼ | ✓ | ✓ | −2 % |
+| REGN | Regeneron Pharmaceuticals | +30,5 pts | 9 → 16 | ✓ | ✓ | −3 % |
+| MDLN | Medline Inc. | +30,1 pts | 10 → 21 | ✓ | · | −16 % |
+| AMGN | Amgen | +25,9 pts | 11 → 18 | ✓ | ✓ | −2 % |
+| CRL | Charles River Laboratories | +22,6 pts | 12 → 32 ▼ | ✓ | ✓ | −8 % |
+| GEHC | GE HealthCare | +20,9 pts | 13 → 91 ▼ | · | · | −11 % |
+| MCK | McKesson Corporation | +20,4 pts | 14 → 68 ▼ | ✓ | ✓ | −4 % |
+| EW | Edwards Lifesciences | +19,9 pts | 15 → 47 ▼ | ✓ | ✓ | −2 % |
+| STE | Steris | +19,8 pts | 16 → 81 ▼ | ✓ | ✓ | −6 % |
+| ELAN | Elanco | +19,0 pts | 17 → 43 ▼ | ✓ | ✓ | −5 % |
+| CAH | Cardinal Health | +18,7 pts | 18 → 77 ▼ | ✓ | ✓ | −6 % |
+| A | Agilent Technologies | +18,2 pts | 19 → 29 | ✓ | ✓ | −0 % |
+| MTD | Mettler Toledo | +18,1 pts | 20 → 78 ▼ | · | · | −5 % |
+| LH | Labcorp | +18,0 pts | 21 → 39 | ✓ | ✓ | −2 % |
+| EXEL | Exelixis | +16,9 pts | 22 → 50 ▼ | ✓ | ✓ | −6 % |
+| VTRS | Viatris | +15,9 pts | 23 → 66 ▼ | ✓ | ✓ | −6 % |
+| BDX | Becton Dickinson | +15,1 pts | 24 → 75 ▼ | ✓ | ✓ | −6 % |
+| HCA | HCA Healthcare | +14,4 pts | 25 → 36 | ✓ | ✓ | −9 % |
+| LLY | Lilly (Eli) | +14,2 pts | 26 → 84 ▼ | · | · | −9 % |
+| COR | Cencora | +13,9 pts | 27 → 45 | ✓ | ✓ | −5 % |
+| RPRX | Royalty Pharma | +13,4 pts | 28 → 73 ▼ | · | · | −8 % |
+| THC | Tenet Healthcare | +13,4 pts | 29 → 15 | ✓ | ✓ | +0 % |
+| ASND | Ascendis Pharma | +13,2 pts | 30 → 51 ▼ | ✓ | ✓ | −4 % |
+| UTHR | United Therapeutics | +12,8 pts | 31 → 71 ▼ | · | · | −8 % |
+| ENSG | Ensign Group | +12,5 pts | 32 → 19 | ✓ | ✓ | −9 % |
+| HUM | Humana | +12,4 pts | 33 → 11 ▲ | ✓ | ✓ | −6 % |
+| WAT | Waters Corporation | +12,4 pts | 34 → 33 | ✓ | ✓ | −1 % |
+| BAX | Baxter International | +11,8 pts | 35 → 63 ▼ | ✓ | ✓ | −9 % |
+| ZTS | Zoetis | +10,7 pts | 36 → 87 ▼ | · | · | −38 % |
+| DOCS | Doximity | +10,6 pts | 37 → 79 ▼ | · | · | −37 % |
+| ZBH | Zimmer Biomet | +10,2 pts | 38 → 49 | ✓ | ✓ | −6 % |
+| DGX | Quest Diagnostics | +10,2 pts | 39 → 27 | ✓ | ✓ | +0 % |
+| DHR | Danaher Corporation | +9,8 pts | 40 → 41 | ✓ | ✓ | −3 % |
+| QGEN | Qiagen | +9,0 pts | 41 → 69 ▼ | · | · | −12 % |
+| ISRG | Intuitive Surgical | +8,8 pts | 42 → 61 | · | · | −30 % |
+| ABBV | AbbVie | +8,6 pts | 43 → 55 | · | · | −5 % |
+| TMO | Thermo Fisher Scientific | +8,2 pts | 44 → 37 | ✓ | ✓ | −1 % |
+| COO | Cooper Companies (The) | +7,8 pts | 45 → 83 ▼ | · | · | −31 % |
+| RVTY | Revvity | +7,7 pts | 46 → 34 | ✓ | ✓ | −5 % |
+| MOH | Molina Healthcare | +6,2 pts | 47 → 25 ▲ | ✓ | ✓ | −10 % |
+| NBIX | Neurocrine Biosciences | +6,2 pts | 48 → 62 | ✓ | ✓ | −13 % |
+| RMD | Resmed | +5,6 pts | 49 → 60 | ✓ | ✓ | −12 % |
+| GMED | Globus Medical | +5,4 pts | 50 → 13 ▲ | ✓ | · | −19 % |
+| GILD | Gilead Sciences | +4,2 pts | 51 → 92 ▼ | · | · | −12 % |
+| ROIV | Roivant Sciences | +4,2 pts | 52 → 20 ▲ | ✓ | ✓ | −12 % |
+| EHC | Encompass Health | +4,1 pts | 53 → 85 ▼ | · | · | −10 % |
+| SYK | Stryker Corporation | +3,9 pts | 54 → 98 ▼ | · | · | −24 % |
+| UHS | Universal Health Services | +3,7 pts | 55 → 46 | ✓ | ✓ | −20 % |
+| BSX | Boston Scientific | +3,3 pts | 56 → 35 ▲ | ✓ | · | −54 % |
+| ABT | Abbott Laboratories | +3,2 pts | 57 → 48 | · | · | −16 % |
+| WST | West Pharmaceutical Services | +2,8 pts | 58 → 90 ▼ | · | · | −10 % |
+| VEEV | Veeva Systems | +2,5 pts | 59 → 70 | · | · | −16 % |
+| PEN | Penumbra, Inc. | +1,9 pts | 60 → 44 | ✓ | · | −10 % |
+| MEDP | Medpace | +1,7 pts | 61 → 74 | · | · | −10 % |
+| VRTX | Vertex Pharmaceuticals | +1,6 pts | 62 → 67 | · | · | −7 % |
+| CHE | Chemed Corporation | +1,3 pts | 63 → 88 ▼ | · | · | −9 % |
+| MDT | Medtronic | +1,2 pts | 64 → 94 ▼ | · | · | −11 % |
+| SOLV | Solventum | +1,1 pts | 65 → 40 ▲ | ✓ | ✓ | −4 % |
+| BMRN | BioMarin Pharmaceutical | +0,3 pts | 66 → 24 ▲ | ✓ | ✓ | −7 % |
+| HSIC | Schein (Henry) | +0,1 pts | 67 → 58 | · | · | −6 % |
+| IQV | IQVIA | −0,3 pts | 68 → 28 ▲ | ✓ | ✓ | −4 % |
+| RGEN | Repligen | −0,4 pts | 69 → 38 ▲ | ✓ | ✓ | −9 % |
+| NVST | Envista | −1,8 pts | 70 → 65 | · | · | −23 % |
+| JAZZ | Jazz Pharmaceuticals | −1,9 pts | 71 → 76 | ✓ | ✓ | −9 % |
+| PODD | Insulet | −2,8 pts | 72 → 64 | · | · | −54 % |
+| ALGN | Align Technology | −3,6 pts | 73 → 101 ▼ | · | · | −27 % |
+| GH | Guardant Health | −4,0 pts | 74 → 5 ▲ | ✓ | ✓ | −6 % |
+| ILMN | Illumina, Inc. | −4,9 pts | 75 → 12 ▲ | ✓ | ✓ | −21 % |
+| BRKR | Bruker | −5,4 pts | 76 → 86 | ✓ | ✓ | −10 % |
+| PFE | Pfizer | −5,4 pts | 77 → 97 ▼ | · | · | −15 % |
+| JNJ | Johnson & Johnson | −5,6 pts | 78 → 89 | · | · | −11 % |
+| UNH | UnitedHealth Group | −6,9 pts | 79 → 53 ▲ | · | · | −19 % |
+| MRK | Merck & Co. | −7,1 pts | 80 → 59 ▲ | · | · | −12 % |
+| HALO | Halozyme | −7,2 pts | 81 → 23 ▲ | · | · | −22 % |
+| CNC | Centene | −7,2 pts | 82 → 95 | · | · | −18 % |
+| CI | Cigna | −7,3 pts | 83 → 99 | · | · | −19 % |
+| BIO | Bio-Rad Laboratories | −7,6 pts | 84 → 82 | · | · | −9 % |
+| INCY | Incyte | −8,1 pts | 85 → 57 ▲ | · | · | −10 % |
+| DXCM | Dexcom | −10,1 pts | 86 → 80 | · | · | −14 % |
+| ELV | Elevance Health | −10,2 pts | 87 → 93 | · | · | −17 % |
+| SHC | Sotera Health | −10,8 pts | 88 → 30 ▲ | · | · | −14 % |
+| RVMD | Revolution Medicines | −11,0 pts | 89 → 14 ▲ | · | · | −21 % |
+| BMY | Bristol Myers Squibb | −11,7 pts | 90 → 96 | · | · | −18 % |
+| CVS | CVS Health | −11,9 pts | 91 → 72 | · | · | −28 % |
+| DVA | DaVita | −12,0 pts | 92 → 54 ▲ | · | · | −33 % |
+| AVTR | Avantor | −13,6 pts | 93 → 100 | · | · | −21 % |
+| NTRA | Natera | −14,6 pts | 94 → 17 ▲ | · | · | −28 % |
+| MDGL | Madrigal Pharmaceuticals | −15,1 pts | 95 → 10 ▲ | ✓ | · | −25 % |
+| TEM | Tempus AI | −15,8 pts | 96 → 22 ▲ | ✓ | ✓ | −20 % |
+| ALNY | Alnylam Pharmaceuticals | −29,9 pts | 97 → 9 ▲ | · | · | −59 % |
+| CORT | Corcept Therapeutics | −30,5 pts | 98 → 8 ▲ | · | · | −35 % |
+| ARWR | Arrowhead Pharmaceuticals | −34,0 pts | 99 → 31 ▲ | · | · | −50 % |
+| AXSM | Axsome Therapeutics | −34,2 pts | 100 → 26 ▲ | · | · | −45 % |
+| IONS | Ionis Pharmaceuticals | −41,4 pts | 101 → 52 ▲ | · | · | −68 % |
+| CAI | Caris Life Sciences | −47,3 pts | 102 → 102 | · | · | −55 % |
 | TECH | Bio-Techne | — pts | — → — | · | · | — % |
 | OGN | Organon & Co. | — pts | — → — | · | · | — % |
 
 </details>
 
 <details>
-<summary><b>2. Services publics</b> — 41 titres — LEADER</summary>
+<summary><b>2. Communication</b> — 44 titres — LEADER</summary>
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| TLN | Talen Energy | +36,1 pts | 1 → 3 | ✓ | ✓ | −11 % |
-| BEPC | Brookfield Renewable Partners | +21,1 pts | 2 → 2 | ✓ | · | −18 % |
-| EIX | Edison International | +18,1 pts | 3 → 10 | ✓ | · | −20 % |
-| WTRG | Essential Utilities | +13,9 pts | 4 → 8 | ✓ | ✓ | −3 % |
-| AWK | American Water Works | +12,8 pts | 5 → 7 | ✓ | ✓ | −3 % |
-| WEC | WEC Energy Group | +12,0 pts | 6 → 15 ▼ | ✓ | ✓ | −4 % |
-| PCG | PG&E Corporation | +11,6 pts | 7 → 4 | ✓ | · | −22 % |
-| CWEN | Clearway Energy (Class C) | +9,5 pts | 8 → 6 | ✓ | · | −20 % |
-| ED | Consolidated Edison | +9,5 pts | 9 → 26 ▼ | · | · | −6 % |
-| OGE | OGE Energy | +9,4 pts | 10 → 21 ▼ | · | · | −5 % |
-| DUK | Duke Energy | +8,0 pts | 11 → 24 ▼ | · | · | −5 % |
-| SO | Southern Company | +7,9 pts | 12 → 18 | · | · | −5 % |
-| XEL | Xcel Energy | +7,4 pts | 13 → 27 ▼ | · | · | −6 % |
-| LNT | Alliant Energy | +6,6 pts | 14 → 20 | · | · | −10 % |
-| NI | NiSource | +6,0 pts | 15 → 30 ▼ | · | · | −12 % |
-| CMS | CMS Energy | +5,7 pts | 16 → 13 | · | · | −12 % |
-| PNW | Pinnacle West Capital | +5,6 pts | 17 → 29 ▼ | · | · | −8 % |
-| AEE | Ameren | +5,0 pts | 18 → 28 ▼ | · | · | −9 % |
-| PEG | Public Service Enterprise Group | +4,9 pts | 19 → 14 | · | · | −13 % |
-| ES | Eversource Energy | +4,8 pts | 20 → 19 | ✓ | ✓ | −6 % |
-| CEG | Constellation Energy | +4,1 pts | 21 → 11 ▲ | ✓ | · | −26 % |
-| DTE | DTE Energy | +4,1 pts | 22 → 16 | · | · | −13 % |
-| CNP | Centerpoint Energy | +4,1 pts | 23 → 12 ▲ | · | · | −12 % |
-| AEP | American Electric Power | +3,8 pts | 24 → 17 | · | · | −10 % |
-| EXC | Exelon | +3,6 pts | 25 → 32 | · | · | −11 % |
-| IDA | Idacorp | +3,5 pts | 26 → 35 ▼ | · | · | −11 % |
-| EVRG | Evergy | +3,5 pts | 27 → 34 | · | · | −7 % |
-| D | Dominion Energy | +3,4 pts | 28 → 23 | · | · | −8 % |
-| NEE | NextEra Energy | +2,6 pts | 29 → 22 | · | · | −15 % |
-| ETR | Entergy | +2,6 pts | 30 → 25 | · | · | −11 % |
-| ATO | Atmos Energy | +1,8 pts | 31 → 31 | · | · | −14 % |
-| NRG | NRG Energy | −0,0 pts | 32 → 1 ▲ | ✓ | · | −42 % |
-| FE | FirstEnergy | −0,3 pts | 33 → 36 | · | · | −12 % |
-| PPL | PPL Corporation | −0,3 pts | 34 → 37 | · | · | −16 % |
-| SRE | Sempra | −1,3 pts | 35 → 9 ▲ | · | · | −19 % |
-| VST | Vistra Corp. | −2,6 pts | 36 → 5 ▲ | · | · | −24 % |
-| MDU | MDU Resources | −3,1 pts | 37 → 33 | · | · | −20 % |
-| UGI | UGI Corporation | −14,4 pts | 38 → 40 | · | · | −18 % |
-| NFG | National Fuel Gas | −14,7 pts | 39 → 39 | · | · | −29 % |
-| OKLO | Oklo Inc. | −42,5 pts | 40 → 38 | · | · | −81 % |
-| AES | AES Corporation | — pts | — → — | · | · | — % |
+| RBLX | Roblox Corporation | +51,2 pts | 1 → 1 | ✓ | ✓ | −18 % |
+| CHTR | Charter Communications | +37,8 pts | 2 → 2 | ✓ | · | −26 % |
+| NXST | Nexstar Media Group | +27,1 pts | 3 → 34 ▼ | ✓ | ✓ | −17 % |
+| FWONA | Liberty Formula 1(Series A) | +23,5 pts | 4 → 26 ▼ | ✓ | ✓ | −3 % |
+| DIS | Walt Disney Company (The) | +23,4 pts | 5 → 14 ▼ | ✓ | ✓ | −2 % |
+| CMCSA | Comcast | +17,9 pts | 6 → 16 ▼ | ✓ | · | −15 % |
+| LLYVA | Liberty Live(Series A) | +17,2 pts | 7 → 15 ▼ | ✓ | ✓ | −2 % |
+| LBTYK | Liberty Global(Series C) | +16,8 pts | 8 → 6 | ✓ | · | −9 % |
+| FWONK | Liberty Formula 1(Series C) | +16,6 pts | 9 → 28 ▼ | ✓ | ✓ | −2 % |
+| LBTYA | Liberty Global(Series A) | +15,4 pts | 10 → 4 | ✓ | · | −9 % |
+| LLYVK | Liberty Live(Series C) | +15,0 pts | 11 → 20 ▼ | ✓ | ✓ | −2 % |
+| SIRI | SiriusXM | +14,9 pts | 12 → 38 ▼ | ✓ | ✓ | −6 % |
+| SPOT | Spotify | +13,1 pts | 13 → 35 ▼ | ✓ | ✓ | −8 % |
+| LYV | Live Nation Entertainment | +13,1 pts | 14 → 18 | ✓ | ✓ | −3 % |
+| TKO | TKO Group Holdings | +12,8 pts | 15 → 7 ▲ | ✓ | ✓ | −4 % |
+| OMC | Omnicom Group | +11,9 pts | 16 → 36 ▼ | ✓ | ✓ | −8 % |
+| PPLI | People Inc. | +10,4 pts | 17 → 40 ▼ | · | · | −14 % |
+| TTD | Trade Desk (The) | +8,6 pts | 18 → 32 ▼ | ✓ | · | −61 % |
+| ECHO | EchoStar | +8,4 pts | 19 → 17 | ✓ | · | −28 % |
+| MSGS | Madison Square Garden Sports | +8,0 pts | 20 → 24 | ✓ | · | — % |
+| PINS | Pinterest | +7,9 pts | 21 → 8 ▲ | · | · | −28 % |
+| NYT | New York Times Company | +6,5 pts | 22 → 19 | ✓ | · | −13 % |
+| FOXA | Fox Corporation(Class A) | +5,2 pts | 23 → 22 | ✓ | ✓ | −9 % |
+| VZ | Verizon | +5,2 pts | 24 → 10 ▲ | ✓ | ✓ | −1 % |
+| FOX | Fox Corporation(Class B) | +4,6 pts | 25 → 23 | ✓ | ✓ | −9 % |
+| META | Meta Platforms | +4,5 pts | 26 → 3 ▲ | ✓ | ✓ | −8 % |
+| VSNT | Versant | +3,5 pts | 27 → 25 | ✓ | · | −18 % |
+| TMUS | T-Mobile US | −0,3 pts | 28 → 29 | ✓ | · | −24 % |
+| TTWO | Take-Two Interactive | −0,4 pts | 29 → 39 ▼ | · | · | −19 % |
+| SPCX | SpaceX | −0,6 pts | 30 → 12 ▲ | ✓ | · | — % |
+| MTCH | Match Group | −2,7 pts | 31 → 13 ▲ | ✓ | ✓ | −9 % |
+| T | AT&T | −6,0 pts | 32 → 11 ▲ | ✓ | · | −16 % |
+| TIGO | Millicom | −9,0 pts | 33 → 21 ▲ | ✓ | · | −16 % |
+| NIQ | NIQ Global Intelligence | −9,4 pts | 34 → 41 | · | · | −24 % |
+| NWS | News Corp(Class B) | −12,6 pts | 35 → 31 | · | · | −17 % |
+| NWSA | News Corp(Class A) | −14,6 pts | 36 → 37 | · | · | −17 % |
+| NFLX | Netflix, Inc. | −18,4 pts | 37 → 27 ▲ | · | · | −43 % |
+| GOOGL | Alphabet(Class A) | −18,7 pts | 38 → 30 ▲ | · | · | −30 % |
+| GOOG | Alphabet(Class C) | −19,0 pts | 39 → 33 | · | · | −30 % |
+| RDDT | Reddit | −29,5 pts | 40 → 5 ▲ | · | · | −58 % |
+| GTM | ZoomInfo | −43,9 pts | 41 → 42 | · | · | −79 % |
+| ASTS | AST SpaceMobile | −55,2 pts | 42 → 9 ▲ | · | · | −79 % |
+| ROKU | Roku, Inc. | — pts | — → — | · | · | — % |
+| IRDM | Iridium Communications | — pts | — → — | · | · | — % |
 
 </details>
 
 <details>
-<summary><b>3. Communication</b> — 44 titres — LEADER</summary>
+<summary><b>3. Services publics</b> — 41 titres — LEADER</summary>
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| RBLX | Roblox Corporation | +51,4 pts | 1 → 1 | ✓ | ✓ | −18 % |
-| CHTR | Charter Communications | +28,9 pts | 2 → 2 | ✓ | · | −30 % |
-| NXST | Nexstar Media Group | +23,9 pts | 3 → 37 ▼ | ✓ | ✓ | −19 % |
-| FWONA | Liberty Formula 1(Series A) | +21,5 pts | 4 → 20 ▼ | ✓ | ✓ | −4 % |
-| DIS | Walt Disney Company (The) | +19,7 pts | 5 → 9 | ✓ | ✓ | −4 % |
-| FWONK | Liberty Formula 1(Series C) | +15,5 pts | 6 → 23 ▼ | ✓ | ✓ | −3 % |
-| LBTYK | Liberty Global(Series C) | +15,1 pts | 7 → 3 | ✓ | · | −9 % |
-| LLYVA | Liberty Live(Series A) | +15,1 pts | 8 → 10 | ✓ | ✓ | −3 % |
-| LBTYA | Liberty Global(Series A) | +13,3 pts | 9 → 4 | ✓ | · | −10 % |
-| LLYVK | Liberty Live(Series C) | +13,2 pts | 10 → 14 | ✓ | ✓ | −3 % |
-| SIRI | SiriusXM | +11,0 pts | 11 → 33 ▼ | ✓ | ✓ | −7 % |
-| LYV | Live Nation Entertainment | +10,6 pts | 12 → 12 | ✓ | ✓ | −4 % |
-| TKO | TKO Group Holdings | +10,5 pts | 13 → 6 | ✓ | ✓ | −5 % |
-| CMCSA | Comcast | +10,0 pts | 14 → 25 ▼ | ✓ | · | −18 % |
-| OMC | Omnicom Group | +9,8 pts | 15 → 35 ▼ | · | · | −10 % |
-| MSGS | Madison Square Garden Sports | +9,7 pts | 16 → 16 | ✓ | · | — % |
-| PPLI | People Inc. | +8,5 pts | 17 → 39 ▼ | · | · | −15 % |
-| ECHO | EchoStar | +7,6 pts | 18 → 28 ▼ | ✓ | · | −30 % |
-| SPOT | Spotify | +7,0 pts | 19 → 38 ▼ | · | · | −10 % |
-| PINS | Pinterest | +7,0 pts | 20 → 7 ▲ | · | · | −28 % |
-| META | Meta Platforms | +5,4 pts | 21 → 5 ▲ | ✓ | ✓ | −9 % |
-| FOXA | Fox Corporation(Class A) | +4,2 pts | 22 → 19 | ✓ | ✓ | −9 % |
-| NYT | New York Times Company | +3,8 pts | 23 → 27 | ✓ | · | −13 % |
-| FOX | Fox Corporation(Class B) | +3,7 pts | 24 → 22 | ✓ | ✓ | −9 % |
-| IRDM | Iridium Communications | +3,5 pts | 25 → 8 ▲ | ✓ | ✓ | −12 % |
-| TTD | Trade Desk (The) | +1,9 pts | 26 → 34 | ✓ | · | −63 % |
-| SPCX | SpaceX | +1,7 pts | 27 → 11 ▲ | ✓ | · | — % |
-| VZ | Verizon | −0,4 pts | 28 → 15 ▲ | ✓ | · | −4 % |
-| VSNT | Versant | −1,6 pts | 29 → 30 | ✓ | · | −20 % |
-| TTWO | Take-Two Interactive | −2,3 pts | 30 → 26 | · | · | −20 % |
-| MTCH | Match Group | −3,2 pts | 31 → 17 ▲ | · | · | −10 % |
-| NIQ | NIQ Global Intelligence | −9,8 pts | 32 → 42 ▼ | · | · | −25 % |
-| TMUS | T-Mobile US | −9,9 pts | 33 → 41 | · | · | −28 % |
-| TIGO | Millicom | −10,2 pts | 34 → 18 ▲ | ✓ | · | −18 % |
-| T | AT&T | −10,3 pts | 35 → 21 ▲ | ✓ | · | −19 % |
-| NWS | News Corp(Class B) | −12,3 pts | 36 → 31 | · | · | −17 % |
-| NWSA | News Corp(Class A) | −13,9 pts | 37 → 36 | · | · | −17 % |
-| GOOGL | Alphabet(Class A) | −17,6 pts | 38 → 29 ▲ | · | · | −30 % |
-| GOOG | Alphabet(Class C) | −18,1 pts | 39 → 32 | · | · | −31 % |
-| NFLX | Netflix, Inc. | −20,2 pts | 40 → 24 ▲ | · | · | −44 % |
-| RDDT | Reddit | −35,5 pts | 41 → 13 ▲ | · | · | −61 % |
-| GTM | ZoomInfo | −42,1 pts | 42 → 43 | · | · | −78 % |
-| ASTS | AST SpaceMobile | −55,5 pts | 43 → 40 | · | · | −80 % |
-| ROKU | Roku, Inc. | — pts | — → — | · | · | — % |
+| TLN | Talen Energy | +39,4 pts | 1 → 3 | ✓ | ✓ | −7 % |
+| BEPC | Brookfield Renewable Partners | +23,2 pts | 2 → 1 | ✓ | · | −14 % |
+| EIX | Edison International | +16,6 pts | 3 → 11 ▼ | ✓ | · | −19 % |
+| WTRG | Essential Utilities | +12,6 pts | 4 → 8 | ✓ | ✓ | −3 % |
+| AWK | American Water Works | +11,9 pts | 5 → 9 | ✓ | ✓ | −3 % |
+| PCG | PG&E Corporation | +10,4 pts | 6 → 5 | ✓ | · | −22 % |
+| WEC | WEC Energy Group | +10,3 pts | 7 → 21 ▼ | ✓ | ✓ | −4 % |
+| ED | Consolidated Edison | +8,1 pts | 8 → 26 ▼ | · | · | −6 % |
+| OGE | OGE Energy | +7,6 pts | 9 → 25 ▼ | · | · | −5 % |
+| DUK | Duke Energy | +6,7 pts | 10 → 24 ▼ | · | · | −5 % |
+| SO | Southern Company | +6,6 pts | 11 → 22 ▼ | · | · | −5 % |
+| CWEN | Clearway Energy (Class C) | +6,4 pts | 12 → 7 | ✓ | · | −19 % |
+| XEL | Xcel Energy | +5,8 pts | 13 → 23 ▼ | · | · | −5 % |
+| NI | NiSource | +4,9 pts | 14 → 32 ▼ | · | · | −12 % |
+| CMS | CMS Energy | +4,9 pts | 15 → 15 | · | · | −12 % |
+| LNT | Alliant Energy | +4,7 pts | 16 → 27 ▼ | · | · | −10 % |
+| PEG | Public Service Enterprise Group | +4,3 pts | 17 → 14 | ✓ | · | −13 % |
+| CEG | Constellation Energy | +4,2 pts | 18 → 6 ▲ | ✓ | · | −25 % |
+| DTE | DTE Energy | +4,1 pts | 19 → 17 | · | · | −12 % |
+| PNW | Pinnacle West Capital | +4,0 pts | 20 → 33 ▼ | · | · | −9 % |
+| CNP | Centerpoint Energy | +3,7 pts | 21 → 13 ▲ | · | · | −11 % |
+| ES | Eversource Energy | +3,5 pts | 22 → 16 | ✓ | ✓ | −5 % |
+| AEE | Ameren | +3,3 pts | 23 → 31 ▼ | · | · | −9 % |
+| EXC | Exelon | +2,7 pts | 24 → 30 | · | · | −11 % |
+| AEP | American Electric Power | +2,6 pts | 25 → 18 | · | · | −9 % |
+| D | Dominion Energy | +2,6 pts | 26 → 19 | · | · | −7 % |
+| NEE | NextEra Energy | +1,8 pts | 27 → 20 | · | · | −14 % |
+| IDA | Idacorp | +1,7 pts | 28 → 36 ▼ | · | · | −12 % |
+| EVRG | Evergy | +1,6 pts | 29 → 35 | · | · | −8 % |
+| NRG | NRG Energy | +1,3 pts | 30 → 2 ▲ | ✓ | · | −41 % |
+| ATO | Atmos Energy | +1,2 pts | 31 → 28 | · | · | −14 % |
+| ETR | Entergy | +0,4 pts | 32 → 29 | · | · | −11 % |
+| FE | FirstEnergy | −1,4 pts | 33 → 37 | · | · | −11 % |
+| PPL | PPL Corporation | −1,6 pts | 34 → 34 | · | · | −15 % |
+| VST | Vistra Corp. | −2,5 pts | 35 → 4 ▲ | ✓ | · | −22 % |
+| SRE | Sempra | −3,6 pts | 36 → 10 ▲ | · | · | −20 % |
+| MDU | MDU Resources | −4,7 pts | 37 → 38 | · | · | −21 % |
+| NFG | National Fuel Gas | −14,6 pts | 38 → 39 | · | · | −28 % |
+| UGI | UGI Corporation | −15,7 pts | 39 → 40 | · | · | −18 % |
+| OKLO | Oklo Inc. | −44,9 pts | 40 → 12 ▲ | · | · | −79 % |
+| AES | AES Corporation | — pts | — → — | · | · | — % |
 
 </details>
 
@@ -295,61 +295,61 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| DLTR | Dollar Tree | +31,9 pts | 1 → 4 | ✓ | ✓ | −5 % |
-| CLX | Clorox | +30,7 pts | 2 → 9 | ✓ | ✓ | −11 % |
-| CASY | Casey's | +28,7 pts | 3 → 3 | ✓ | · | −18 % |
-| CELH | Celsius Holdings | +23,1 pts | 4 → 1 | ✓ | · | −39 % |
-| PFGC | Performance Food Group | +22,6 pts | 5 → 12 | ✓ | ✓ | −5 % |
-| TSN | Tyson Foods | +21,3 pts | 6 → 16 | ✓ | ✓ | −7 % |
-| CART | Maplebear Inc. | +20,8 pts | 7 → 24 ▼ | ✓ | ✓ | −8 % |
-| ELF | e.l.f. Beauty | +20,0 pts | 8 → 13 | · | · | −11 % |
-| PG | Procter & Gamble | +18,4 pts | 9 → 14 | ✓ | ✓ | −3 % |
-| COST | Costco | +18,2 pts | 10 → 32 ▼ | · | · | −8 % |
-| USFD | US Foods | +17,7 pts | 11 → 10 | ✓ | ✓ | −5 % |
-| CHD | Church & Dwight | +15,8 pts | 12 → 19 | ✓ | ✓ | −4 % |
-| DG | Dollar General | +15,4 pts | 13 → 5 | ✓ | ✓ | −9 % |
-| WMT | Walmart | +12,7 pts | 14 → 33 ▼ | · | · | −10 % |
-| STZ | Constellation Brands | +11,9 pts | 15 → 35 ▼ | · | · | −17 % |
-| KR | Kroger | +11,5 pts | 16 → 28 ▼ | ✓ | ✓ | −9 % |
-| EL | Estée Lauder Companies (The) | +10,9 pts | 17 → 11 | · | · | −11 % |
-| CL | Colgate-Palmolive | +9,6 pts | 18 → 29 ▼ | · | · | −7 % |
-| MO | Altria | +8,8 pts | 19 → 18 | ✓ | ✓ | −4 % |
-| COKE | Coca-Cola Consolidated | +8,2 pts | 20 → 7 ▲ | ✓ | ✓ | −4 % |
-| LW | Lamb Weston | +8,2 pts | 21 → 37 ▼ | · | · | −12 % |
-| JBS | JBS N.V. | +7,6 pts | 22 → 2 ▲ | ✓ | · | −23 % |
-| BF-B | Brown–Forman(Class B) | +7,0 pts | 23 → 47 ▼ | · | · | −12 % |
-| TGT | Target Corporation | +6,9 pts | 24 → 8 ▲ | ✓ | ✓ | −9 % |
-| KO | Coca-Cola Company (The) | +6,9 pts | 25 → 31 | · | · | −6 % |
-| KMB | Kimberly-Clark | +6,2 pts | 26 → 25 | · | · | −9 % |
-| REYN | Reynolds Consumer Products | +5,0 pts | 27 → 38 ▼ | · | · | −13 % |
-| PRMB | Primo Brands | +4,8 pts | 28 → 46 ▼ | ✓ | · | −13 % |
-| KDP | Keurig Dr Pepper | +4,5 pts | 29 → 34 | · | · | −14 % |
-| PEP | PepsiCo | +3,4 pts | 30 → 22 | ✓ | · | −17 % |
-| MDLZ | Mondelez International | +2,0 pts | 31 → 36 | · | · | −8 % |
-| BJ | BJ's Wholesale Club | +1,9 pts | 32 → 52 ▼ | · | · | −16 % |
-| SJM | J.M. Smucker Company (The) | +1,7 pts | 33 → 40 | · | · | −9 % |
-| FRPT | Freshpet | +1,2 pts | 34 → 30 | · | · | −27 % |
-| HSY | Hershey Company (The) | +0,4 pts | 35 → 21 ▲ | · | · | −27 % |
-| MNST | Monster Beverage | −1,0 pts | 36 → 17 ▲ | · | · | −12 % |
-| SYY | Sysco | −2,3 pts | 37 → 20 ▲ | · | · | −15 % |
-| KHC | Kraft Heinz | −2,8 pts | 38 → 27 ▲ | · | · | −12 % |
-| TAP | Molson Coors | −3,2 pts | 39 → 45 | · | · | −29 % |
-| PPC | Pilgrim's Pride | −3,9 pts | 40 → 15 ▲ | · | · | −35 % |
-| POST | Post Holdings | −4,3 pts | 41 → 39 | · | · | −35 % |
-| MKC | McCormick & Company | −4,4 pts | 42 → 6 ▲ | · | · | −33 % |
-| CPB | Campbell Soup Company | −5,1 pts | 43 → 53 | · | · | −29 % |
-| PM | Philip Morris International | −5,2 pts | 44 → 43 | · | · | −15 % |
-| SFD | Smithfield Foods | −6,2 pts | 45 → 23 ▲ | · | · | −36 % |
-| HRL | Hormel Foods | −9,0 pts | 46 → 54 | · | · | −28 % |
-| CAG | Conagra Brands | −12,8 pts | 47 → 51 | · | · | −32 % |
-| INGR | Ingredion | −12,8 pts | 48 → 41 | · | · | −28 % |
-| GIS | General Mills | −14,0 pts | 49 → 50 | · | · | −34 % |
-| ACI | Albertsons | −17,3 pts | 50 → 55 | · | · | −43 % |
-| SEB | Seaboard Corporation | −20,1 pts | 51 → 42 | · | · | −42 % |
-| BG | Bunge Global | −23,7 pts | 52 → 44 | · | · | −32 % |
-| ADM | Archer Daniels Midland | −26,2 pts | 53 → 49 | · | · | −29 % |
-| DAR | Darling Ingredients | −26,9 pts | 54 → 48 | · | · | −31 % |
-| SFM | Sprouts Farmers Market | −32,7 pts | 55 → 26 ▲ | · | · | −47 % |
+| DLTR | Dollar Tree | +32,0 pts | 1 → 6 | ✓ | ✓ | −2 % |
+| CLX | Clorox | +30,2 pts | 2 → 14 ▼ | ✓ | ✓ | −11 % |
+| CASY | Casey's | +27,7 pts | 3 → 1 | ✓ | · | −15 % |
+| CELH | Celsius Holdings | +26,2 pts | 4 → 3 | ✓ | · | −37 % |
+| CART | Maplebear Inc. | +23,9 pts | 5 → 30 ▼ | ✓ | ✓ | −7 % |
+| PFGC | Performance Food Group | +23,4 pts | 6 → 10 | ✓ | ✓ | −4 % |
+| TSN | Tyson Foods | +20,5 pts | 7 → 23 ▼ | ✓ | ✓ | −7 % |
+| COST | Costco | +19,8 pts | 8 → 25 ▼ | ✓ | ✓ | −6 % |
+| ELF | e.l.f. Beauty | +19,7 pts | 9 → 21 ▼ | · | · | −11 % |
+| USFD | US Foods | +19,5 pts | 10 → 11 | ✓ | ✓ | −3 % |
+| PG | Procter & Gamble | +18,8 pts | 11 → 9 | ✓ | ✓ | −2 % |
+| CHD | Church & Dwight | +16,4 pts | 12 → 19 | ✓ | ✓ | −4 % |
+| EL | Estée Lauder Companies (The) | +14,9 pts | 13 → 8 | · | · | −9 % |
+| WMT | Walmart | +14,2 pts | 14 → 32 ▼ | · | · | −9 % |
+| KR | Kroger | +13,7 pts | 15 → 17 | ✓ | ✓ | −7 % |
+| DG | Dollar General | +13,5 pts | 16 → 7 | ✓ | ✓ | −8 % |
+| COKE | Coca-Cola Consolidated | +12,6 pts | 17 → 5 ▲ | ✓ | ✓ | +0 % |
+| STZ | Constellation Brands | +12,3 pts | 18 → 35 ▼ | · | · | −16 % |
+| LW | Lamb Weston | +11,0 pts | 19 → 22 | · | · | −11 % |
+| JBS | JBS N.V. | +10,4 pts | 20 → 2 ▲ | ✓ | · | −22 % |
+| MO | Altria | +9,5 pts | 21 → 16 | ✓ | ✓ | −4 % |
+| CL | Colgate-Palmolive | +9,1 pts | 22 → 29 | · | · | −6 % |
+| KDP | Keurig Dr Pepper | +6,7 pts | 23 → 34 ▼ | · | · | −13 % |
+| KO | Coca-Cola Company (The) | +6,5 pts | 24 → 33 | · | · | −6 % |
+| KMB | Kimberly-Clark | +5,9 pts | 25 → 28 | · | · | −8 % |
+| PRMB | Primo Brands | +5,5 pts | 26 → 27 | ✓ | ✓ | −12 % |
+| PEP | PepsiCo | +5,3 pts | 27 → 18 | ✓ | · | −15 % |
+| REYN | Reynolds Consumer Products | +5,1 pts | 28 → 37 | · | · | −11 % |
+| TGT | Target Corporation | +5,0 pts | 29 → 15 ▲ | ✓ | ✓ | −7 % |
+| BF-B | Brown–Forman(Class B) | +4,0 pts | 30 → 49 ▼ | · | · | −11 % |
+| MDLZ | Mondelez International | +2,5 pts | 31 → 36 | · | · | −7 % |
+| FRPT | Freshpet | +2,4 pts | 32 → 45 ▼ | · | · | −26 % |
+| SJM | J.M. Smucker Company (The) | +2,2 pts | 33 → 41 | · | · | −8 % |
+| BJ | BJ's Wholesale Club | +1,4 pts | 34 → 52 ▼ | · | · | −15 % |
+| HSY | Hershey Company (The) | +1,0 pts | 35 → 31 | · | · | −27 % |
+| PPC | Pilgrim's Pride | +0,8 pts | 36 → 4 ▲ | ✓ | · | −32 % |
+| SYY | Sysco | +0,1 pts | 37 → 13 ▲ | · | · | −12 % |
+| MNST | Monster Beverage | −0,6 pts | 38 → 20 ▲ | · | · | −11 % |
+| POST | Post Holdings | −3,1 pts | 39 → 43 | · | · | −34 % |
+| KHC | Kraft Heinz | −3,6 pts | 40 → 42 | · | · | −12 % |
+| MKC | McCormick & Company | −4,1 pts | 41 → 12 ▲ | · | · | −32 % |
+| PM | Philip Morris International | −4,3 pts | 42 → 39 | · | · | −14 % |
+| TAP | Molson Coors | −4,4 pts | 43 → 47 | · | · | −29 % |
+| SFD | Smithfield Foods | −4,5 pts | 44 → 26 ▲ | ✓ | · | −34 % |
+| CPB | Campbell Soup Company | −5,0 pts | 45 → 54 | · | · | −29 % |
+| HRL | Hormel Foods | −10,5 pts | 46 → 55 | · | · | −29 % |
+| CAG | Conagra Brands | −13,7 pts | 47 → 50 | · | · | −32 % |
+| INGR | Ingredion | −13,8 pts | 48 → 38 | · | · | −28 % |
+| ACI | Albertsons | −14,3 pts | 49 → 53 | · | · | −41 % |
+| GIS | General Mills | −16,9 pts | 50 → 51 | · | · | −36 % |
+| SEB | Seaboard Corporation | −18,3 pts | 51 → 40 ▲ | · | · | −42 % |
+| BG | Bunge Global | −26,6 pts | 52 → 44 | · | · | −33 % |
+| DAR | Darling Ingredients | −27,7 pts | 53 → 46 | · | · | −30 % |
+| ADM | Archer Daniels Midland | −29,7 pts | 54 → 48 | · | · | −30 % |
+| SFM | Sprouts Farmers Market | −32,0 pts | 55 → 24 ▲ | · | · | −47 % |
 | KVUE | Kenvue | — pts | — → — | · | · | — % |
 
 </details>
@@ -359,389 +359,389 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| WING | Wingstop | +50,3 pts | 1 → 38 ▼ | ✓ | ✓ | −47 % |
-| SN | SharkNinja | +46,2 pts | 2 → 3 | ✓ | ✓ | −6 % |
-| VFC | VF Corporation | +42,8 pts | 3 → 95 ▼ | · | · | −19 % |
-| ADT | ADT Inc. | +42,4 pts | 4 → 26 | ✓ | ✓ | +0 % |
-| CCL | Carnival Corporation | +32,6 pts | 5 → 11 | ✓ | ✓ | −12 % |
-| OLLI | Ollie's Bargain Outlet | +31,3 pts | 6 → 23 | ✓ | ✓ | −20 % |
-| HAS | Hasbro | +30,4 pts | 7 → 45 ▼ | ✓ | ✓ | −7 % |
-| NCLH | Norwegian Cruise Line Holdings | +26,2 pts | 8 → 13 | ✓ | · | −27 % |
-| CROX | Crocs | +26,0 pts | 9 → 86 ▼ | · | · | −12 % |
-| PVH | PVH Corp. | +25,5 pts | 10 → 47 ▼ | · | · | −11 % |
-| TNL | Travel + Leisure Co. | +24,1 pts | 11 → 21 | ✓ | ✓ | −7 % |
-| CHWY | Chewy | +23,5 pts | 12 → 1 | ✓ | · | −24 % |
-| CPNG | Coupang | +22,4 pts | 13 → 2 | ✓ | · | −28 % |
-| RCL | Royal Caribbean Group | +22,3 pts | 14 → 30 | · | · | −10 % |
-| DPZ | Domino's | +21,3 pts | 15 → 12 | ✓ | ✓ | −16 % |
-| POOL | Pool Corporation | +20,2 pts | 16 → 58 ▼ | · | · | −25 % |
-| YUM | Yum! Brands | +20,0 pts | 17 → 20 | ✓ | ✓ | −4 % |
-| MAR | Marriott International | +19,8 pts | 18 → 69 ▼ | · | · | −8 % |
-| CVNA | Carvana | +19,0 pts | 19 → 5 | ✓ | ✓ | −19 % |
-| CHH | Choice Hotels | +18,9 pts | 20 → 55 ▼ | · | · | −7 % |
-| COLM | Columbia Sportswear | +17,7 pts | 21 → 93 ▼ | · | · | −18 % |
-| ULTA | Ulta Beauty | +17,6 pts | 22 → 51 ▼ | · | · | −12 % |
-| H | Hyatt Hotels | +17,4 pts | 23 → 48 ▼ | ✓ | ✓ | −8 % |
-| DUOL | Duolingo | +16,9 pts | 24 → 6 | ✓ | ✓ | −7 % |
-| HLT | Hilton Worldwide | +15,4 pts | 25 → 67 ▼ | · | · | −8 % |
-| TJX | TJX Companies | +14,1 pts | 26 → 7 | · | · | −17 % |
-| MCD | McDonald's | +14,0 pts | 27 → 19 | ✓ | · | −16 % |
-| VIK | Viking Holdings | +13,8 pts | 28 → 15 | ✓ | ✓ | −11 % |
-| DRI | Darden Restaurants | +12,9 pts | 29 → 31 | ✓ | ✓ | −5 % |
-| LOW | Lowe's | +12,5 pts | 30 → 46 | · | · | −24 % |
-| RL | Ralph Lauren Corporation | +12,1 pts | 31 → 34 | · | · | −9 % |
-| CHDN | Churchill Downs Incorporated | +11,7 pts | 32 → 71 ▼ | ✓ | ✓ | −22 % |
-| AS | Amer Sports | +11,2 pts | 33 → 39 | ✓ | · | −29 % |
-| WH | Wyndham Hotels & Resorts | +10,7 pts | 34 → 68 ▼ | · | · | −16 % |
-| CAVA | Cava Group | +10,6 pts | 35 → 8 ▲ | · | · | −44 % |
-| HD | Home Depot (The) | +10,5 pts | 36 → 44 | · | · | −13 % |
-| TSCO | Tractor Supply Company | +10,3 pts | 37 → 75 ▼ | ✓ | ✓ | −34 % |
-| ABNB | Airbnb | +9,6 pts | 38 → 25 | ✓ | ✓ | −4 % |
-| MAT | Mattel | +8,0 pts | 39 → 63 ▼ | · | · | −36 % |
-| SBUX | Starbucks | +6,9 pts | 40 → 64 ▼ | · | · | −7 % |
-| ONON | On Holding AG | +6,3 pts | 41 → 92 ▼ | · | · | −43 % |
-| AMZN | Amazon | +6,2 pts | 42 → 27 | ✓ | ✓ | −9 % |
-| TXRH | Texas Roadhouse | +5,9 pts | 43 → 59 | · | · | −16 % |
-| TSLA | Tesla, Inc. | +5,7 pts | 44 → 40 | · | · | −23 % |
-| HRB | H&R Block | +5,7 pts | 45 → 43 | · | · | −15 % |
-| DKS | Dick's Sporting Goods | +5,5 pts | 46 → 80 ▼ | · | · | −45 % |
-| QSR | Restaurant Brands International | +5,1 pts | 47 → 9 ▲ | ✓ | ✓ | −4 % |
-| MHK | Mohawk Industries | +4,8 pts | 48 → 79 ▼ | · | · | −15 % |
-| ORLY | O'Reilly Auto Parts | +4,8 pts | 49 → 72 ▼ | · | · | −14 % |
-| AZO | AutoZone | +4,7 pts | 50 → 89 ▼ | · | · | −24 % |
-| BBY | Best Buy | +3,9 pts | 51 → 61 | · | · | −11 % |
-| CMG | Chipotle Mexican Grill | +3,4 pts | 52 → 54 | ✓ | ✓ | −15 % |
-| ARMK | Aramark | +3,2 pts | 53 → 10 ▲ | ✓ | ✓ | −5 % |
-| PLNT | Planet Fitness | +3,2 pts | 54 → 103 ▼ | · | · | −54 % |
-| TPR | Tapestry, Inc. | +1,8 pts | 55 → 73 | · | · | −27 % |
-| BC | Brunswick Corporation | +1,7 pts | 56 → 82 ▼ | · | · | −22 % |
-| BYD | Boyd Gaming | +1,4 pts | 57 → 36 | ✓ | · | −16 % |
-| PAG | Penske Automotive Group | +0,5 pts | 58 → 29 ▲ | ✓ | ✓ | −4 % |
-| ETSY | Etsy | +0,3 pts | 59 → 98 ▼ | · | · | −24 % |
-| CZR | Caesars Entertainment | +0,2 pts | 60 → 24 ▲ | ✓ | ✓ | −3 % |
-| GM | General Motors | −0,2 pts | 61 → 35 ▲ | · | · | −10 % |
-| GRMN | Garmin | −0,3 pts | 62 → 41 | · | · | −12 % |
-| GAP | Gap Inc. | −0,6 pts | 63 → 18 ▲ | · | · | −31 % |
-| PHM | PulteGroup | −1,1 pts | 64 → 77 | · | · | −19 % |
-| TOL | Toll Brothers | −1,1 pts | 65 → 88 ▼ | · | · | −21 % |
-| WYNN | Wynn Resorts | −1,5 pts | 66 → 28 ▲ | ✓ | · | −35 % |
-| GME | GameStop | −2,7 pts | 67 → 104 ▼ | · | · | −24 % |
-| LULU | Lululemon Athletica | −3,1 pts | 68 → 96 ▼ | · | · | −57 % |
-| NKE | Nike, Inc. | −3,2 pts | 69 → 60 | · | · | −47 % |
-| DHI | D. R. Horton | −3,3 pts | 70 → 78 | · | · | −20 % |
-| FND | Floor & Decor | −3,5 pts | 71 → 66 | · | · | −43 % |
-| KMX | CarMax | −3,6 pts | 72 → 4 ▲ | ✓ | ✓ | −12 % |
-| BURL | Burlington Stores | −3,8 pts | 73 → 74 | · | · | −41 % |
-| DECK | Deckers Brands | −3,9 pts | 74 → 84 | · | · | −38 % |
-| MUSA | Murphy USA | −4,9 pts | 75 → 85 | · | · | −22 % |
-| W | Wayfair | −7,8 pts | 76 → 100 ▼ | · | · | −24 % |
-| EBAY | eBay | −7,8 pts | 77 → 102 ▼ | · | · | −20 % |
-| MTN | Vail Resorts | −8,4 pts | 78 → 107 ▼ | · | · | −22 % |
-| SCI | Service Corporation Internationa | −8,9 pts | 79 → 37 ▲ | · | · | −16 % |
-| SGI | Somnigroup International | −9,0 pts | 80 → 32 ▲ | · | · | −40 % |
-| GPC | Genuine Parts Company | −9,9 pts | 81 → 52 ▲ | · | · | −20 % |
-| THO | Thor Industries | −10,4 pts | 82 → 108 ▼ | · | · | −48 % |
-| MGM | MGM Resorts International | −10,5 pts | 83 → 17 ▲ | ✓ | · | −33 % |
-| ROST | Ross Stores | −10,9 pts | 84 → 91 | · | · | −22 % |
-| F | Ford Motor Company | −11,3 pts | 85 → 16 ▲ | · | · | −32 % |
-| AN | AutoNation | −11,6 pts | 86 → 49 ▲ | · | · | −26 % |
-| LVS | Las Vegas Sands | −12,2 pts | 87 → 90 | · | · | −46 % |
-| BBWI | Bath & Body Works, Inc. | −12,5 pts | 88 → 113 ▼ | · | · | −39 % |
-| BKNG | Booking Holdings | −12,6 pts | 89 → 57 ▲ | · | · | −32 % |
-| DASH | DoorDash | −12,9 pts | 90 → 14 ▲ | · | · | −28 % |
-| GNTX | Gentex | −13,1 pts | 91 → 22 ▲ | · | · | −26 % |
-| BIRK | Birkenstock | −13,7 pts | 92 → 114 | · | · | −47 % |
-| M | Macy's, Inc. | −14,4 pts | 93 → 112 | · | · | −29 % |
-| LEN | Lennar(Class A) | −14,4 pts | 94 → 111 | · | · | −45 % |
-| LEN-B | Lennar(Class B) | −14,4 pts | 95 → 109 | · | · | −42 % |
-| LAD | Lithia Motors | −15,1 pts | 96 → 50 ▲ | · | · | −33 % |
-| APTV | Aptiv | −15,8 pts | 97 → 65 ▲ | · | · | −59 % |
-| WSM | Williams-Sonoma, Inc. | −16,4 pts | 98 → 115 | · | · | −33 % |
-| YETI | Yeti Holdings | −17,5 pts | 99 → 101 | · | · | −37 % |
-| EXPE | Expedia Group | −17,7 pts | 100 → 56 ▲ | · | · | −31 % |
-| NVR | NVR, Inc. | −18,2 pts | 101 → 94 | · | · | −38 % |
-| FIVE | Five Below | −18,4 pts | 102 → 106 | · | · | −27 % |
-| MRP | Millrose Properties | −20,2 pts | 103 → 99 | · | · | −28 % |
-| LKQ | LKQ Corporation | −20,4 pts | 104 → 53 ▲ | · | · | −46 % |
-| BROS | Dutch Bros Inc. | −20,7 pts | 105 → 76 ▲ | · | · | −56 % |
-| LEA | Lear Corporation | −20,9 pts | 106 → 87 | · | · | −35 % |
-| RIVN | Rivian | −21,7 pts | 107 → 33 ▲ | · | · | −47 % |
-| BWA | BorgWarner | −22,1 pts | 108 → 42 ▲ | · | · | −37 % |
-| DDS | Dillard's | −22,8 pts | 109 → 97 | · | · | −31 % |
-| LOPE | Grand Canyon Education | −27,6 pts | 110 → 62 ▲ | · | · | −39 % |
-| FLUT | Flutter Entertainment | −28,1 pts | 111 → 81 ▲ | · | · | −69 % |
-| DKNG | DraftKings | −29,5 pts | 112 → 70 ▲ | · | · | −53 % |
-| WHR | Whirlpool Corporation | −30,6 pts | 113 → 105 | · | · | −76 % |
-| BFAM | Bright Horizons | −31,7 pts | 114 → 83 ▲ | · | · | −56 % |
-| QS | QuantumScape | −46,1 pts | 115 → 110 | · | · | −77 % |
+| SN | SharkNinja | +52,2 pts | 1 → 6 | ✓ | ✓ | −4 % |
+| WING | Wingstop | +51,9 pts | 2 → 27 ▼ | ✓ | ✓ | −44 % |
+| ADT | ADT Inc. | +42,1 pts | 3 → 30 ▼ | ✓ | ✓ | −0 % |
+| VFC | VF Corporation | +41,8 pts | 4 → 97 ▼ | · | · | −18 % |
+| CCL | Carnival Corporation | +41,6 pts | 5 → 8 | ✓ | ✓ | −6 % |
+| NCLH | Norwegian Cruise Line Holdings | +35,5 pts | 6 → 7 | ✓ | · | −22 % |
+| RCL | Royal Caribbean Group | +30,1 pts | 7 → 25 | ✓ | ✓ | −5 % |
+| OLLI | Ollie's Bargain Outlet | +29,2 pts | 8 → 28 | ✓ | ✓ | −18 % |
+| HAS | Hasbro | +27,3 pts | 9 → 66 ▼ | · | · | −9 % |
+| PVH | PVH Corp. | +26,9 pts | 10 → 60 ▼ | ✓ | ✓ | −7 % |
+| CHWY | Chewy | +25,8 pts | 11 → 1 | ✓ | · | −23 % |
+| TNL | Travel + Leisure Co. | +25,3 pts | 12 → 32 | ✓ | ✓ | −7 % |
+| CPNG | Coupang | +24,7 pts | 13 → 2 | ✓ | · | −26 % |
+| DPZ | Domino's | +24,3 pts | 14 → 14 | ✓ | ✓ | −13 % |
+| YUM | Yum! Brands | +22,5 pts | 15 → 17 | ✓ | ✓ | −3 % |
+| CVNA | Carvana | +20,9 pts | 16 → 4 | ✓ | ✓ | −17 % |
+| MAR | Marriott International | +20,8 pts | 17 → 64 ▼ | · | · | −7 % |
+| DUOL | Duolingo | +20,0 pts | 18 → 5 | ✓ | ✓ | −5 % |
+| POOL | Pool Corporation | +20,0 pts | 19 → 72 ▼ | · | · | −24 % |
+| DRI | Darden Restaurants | +19,6 pts | 20 → 20 | ✓ | ✓ | +0 % |
+| H | Hyatt Hotels | +19,3 pts | 21 → 61 ▼ | ✓ | ✓ | −8 % |
+| COLM | Columbia Sportswear | +18,1 pts | 22 → 94 ▼ | · | · | −17 % |
+| CHH | Choice Hotels | +17,8 pts | 23 → 73 ▼ | · | · | −7 % |
+| RL | Ralph Lauren Corporation | +17,7 pts | 24 → 23 | ✓ | ✓ | −5 % |
+| CROX | Crocs | +17,4 pts | 25 → 89 ▼ | · | · | −12 % |
+| ULTA | Ulta Beauty | +16,8 pts | 26 → 43 | ✓ | ✓ | −10 % |
+| HLT | Hilton Worldwide | +15,8 pts | 27 → 68 ▼ | · | · | −8 % |
+| VIK | Viking Holdings | +15,2 pts | 28 → 48 | ✓ | ✓ | −10 % |
+| AS | Amer Sports | +14,6 pts | 29 → 49 | ✓ | · | −28 % |
+| MCD | McDonald's | +14,4 pts | 30 → 15 | ✓ | · | −15 % |
+| CHDN | Churchill Downs Incorporated | +13,8 pts | 31 → 46 | ✓ | ✓ | −20 % |
+| LOW | Lowe's | +13,0 pts | 32 → 45 | ✓ | ✓ | −23 % |
+| ABNB | Airbnb | +11,0 pts | 33 → 22 | ✓ | ✓ | −3 % |
+| TJX | TJX Companies | +10,9 pts | 34 → 35 | ✓ | · | −16 % |
+| HD | Home Depot (The) | +10,5 pts | 35 → 38 | · | · | −13 % |
+| CAVA | Cava Group | +10,1 pts | 36 → 9 ▲ | · | · | −42 % |
+| TXRH | Texas Roadhouse | +9,9 pts | 37 → 54 | ✓ | ✓ | −14 % |
+| WH | Wyndham Hotels & Resorts | +9,7 pts | 38 → 65 ▼ | · | · | −15 % |
+| SBUX | Starbucks | +9,0 pts | 39 → 55 | ✓ | ✓ | −5 % |
+| TSCO | Tractor Supply Company | +8,6 pts | 40 → 77 ▼ | · | · | −35 % |
+| QSR | Restaurant Brands International | +8,2 pts | 41 → 11 ▲ | ✓ | ✓ | −3 % |
+| TSLA | Tesla, Inc. | +7,3 pts | 42 → 21 | ✓ | ✓ | −20 % |
+| DKS | Dick's Sporting Goods | +7,3 pts | 43 → 76 ▼ | · | · | −44 % |
+| HRB | H&R Block | +7,2 pts | 44 → 33 | · | · | −13 % |
+| CMG | Chipotle Mexican Grill | +6,5 pts | 45 → 52 | ✓ | ✓ | −13 % |
+| PLNT | Planet Fitness | +5,3 pts | 46 → 101 ▼ | · | · | −53 % |
+| MAT | Mattel | +5,3 pts | 47 → 57 | · | · | −37 % |
+| AMZN | Amazon | +5,2 pts | 48 → 40 | ✓ | ✓ | −7 % |
+| ARMK | Aramark | +4,7 pts | 49 → 13 ▲ | ✓ | ✓ | −4 % |
+| TPR | Tapestry, Inc. | +4,7 pts | 50 → 67 | · | · | −26 % |
+| MHK | Mohawk Industries | +4,5 pts | 51 → 85 ▼ | · | · | −14 % |
+| ONON | On Holding AG | +4,2 pts | 52 → 95 ▼ | · | · | −44 % |
+| BYD | Boyd Gaming | +3,4 pts | 53 → 39 | ✓ | · | −16 % |
+| KMX | CarMax | +3,1 pts | 54 → 3 ▲ | ✓ | ✓ | −6 % |
+| AZO | AutoZone | +2,9 pts | 55 → 92 ▼ | · | · | −25 % |
+| BBY | Best Buy | +2,4 pts | 56 → 53 | · | · | −9 % |
+| ETSY | Etsy | +2,3 pts | 57 → 98 ▼ | · | · | −23 % |
+| BC | Brunswick Corporation | +1,5 pts | 58 → 75 | · | · | −21 % |
+| ORLY | O'Reilly Auto Parts | +1,5 pts | 59 → 74 | · | · | −15 % |
+| GRMN | Garmin | +0,0 pts | 60 → 41 | · | · | −12 % |
+| CZR | Caesars Entertainment | −0,4 pts | 61 → 29 ▲ | ✓ | ✓ | −3 % |
+| AN | AutoNation | −0,5 pts | 62 → 44 | ✓ | · | −24 % |
+| PAG | Penske Automotive Group | −0,7 pts | 63 → 34 ▲ | ✓ | ✓ | −4 % |
+| WYNN | Wynn Resorts | −1,2 pts | 64 → 42 | ✓ | · | −35 % |
+| GM | General Motors | −1,6 pts | 65 → 16 ▲ | ✓ | ✓ | −8 % |
+| GAP | Gap Inc. | −3,1 pts | 66 → 26 ▲ | · | · | −29 % |
+| TOL | Toll Brothers | −3,2 pts | 67 → 87 | · | · | −21 % |
+| PHM | PulteGroup | −4,0 pts | 68 → 78 | · | · | −19 % |
+| W | Wayfair | −5,1 pts | 69 → 88 | · | · | −21 % |
+| DECK | Deckers Brands | −5,1 pts | 70 → 82 | · | · | −37 % |
+| MUSA | Murphy USA | −5,6 pts | 71 → 56 | · | · | −21 % |
+| BURL | Burlington Stores | −5,9 pts | 72 → 81 | · | · | −39 % |
+| GME | GameStop | −6,0 pts | 73 → 109 ▼ | · | · | −24 % |
+| SCI | Service Corporation Internationa | −6,6 pts | 74 → 19 ▲ | · | · | −15 % |
+| MTN | Vail Resorts | −6,7 pts | 75 → 108 ▼ | · | · | −21 % |
+| DHI | D. R. Horton | −6,7 pts | 76 → 83 | · | · | −21 % |
+| FND | Floor & Decor | −7,7 pts | 77 → 80 | · | · | −43 % |
+| THO | Thor Industries | −8,2 pts | 78 → 110 ▼ | · | · | −47 % |
+| SGI | Somnigroup International | −8,4 pts | 79 → 59 | · | · | −39 % |
+| LULU | Lululemon Athletica | −8,9 pts | 80 → 106 ▼ | · | · | −58 % |
+| BKNG | Booking Holdings | −10,0 pts | 81 → 31 ▲ | · | · | −30 % |
+| EBAY | eBay | −10,3 pts | 82 → 104 | · | · | −19 % |
+| LAD | Lithia Motors | −10,6 pts | 83 → 50 ▲ | · | · | −33 % |
+| GPC | Genuine Parts Company | −11,3 pts | 84 → 69 | · | · | −20 % |
+| M | Macy's, Inc. | −11,4 pts | 85 → 112 ▼ | · | · | −26 % |
+| NKE | Nike, Inc. | −11,8 pts | 86 → 93 | · | · | −50 % |
+| BBWI | Bath & Body Works, Inc. | −11,8 pts | 87 → 107 | · | · | −37 % |
+| DASH | DoorDash | −11,8 pts | 88 → 18 ▲ | · | · | −28 % |
+| F | Ford Motor Company | −11,9 pts | 89 → 12 ▲ | · | · | −30 % |
+| GNTX | Gentex | −12,1 pts | 90 → 24 ▲ | · | · | −24 % |
+| MGM | MGM Resorts International | −12,5 pts | 91 → 36 ▲ | ✓ | · | −34 % |
+| LVS | Las Vegas Sands | −12,6 pts | 92 → 86 | · | · | −46 % |
+| ROST | Ross Stores | −13,0 pts | 93 → 96 | · | · | −22 % |
+| BIRK | Birkenstock | −16,2 pts | 94 → 114 | · | · | −47 % |
+| WSM | Williams-Sonoma, Inc. | −16,6 pts | 95 → 115 | · | · | −33 % |
+| APTV | Aptiv | −17,0 pts | 96 → 70 ▲ | · | · | −59 % |
+| BROS | Dutch Bros Inc. | −17,2 pts | 97 → 71 ▲ | · | · | −55 % |
+| EXPE | Expedia Group | −17,4 pts | 98 → 58 ▲ | · | · | −30 % |
+| FIVE | Five Below | −17,7 pts | 99 → 105 | · | · | −26 % |
+| RIVN | Rivian | −18,5 pts | 100 → 10 ▲ | ✓ | · | −44 % |
+| LEN | Lennar(Class A) | −19,2 pts | 101 → 111 | · | · | −47 % |
+| MRP | Millrose Properties | −20,2 pts | 102 → 90 | · | · | −28 % |
+| YETI | Yeti Holdings | −20,4 pts | 103 → 103 | · | · | −38 % |
+| LEN-B | Lennar(Class B) | −20,8 pts | 104 → 113 | · | · | −45 % |
+| LEA | Lear Corporation | −20,8 pts | 105 → 84 | · | · | −34 % |
+| DDS | Dillard's | −21,9 pts | 106 → 100 | · | · | −31 % |
+| NVR | NVR, Inc. | −22,3 pts | 107 → 99 | · | · | −40 % |
+| LKQ | LKQ Corporation | −22,5 pts | 108 → 51 ▲ | · | · | −45 % |
+| BWA | BorgWarner | −22,6 pts | 109 → 37 ▲ | · | · | −36 % |
+| FLUT | Flutter Entertainment | −23,3 pts | 110 → 47 ▲ | · | · | −68 % |
+| DKNG | DraftKings | −24,2 pts | 111 → 63 ▲ | · | · | −53 % |
+| LOPE | Grand Canyon Education | −26,7 pts | 112 → 62 ▲ | · | · | −38 % |
+| BFAM | Bright Horizons | −30,0 pts | 113 → 79 ▲ | · | · | −55 % |
+| WHR | Whirlpool Corporation | −32,9 pts | 114 → 102 | · | · | −76 % |
+| QS | QuantumScape | −45,3 pts | 115 → 91 ▲ | · | · | −75 % |
 
 </details>
 
 <details>
-<summary><b>6. Immobilier</b> — 61 titres</summary>
+<summary><b>6. Industrie</b> — 191 titres</summary>
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| CCI | Crown Castle | +22,5 pts | 1 → 6 | ✓ | ✓ | −3 % |
-| AHR | American Healthcare REIT | +20,6 pts | 2 → 3 | ✓ | ✓ | +0 % |
-| JAN | Janus Living | +19,2 pts | 3 → 2 | ✓ | ✓ | — % |
-| HHH | Howard Hughes Holdings | +17,5 pts | 4 → 59 ▼ | · | · | −15 % |
-| EXR | Extra Space Storage | +15,7 pts | 5 → 30 ▼ | ✓ | ✓ | −3 % |
-| AMT | American Tower | +13,1 pts | 6 → 5 | ✓ | ✓ | +0 % |
-| HST | Host Hotels & Resorts | +12,0 pts | 7 → 53 ▼ | · | · | −8 % |
-| PSA | Public Storage | +11,4 pts | 8 → 36 ▼ | ✓ | ✓ | −5 % |
-| HR | Healthcare Realty Trust | +11,4 pts | 9 → 8 | ✓ | ✓ | −5 % |
-| CUBE | CubeSmart | +11,2 pts | 10 → 45 ▼ | ✓ | ✓ | −6 % |
-| SPG | Simon Property Group | +11,1 pts | 11 → 46 ▼ | ✓ | ✓ | −5 % |
-| KIM | Kimco Realty | +10,4 pts | 12 → 48 ▼ | ✓ | ✓ | −5 % |
-| UDR | UDR, Inc. | +10,1 pts | 13 → 12 | ✓ | · | −8 % |
-| WELL | Welltower | +9,6 pts | 14 → 13 | ✓ | ✓ | −0 % |
-| VNO | Vornado Realty Trust | +7,7 pts | 15 → 4 | ✓ | ✓ | −9 % |
-| BRX | Brixmor Property Group | +7,3 pts | 16 → 44 ▼ | ✓ | · | −9 % |
-| VMRK | Vivmark Residential | +7,1 pts | 17 → 14 | ✓ | ✓ | −4 % |
-| AMH | American Homes 4 Rent | +6,9 pts | 18 → 11 | ✓ | ✓ | −3 % |
-| ADC | Agree Realty | +6,1 pts | 19 → 9 | ✓ | · | −10 % |
-| CUZ | Cousins Properties | +5,5 pts | 20 → 33 ▼ | ✓ | ✓ | −8 % |
-| O | Realty Income | +4,7 pts | 21 → 23 | ✓ | · | −10 % |
-| SUI | Sun Communities | +4,6 pts | 22 → 25 | ✓ | · | −11 % |
-| COLD | Americold | +4,5 pts | 23 → 56 ▼ | · | · | −11 % |
-| EQIX | Equinix | +4,5 pts | 24 → 19 | ✓ | · | −5 % |
-| OHI | Omega Healthcare Investors | +4,4 pts | 25 → 16 | ✓ | ✓ | −5 % |
-| EPR | EPR Properties | +4,1 pts | 26 → 41 ▼ | · | · | −7 % |
-| SBAC | SBA Communications | +3,6 pts | 27 → 7 ▲ | ✓ | · | −16 % |
-| VTR | Ventas, Inc. | +2,9 pts | 28 → 20 | ✓ | ✓ | −10 % |
-| LAMR | Lamar Advertising | +2,7 pts | 29 → 54 ▼ | · | · | −9 % |
-| ELS | Equity Lifestyle Properties | +2,3 pts | 30 → 29 | · | · | −9 % |
-| JLL | Jones Lang LaSalle | +1,6 pts | 31 → 52 ▼ | · | · | −13 % |
-| INVH | Invitation Homes | +1,5 pts | 32 → 21 | ✓ | · | −10 % |
-| REG | Regency Centers | +1,4 pts | 33 → 43 | · | · | −10 % |
-| ESS | Essex Property Trust | +1,4 pts | 34 → 32 | · | · | −8 % |
-| EGP | EastGroup Properties | +1,0 pts | 35 → 22 ▲ | · | · | −11 % |
-| IRM | Iron Mountain | +0,9 pts | 36 → 28 | ✓ | · | −15 % |
-| CSGP | CoStar Group | +0,9 pts | 37 → 34 | · | · | −55 % |
-| VICI | Vici Properties | +0,7 pts | 38 → 40 | · | · | −17 % |
-| STAG | STAG Industrial | +0,3 pts | 39 → 26 ▲ | · | · | −12 % |
-| BXP | BXP, Inc. | −0,1 pts | 40 → 31 | ✓ | ✓ | −13 % |
-| DOC | Healthpeak Properties | −0,4 pts | 41 → 17 ▲ | ✓ | ✓ | −11 % |
-| CPT | Camden Property Trust | −0,9 pts | 42 → 27 ▲ | · | · | −15 % |
-| KRC | Kilroy Realty | −1,0 pts | 43 → 55 ▼ | · | · | −16 % |
-| MAA | Mid-America Apartment Communitie | −1,3 pts | 44 → 24 ▲ | ✓ | · | −15 % |
-| NNN | NNN Reit | −1,3 pts | 45 → 35 | · | · | −17 % |
-| FRT | Federal Realty Investment Trust | −1,4 pts | 46 → 47 | · | · | −13 % |
-| WPC | W. P. Carey | −1,4 pts | 47 → 42 | · | · | −15 % |
-| PLD | Prologis | −2,0 pts | 48 → 10 ▲ | ✓ | · | −13 % |
-| CBRE | CBRE Group | −2,2 pts | 49 → 15 ▲ | ✓ | · | −22 % |
-| DLR | Digital Realty | −3,5 pts | 50 → 39 | · | · | −14 % |
-| GLPI | Gaming and Leisure Properties | −4,7 pts | 51 → 38 ▲ | · | · | −19 % |
-| RYN | Rayonier | −4,8 pts | 52 → 57 | · | · | −20 % |
-| REXR | Rexford Industrial | −6,6 pts | 53 → 37 ▲ | · | · | −11 % |
-| FR | First Industrial Realty Trust | −8,2 pts | 54 → 18 ▲ | · | · | −19 % |
-| WY | Weyerhaeuser | −10,7 pts | 55 → 51 | · | · | −27 % |
-| Z | Zillow(Class C) | −12,4 pts | 56 → 49 | · | · | −61 % |
-| ZG | Zillow(Class A) | −13,5 pts | 57 → 50 | · | · | −61 % |
-| LINE | Lineage, Inc. | −18,5 pts | 58 → 60 | · | · | −31 % |
-| ARE | Alexandria Real Estate Equities | −26,3 pts | 59 → 58 | · | · | −33 % |
-| MPT | Medical Properties Trust | −40,9 pts | 60 → 1 ▲ | · | · | −65 % |
-| FRMI | Fermi Inc. | −55,7 pts | 61 → 61 | · | · | −82 % |
+| FCN | FTI Consulting | +46,4 pts | 1 → 104 ▼ | ✓ | ✓ | −4 % |
+| BAH | Booz Allen Hamilton | +36,6 pts | 2 → 4 | ✓ | ✓ | −2 % |
+| MOD | Modine Manufacturing | +36,2 pts | 3 → 1 | ✓ | · | −18 % |
+| ACM | AECOM | +30,6 pts | 4 → 103 ▼ | ✓ | · | −20 % |
+| SARO | StandardAero | +27,6 pts | 5 → 50 ▼ | ✓ | · | −13 % |
+| AMTM | Amentum | +26,3 pts | 6 → 6 | ✓ | · | −32 % |
+| EXLS | EXL Service | +25,6 pts | 7 → 49 ▼ | ✓ | ✓ | −3 % |
+| MBGL | Mobility Global | +25,4 pts | 8 → 52 ▼ | ✓ | · | — % |
+| CSL | Carlisle Companies | +25,4 pts | 9 → 88 ▼ | ✓ | ✓ | −5 % |
+| LOAR | Loar Holdings | +25,0 pts | 10 → 12 | ✓ | ✓ | −1 % |
+| SITE | SiteOne Landscape Supply | +25,0 pts | 11 → 101 ▼ | ✓ | · | −32 % |
+| ULS | UL Solutions | +24,7 pts | 12 → 57 ▼ | ✓ | · | −23 % |
+| PSN | Parsons Corporation | +24,3 pts | 13 → 28 | ✓ | ✓ | −21 % |
+| G | Genpact | +23,1 pts | 14 → 69 ▼ | ✓ | ✓ | −10 % |
+| APG | APi Group | +22,7 pts | 15 → 41 | ✓ | ✓ | −8 % |
+| ROP | Roper Technologies | +21,7 pts | 16 → 133 ▼ | ✓ | ✓ | −8 % |
+| VLTO | Veralto | +21,3 pts | 17 → 123 ▼ | ✓ | ✓ | −4 % |
+| GXO | GXO Logistics | +20,1 pts | 18 → 89 ▼ | ✓ | ✓ | −15 % |
+| CAR | Avis Budget Group | +18,4 pts | 19 → 20 | ✓ | · | −81 % |
+| ALLE | Allegion | +18,3 pts | 20 → 132 ▼ | ✓ | ✓ | −6 % |
+| TDG | TransDigm Group | +17,8 pts | 21 → 37 | ✓ | · | −13 % |
+| MIDD | Middleby | +17,7 pts | 22 → 150 ▼ | ✓ | ✓ | −9 % |
+| HEI | HEICO(Common) | +17,5 pts | 23 → 63 ▼ | ✓ | ✓ | −7 % |
+| VRSK | Verisk Analytics | +17,4 pts | 24 → 71 ▼ | ✓ | ✓ | −7 % |
+| MWH | SOLV Energy | +17,3 pts | 25 → 22 | ✓ | · | −35 % |
+| HAYW | Hayward Holdings | +17,2 pts | 26 → 180 ▼ | · | · | −13 % |
+| BR | Broadridge Financial Solutions | +17,1 pts | 27 → 58 | ✓ | ✓ | −14 % |
+| FTV | Fortive | +17,1 pts | 28 → 134 ▼ | ✓ | ✓ | −6 % |
+| PNR | Pentair | +16,6 pts | 29 → 159 ▼ | · | · | −39 % |
+| AAON | AAON | +16,2 pts | 30 → 21 | ✓ | · | −40 % |
+| HEI-A | HEICO(Class A) | +15,9 pts | 31 → 65 | ✓ | ✓ | −7 % |
+| ATI | ATI Inc. | +15,4 pts | 32 → 8 | ✓ | ✓ | −9 % |
+| ADP | Automatic Data Processing | +14,9 pts | 33 → 75 ▼ | ✓ | ✓ | −3 % |
+| IR | Ingersoll Rand | +14,9 pts | 34 → 92 ▼ | ✓ | ✓ | −15 % |
+| RRX | Regal Rexnord | +14,3 pts | 35 → 105 ▼ | ✓ | · | −29 % |
+| SAIC | SAIC | +14,3 pts | 36 → 60 | ✓ | ✓ | −10 % |
+| WWD | Woodward, Inc. | +14,0 pts | 37 → 11 | ✓ | · | −16 % |
+| MAS | Masco | +13,9 pts | 38 → 177 ▼ | · | · | −12 % |
+| CR | Crane Co. | +13,7 pts | 39 → 48 | ✓ | ✓ | −2 % |
+| FBIN | Fortune Brands Innovations | +13,6 pts | 40 → 146 ▼ | · | · | −29 % |
+| CTAS | Cintas | +13,6 pts | 41 → 91 ▼ | ✓ | ✓ | −2 % |
+| CACI | CACI | +13,4 pts | 42 → 7 | ✓ | ✓ | −2 % |
+| ROL | Rollins, Inc. | +13,3 pts | 43 → 113 ▼ | ✓ | · | −42 % |
+| GWW | W. W. Grainger | +13,2 pts | 44 → 115 ▼ | ✓ | ✓ | −5 % |
+| MMM | 3M | +13,0 pts | 45 → 74 | ✓ | ✓ | −4 % |
+| R | Ryder | +13,0 pts | 46 → 157 ▼ | · | · | −11 % |
+| FLS | Flowserve | +12,8 pts | 47 → 84 | ✓ | ✓ | −9 % |
+| ITT | ITT Inc. | +12,8 pts | 48 → 31 | ✓ | ✓ | −2 % |
+| ESAB | ESAB | +12,7 pts | 49 → 156 ▼ | · | · | −44 % |
+| TREX | Trex Company, Inc. | +12,7 pts | 50 → 167 ▼ | · | · | −17 % |
+| SWK | Stanley Black & Decker | +12,4 pts | 51 → 182 ▼ | · | · | −15 % |
+| LMT | Lockheed Martin | +12,3 pts | 52 → 55 | ✓ | ✓ | −9 % |
+| GNRC | Generac | +12,2 pts | 53 → 15 ▲ | ✓ | · | −21 % |
+| FERG | Ferguson Enterprises | +12,0 pts | 54 → 148 ▼ | · | · | −10 % |
+| HII | Huntington Ingalls Industries | +11,8 pts | 55 → 39 | ✓ | · | −31 % |
+| SUNB | Sunbelt Rentals | +11,6 pts | 56 → 76 | ✓ | ✓ | −3 % |
+| UPS | United Parcel Service | +11,3 pts | 57 → 112 ▼ | ✓ | ✓ | −8 % |
+| RSG | Republic Services | +11,2 pts | 58 → 125 ▼ | · | · | −5 % |
+| WM | Waste Management, Inc. | +11,2 pts | 59 → 117 ▼ | ✓ | ✓ | −4 % |
+| AWI | Armstrong World Industries | +10,8 pts | 60 → 86 | ✓ | ✓ | −12 % |
+| EMR | Emerson Electric | +10,6 pts | 61 → 99 ▼ | ✓ | ✓ | −5 % |
+| TDY | Teledyne Technologies | +10,5 pts | 62 → 44 | ✓ | ✓ | −4 % |
+| MFP | Midera Food Processing | +10,5 pts | 63 → 64 | ✓ | · | — % |
+| HON | Honeywell Technologies | +10,4 pts | 64 → 81 | ✓ | · | −12 % |
+| URI | United Rentals | +10,2 pts | 65 → 87 | ✓ | ✓ | −8 % |
+| KRMN | Karman Holdings | +9,0 pts | 66 → 19 ▲ | ✓ | · | −67 % |
+| CPRT | Copart | +8,9 pts | 67 → 67 | ✓ | · | −22 % |
+| GE | GE Aerospace | +8,4 pts | 68 → 62 | ✓ | · | −11 % |
+| RBA | RB Global | +8,1 pts | 69 → 127 ▼ | · | · | −23 % |
+| AOS | A. O. Smith | +7,5 pts | 70 → 162 ▼ | · | · | −23 % |
+| NOC | Northrop Grumman | +7,4 pts | 71 → 59 | ✓ | · | −26 % |
+| PWR | Quanta Services | +6,7 pts | 72 → 32 ▲ | ✓ | · | −16 % |
+| FAST | Fastenal | +6,5 pts | 73 → 135 ▼ | · | · | −6 % |
+| HWM | Howmet Aerospace | +6,5 pts | 74 → 33 ▲ | ✓ | · | −18 % |
+| XPO | XPO, Inc. | +6,5 pts | 75 → 108 | ✓ | · | −18 % |
+| LDOS | Leidos | +6,4 pts | 76 → 23 ▲ | ✓ | ✓ | −29 % |
+| RBC | RBC Bearings | +6,3 pts | 77 → 24 ▲ | ✓ | · | −19 % |
+| EXPD | Expeditors International | +5,8 pts | 78 → 45 | ✓ | ✓ | −4 % |
+| LHX | L3Harris | +5,8 pts | 79 → 61 | ✓ | · | −29 % |
+| SSD | Simpson Manufacturing Company | +5,6 pts | 80 → 174 ▼ | · | · | −13 % |
+| OC | Owens Corning | +5,0 pts | 81 → 13 ▲ | ✓ | · | −18 % |
+| LUV | Southwest Airlines | +4,9 pts | 82 → 183 ▼ | · | · | −22 % |
+| DOV | Dover Corporation | +4,9 pts | 83 → 122 ▼ | · | · | −14 % |
+| RTX | RTX Corporation | +4,5 pts | 84 → 70 | ✓ | ✓ | −10 % |
+| IEX | IDEX Corporation | +4,4 pts | 85 → 111 | · | · | −4 % |
+| NDSN | Nordson | +4,3 pts | 86 → 93 | ✓ | ✓ | −4 % |
+| AYI | Acuity Brands | +4,3 pts | 87 → 147 ▼ | · | · | −17 % |
+| EFX | Equifax | +4,2 pts | 88 → 169 ▼ | · | · | −25 % |
+| GD | General Dynamics | +3,6 pts | 89 → 51 ▲ | ✓ | ✓ | −7 % |
+| TTC | Toro Company (The) | +3,6 pts | 90 → 179 ▼ | · | · | −13 % |
+| DAL | Delta Air Lines | +3,0 pts | 91 → 142 ▼ | · | · | −12 % |
+| ITW | Illinois Tool Works | +2,9 pts | 92 → 130 ▼ | · | · | −7 % |
+| DRS | Leonardo DRS | +2,7 pts | 93 → 14 ▲ | ✓ | · | −23 % |
+| HONA | Honeywell Aerospace | +2,7 pts | 94 → 35 ▲ | ✓ | · | — % |
+| AME | Ametek | +2,5 pts | 95 → 82 | ✓ | ✓ | −7 % |
+| ALSN | Allison Transmission | +2,2 pts | 96 → 119 | ✓ | · | −9 % |
+| MSA | MSA Safety | +2,1 pts | 97 → 68 | ✓ | ✓ | −9 % |
+| PH | Parker Hannifin | +1,7 pts | 98 → 77 | ✓ | · | −12 % |
+| WAB | Wabtec | +1,4 pts | 99 → 126 | · | · | −7 % |
+| J | Jacobs Solutions | +1,3 pts | 100 → 171 ▼ | · | · | −9 % |
+| JCI | Johnson Controls | +1,1 pts | 101 → 66 | · | · | −10 % |
+| CSX | CSX Corporation | +0,7 pts | 102 → 166 ▼ | · | · | −9 % |
+| DCI | Donaldson Company | +0,6 pts | 103 → 79 | ✓ | · | −21 % |
+| OTIS | Otis Worldwide | +0,5 pts | 104 → 186 ▼ | · | · | −25 % |
+| LECO | Lincoln Electric | +0,4 pts | 105 → 143 ▼ | · | · | −13 % |
+| UNP | Union Pacific Corporation | +0,2 pts | 106 → 165 ▼ | · | · | −8 % |
+| NSC | Norfolk Southern | −0,2 pts | 107 → 118 | · | · | −10 % |
+| WTS | Watts Water Technologies | −0,4 pts | 108 → 144 | · | · | −11 % |
+| UAL | United Airlines Holdings | −0,8 pts | 109 → 109 | ✓ | · | −22 % |
+| FDXF | FedEx Freight | −1,2 pts | 110 → 170 ▼ | ✓ | · | — % |
+| HUBB | Hubbell Incorporated | −1,5 pts | 111 → 73 ▲ | · | · | −21 % |
+| FDX | FedEx | −1,6 pts | 112 → 160 ▼ | · | · | −11 % |
+| FTAI | FTAI Aviation | −2,0 pts | 113 → 26 ▲ | ✓ | · | −38 % |
+| KBR | KBR, Inc. | −2,1 pts | 114 → 34 ▲ | · | · | −19 % |
+| RHI | Robert Half | −2,4 pts | 115 → 185 ▼ | · | · | −21 % |
+| MSM | MSC Industrial Direct | −2,4 pts | 116 → 43 ▲ | ✓ | ✓ | −10 % |
+| ROK | Rockwell Automation | −2,6 pts | 117 → 97 | · | · | −19 % |
+| TXT | Textron | −2,8 pts | 118 → 154 | · | · | −22 % |
+| AXON | Axon Enterprise | −2,9 pts | 119 → 2 ▲ | ✓ | · | −32 % |
+| TTEK | Tetra Tech | −3,2 pts | 120 → 178 ▼ | · | · | −17 % |
+| LII | Lennox International | −3,4 pts | 121 → 94 | · | · | −39 % |
+| ODFL | Old Dominion Freight Line | −3,4 pts | 122 → 136 | · | · | −32 % |
+| LYFT | Lyft | −3,8 pts | 123 → 189 ▼ | · | · | −25 % |
+| TRU | TransUnion | −3,9 pts | 124 → 173 ▼ | · | · | −20 % |
+| WSC | WillScot Mobile Mini | −4,2 pts | 125 → 181 ▼ | · | · | −39 % |
+| AAL | American Airlines Group | −4,6 pts | 126 → 155 | · | · | −32 % |
+| PAYX | Paychex | −4,9 pts | 127 → 138 | · | · | −13 % |
+| PRIM | Primoris Services Corporation | −5,2 pts | 128 → 17 ▲ | ✓ | · | −64 % |
+| QXO | QXO, Inc. | −5,3 pts | 129 → 120 | · | · | −59 % |
+| WCC | Wesco International | −5,6 pts | 130 → 78 ▲ | · | · | −17 % |
+| POWL | Powell Industries | −5,6 pts | 131 → 38 ▲ | ✓ | · | −48 % |
+| EME | Emcor | −5,8 pts | 132 → 42 ▲ | ✓ | · | −27 % |
+| TT | Trane Technologies | −6,2 pts | 133 → 131 | · | · | −21 % |
+| CHRW | C.H. Robinson | −6,6 pts | 134 → 56 ▲ | ✓ | · | −31 % |
+| JBHT | J. B. Hunt | −6,7 pts | 135 → 129 | · | · | −26 % |
+| BWXT | BWX Technologies | −6,9 pts | 136 → 9 ▲ | ✓ | · | −43 % |
+| OSK | Oshkosh Corporation | −7,6 pts | 137 → 149 | · | · | −24 % |
+| SNA | Snap-on | −7,7 pts | 138 → 158 | · | · | −18 % |
+| ALK | Alaska Air Group | −7,7 pts | 139 → 95 ▲ | · | · | −39 % |
+| AIT | Applied Industrial Technologies | −8,2 pts | 140 → 100 ▲ | · | · | −20 % |
+| WMS | Advanced Drainage Systems | −8,6 pts | 141 → 141 | · | · | −34 % |
+| NXT | Nextpower | −8,7 pts | 142 → 128 | · | · | −51 % |
+| SAIA | Saia | −8,7 pts | 143 → 172 | · | · | −36 % |
+| WSO | Watsco | −8,8 pts | 144 → 176 | · | · | −38 % |
+| GFL | GFL Environmental | −9,0 pts | 145 → 151 | · | · | −15 % |
+| DE | Deere & Company | −9,0 pts | 146 → 139 | · | · | −12 % |
+| CARR | Carrier Global | −9,3 pts | 147 → 161 | · | · | −35 % |
+| TKR | Timken Company | −9,4 pts | 148 → 90 ▲ | · | · | −27 % |
+| GGG | Graco Inc. | −9,6 pts | 149 → 140 | · | · | −26 % |
+| CLH | Clean Harbors | −9,7 pts | 150 → 102 ▲ | · | · | −13 % |
+| KEX | Kirby Corporation | −9,9 pts | 151 → 121 | · | · | −18 % |
+| PCAR | Paccar | −9,9 pts | 152 → 85 ▲ | · | · | −23 % |
+| ST | Sensata Technologies | −10,3 pts | 153 → 96 ▲ | · | · | −29 % |
+| MTZ | MasTec | −10,8 pts | 154 → 46 ▲ | ✓ | · | −58 % |
+| GTES | Gates Corporation | −10,9 pts | 155 → 175 | · | · | −23 % |
+| HXL | Hexcel | −11,3 pts | 156 → 98 ▲ | · | · | −29 % |
+| GEV | GE Vernova | −11,6 pts | 157 → 47 ▲ | ✓ | · | −30 % |
+| RKLB | Rocket Lab | −11,7 pts | 158 → 18 ▲ | ✓ | · | −60 % |
+| XYL | Xylem Inc. | −11,8 pts | 159 → 106 ▲ | · | · | −34 % |
+| KNX | Knight-Swift | −12,0 pts | 160 → 168 | · | · | −29 % |
+| CW | Curtiss-Wright | −13,1 pts | 161 → 36 ▲ | ✓ | · | −38 % |
+| MLI | Mueller Industries | −13,2 pts | 162 → 124 ▲ | · | · | −25 % |
+| CNM | Core & Main | −13,2 pts | 163 → 187 | · | · | −37 % |
+| VMI | Valmont Industries | −14,3 pts | 164 → 116 ▲ | · | · | −30 % |
+| LSTR | Landstar | −14,9 pts | 165 → 153 | · | · | −35 % |
+| CNH | CNH Industrial | −15,1 pts | 166 → 72 ▲ | · | · | −20 % |
+| SPXC | SPX Technologies | −15,6 pts | 167 → 54 ▲ | · | · | −38 % |
+| UBER | Uber | −15,7 pts | 168 → 188 | · | · | −32 % |
+| AVAV | AeroVironment | −16,0 pts | 169 → 3 ▲ | ✓ | · | −65 % |
+| SNDR | Schneider National | −16,3 pts | 170 → 163 | · | · | −29 % |
+| CMI | Cummins | −17,0 pts | 171 → 83 ▲ | · | · | −40 % |
+| ETN | Eaton Corporation | −17,9 pts | 172 → 110 ▲ | · | · | −27 % |
+| UHAL-B | U-Haul(Series N) | −18,0 pts | 173 → 137 | · | · | −30 % |
+| BLDR | Builders FirstSource | −18,1 pts | 174 → 191 | · | · | −63 % |
+| UHAL | U-Haul | −19,4 pts | 175 → 152 | · | · | −31 % |
+| NVT | nVent Electric | −20,2 pts | 176 → 29 ▲ | · | · | −34 % |
+| VRT | Vertiv | −20,6 pts | 177 → 114 ▲ | · | · | −49 % |
+| BA | Boeing | −20,7 pts | 178 → 145 | · | · | −38 % |
+| ECG | Everus Construction Group | −20,7 pts | 179 → 53 ▲ | · | · | −47 % |
+| AGCO | AGCO | −21,4 pts | 180 → 184 | · | · | −31 % |
+| PL | Planet Labs | −22,2 pts | 181 → 30 ▲ | ✓ | · | −74 % |
+| FIX | Comfort Systems USA | −22,7 pts | 182 → 40 ▲ | · | · | −41 % |
+| BE | Bloom Energy | −24,3 pts | 183 → 5 ▲ | ✓ | · | −38 % |
+| CAT | Caterpillar Inc. | −28,4 pts | 184 → 80 ▲ | · | · | −46 % |
+| KTOS | Kratos Defense & Security Soluti | −29,8 pts | 185 → 27 ▲ | · | · | −74 % |
+| VICR | Vicor Corporation | −33,1 pts | 186 → 107 ▲ | · | · | −62 % |
+| FPS | Forgent Power Solutions | −35,6 pts | 187 → 16 ▲ | ✓ | · | −62 % |
+| DY | Dycom Industries | −35,9 pts | 188 → 190 | · | · | −66 % |
+| STRL | Sterling Infrastructure | −37,4 pts | 189 → 10 ▲ | · | · | −68 % |
+| XE | X-energy | −41,8 pts | 190 → 164 | · | · | — % |
+| IESC | IES Holdings | −42,1 pts | 191 → 25 ▲ | · | · | −54 % |
 
 </details>
 
 <details>
-<summary><b>7. Industrie</b> — 191 titres</summary>
+<summary><b>7. Immobilier</b> — 61 titres</summary>
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| FCN | FTI Consulting | +42,8 pts | 1 → 87 ▼ | ✓ | ✓ | −4 % |
-| MOD | Modine Manufacturing | +40,4 pts | 2 → 1 | ✓ | · | −17 % |
-| BAH | Booz Allen Hamilton | +31,8 pts | 3 → 7 | ✓ | ✓ | −7 % |
-| ACM | AECOM | +31,1 pts | 4 → 66 ▼ | ✓ | · | −20 % |
-| GNRC | Generac | +30,6 pts | 5 → 5 | ✓ | · | −23 % |
-| SITE | SiteOne Landscape Supply | +28,2 pts | 6 → 72 ▼ | ✓ | · | −31 % |
-| CSL | Carlisle Companies | +26,3 pts | 7 → 51 ▼ | ✓ | ✓ | −6 % |
-| SARO | StandardAero | +23,9 pts | 8 → 45 | ✓ | · | −14 % |
-| MBGL | Mobility Global | +23,8 pts | 9 → 54 ▼ | ✓ | · | — % |
-| APG | APi Group | +23,0 pts | 10 → 33 | ✓ | ✓ | −9 % |
-| ULS | UL Solutions | +22,5 pts | 11 → 76 ▼ | ✓ | · | −25 % |
-| AMTM | Amentum | +22,4 pts | 12 → 11 | ✓ | · | −36 % |
-| PSN | Parsons Corporation | +22,2 pts | 13 → 16 | ✓ | · | −22 % |
-| VLTO | Veralto | +21,1 pts | 14 → 126 ▼ | ✓ | ✓ | −4 % |
-| EXLS | EXL Service | +20,7 pts | 15 → 83 ▼ | ✓ | ✓ | −6 % |
-| GXO | GXO Logistics | +20,3 pts | 16 → 84 ▼ | ✓ | ✓ | −16 % |
-| LOAR | Loar Holdings | +20,3 pts | 17 → 34 | ✓ | ✓ | −5 % |
-| ROP | Roper Technologies | +19,5 pts | 18 → 159 ▼ | · | · | −10 % |
-| ALLE | Allegion | +18,9 pts | 19 → 133 ▼ | ✓ | ✓ | −6 % |
-| G | Genpact | +18,1 pts | 20 → 128 ▼ | · | · | −13 % |
-| PNR | Pentair | +17,1 pts | 21 → 118 ▼ | ✓ | · | −39 % |
-| MIDD | Middleby | +16,9 pts | 22 → 129 ▼ | ✓ | ✓ | −9 % |
-| AAON | AAON | +16,7 pts | 23 → 17 | ✓ | · | −41 % |
-| HAYW | Hayward Holdings | +16,6 pts | 24 → 162 ▼ | · | · | −13 % |
-| TDG | TransDigm Group | +16,6 pts | 25 → 37 | ✓ | · | −14 % |
-| IR | Ingersoll Rand | +16,5 pts | 26 → 78 ▼ | ✓ | ✓ | −16 % |
-| ITT | ITT Inc. | +16,3 pts | 27 → 25 | ✓ | ✓ | −3 % |
-| FTV | Fortive | +15,9 pts | 28 → 134 ▼ | · | · | −7 % |
-| HEI | HEICO(Common) | +15,7 pts | 29 → 59 | ✓ | ✓ | −8 % |
-| BR | Broadridge Financial Solutions | +15,6 pts | 30 → 61 | ✓ | ✓ | −14 % |
-| FBIN | Fortune Brands Innovations | +15,3 pts | 31 → 132 ▼ | · | · | −28 % |
-| MWH | SOLV Energy | +14,4 pts | 32 → 27 | ✓ | · | −37 % |
-| WWD | Woodward, Inc. | +14,2 pts | 33 → 8 | ✓ | · | −17 % |
-| RRX | Regal Rexnord | +14,1 pts | 34 → 57 | ✓ | · | −29 % |
-| MAS | Masco | +14,0 pts | 35 → 171 ▼ | · | · | −12 % |
-| HEI-A | HEICO(Class A) | +14,0 pts | 36 → 81 ▼ | ✓ | ✓ | −9 % |
-| CTAS | Cintas | +13,9 pts | 37 → 64 | ✓ | ✓ | −1 % |
-| FLS | Flowserve | +13,8 pts | 38 → 60 | ✓ | ✓ | −11 % |
-| CR | Crane Co. | +13,7 pts | 39 → 28 | ✓ | ✓ | −3 % |
-| VRSK | Verisk Analytics | +13,7 pts | 40 → 92 ▼ | ✓ | ✓ | −8 % |
-| ADP | Automatic Data Processing | +13,6 pts | 41 → 93 ▼ | ✓ | ✓ | −4 % |
-| CAR | Avis Budget Group | +13,2 pts | 42 → 36 | ✓ | · | −82 % |
-| R | Ryder | +13,1 pts | 43 → 154 ▼ | · | · | −12 % |
-| AWI | Armstrong World Industries | +12,9 pts | 44 → 55 | ✓ | ✓ | −12 % |
-| UPS | United Parcel Service | +12,8 pts | 45 → 108 ▼ | ✓ | ✓ | −8 % |
-| MMM | 3M | +12,8 pts | 46 → 85 ▼ | ✓ | ✓ | −6 % |
-| TREX | Trex Company, Inc. | +12,8 pts | 47 → 151 ▼ | · | · | −18 % |
-| FERG | Ferguson Enterprises | +12,6 pts | 48 → 135 ▼ | · | · | −10 % |
-| ESAB | ESAB | +12,4 pts | 49 → 163 ▼ | · | · | −45 % |
-| GWW | W. W. Grainger | +12,2 pts | 50 → 143 ▼ | · | · | −7 % |
-| SUNB | Sunbelt Rentals | +11,9 pts | 51 → 103 ▼ | ✓ | ✓ | −6 % |
-| SWK | Stanley Black & Decker | +11,2 pts | 52 → 181 ▼ | · | · | −17 % |
-| ATI | ATI Inc. | +11,2 pts | 53 → 6 ▲ | ✓ | ✓ | −10 % |
-| CACI | CACI | +11,1 pts | 54 → 15 ▲ | ✓ | ✓ | −5 % |
-| WM | Waste Management, Inc. | +11,0 pts | 55 → 124 ▼ | ✓ | ✓ | −5 % |
-| SAIC | SAIC | +11,0 pts | 56 → 79 | · | · | −14 % |
-| RSG | Republic Services | +10,6 pts | 57 → 149 ▼ | · | · | −6 % |
-| EMR | Emerson Electric | +10,3 pts | 58 → 90 | · | · | −6 % |
-| TDY | Teledyne Technologies | +10,2 pts | 59 → 32 | ✓ | ✓ | −5 % |
-| ROL | Rollins, Inc. | +10,2 pts | 60 → 140 ▼ | ✓ | · | −43 % |
-| RBA | RB Global | +9,9 pts | 61 → 96 | ✓ | · | −22 % |
-| LMT | Lockheed Martin | +9,8 pts | 62 → 104 ▼ | · | · | −12 % |
-| RBC | RBC Bearings | +9,1 pts | 63 → 19 ▲ | ✓ | · | −19 % |
-| MFP | Midera Food Processing | +8,3 pts | 64 → 12 ▲ | ✓ | · | — % |
-| HII | Huntington Ingalls Industries | +8,1 pts | 65 → 86 | ✓ | · | −34 % |
-| AOS | A. O. Smith | +7,7 pts | 66 → 146 ▼ | · | · | −23 % |
-| HON | Honeywell Technologies | +7,5 pts | 67 → 71 | ✓ | · | −14 % |
-| URI | United Rentals | +7,4 pts | 68 → 107 ▼ | · | · | −10 % |
-| XPO | XPO, Inc. | +7,2 pts | 69 → 97 | · | · | −19 % |
-| FAST | Fastenal | +7,0 pts | 70 → 147 ▼ | · | · | −7 % |
-| GE | GE Aerospace | +6,9 pts | 71 → 62 | ✓ | · | −13 % |
-| EXPD | Expeditors International | +6,6 pts | 72 → 43 | ✓ | ✓ | −4 % |
-| HWM | Howmet Aerospace | +6,6 pts | 73 → 14 ▲ | ✓ | · | −18 % |
-| SSD | Simpson Manufacturing Company | +6,4 pts | 74 → 167 ▼ | · | · | −13 % |
-| CPRT | Copart | +6,4 pts | 75 → 48 | ✓ | · | −22 % |
-| LUV | Southwest Airlines | +6,2 pts | 76 → 180 ▼ | · | · | −24 % |
-| PWR | Quanta Services | +6,1 pts | 77 → 24 ▲ | ✓ | · | −17 % |
-| LDOS | Leidos | +5,2 pts | 78 → 40 ▲ | ✓ | ✓ | −31 % |
-| DOV | Dover Corporation | +5,0 pts | 79 → 131 ▼ | · | · | −15 % |
-| AYI | Acuity Brands | +4,9 pts | 80 → 152 ▼ | · | · | −18 % |
-| TTC | Toro Company (The) | +4,4 pts | 81 → 178 ▼ | · | · | −12 % |
-| NOC | Northrop Grumman | +4,1 pts | 82 → 106 | ✓ | · | −28 % |
-| NDSN | Nordson | +4,1 pts | 83 → 94 | · | · | −6 % |
-| LHX | L3Harris | +4,1 pts | 84 → 102 | · | · | −31 % |
-| HONA | Honeywell Aerospace | +3,9 pts | 85 → 42 ▲ | ✓ | · | — % |
-| DAL | Delta Air Lines | +3,9 pts | 86 → 153 ▼ | · | · | −14 % |
-| OC | Owens Corning | +3,5 pts | 87 → 9 ▲ | ✓ | · | −18 % |
-| IEX | IDEX Corporation | +3,5 pts | 88 → 120 | · | · | −5 % |
-| ALSN | Allison Transmission | +3,2 pts | 89 → 113 | ✓ | · | −10 % |
-| WAB | Wabtec | +3,2 pts | 90 → 123 | · | · | −7 % |
-| ITW | Illinois Tool Works | +2,8 pts | 91 → 136 ▼ | · | · | −8 % |
-| AME | Ametek | +2,8 pts | 92 → 73 | · | · | −8 % |
-| EFX | Equifax | +2,6 pts | 93 → 172 ▼ | · | · | −26 % |
-| MSA | MSA Safety | +2,1 pts | 94 → 41 ▲ | ✓ | ✓ | −9 % |
-| PH | Parker Hannifin | +2,0 pts | 95 → 75 | · | · | −13 % |
-| J | Jacobs Solutions | +1,6 pts | 96 → 177 ▼ | · | · | −10 % |
-| LECO | Lincoln Electric | +1,4 pts | 97 → 156 ▼ | · | · | −13 % |
-| JCI | Johnson Controls | +1,0 pts | 98 → 53 ▲ | · | · | −11 % |
-| GD | General Dynamics | +1,0 pts | 99 → 70 | ✓ | ✓ | −9 % |
-| RTX | RTX Corporation | +0,9 pts | 100 → 98 | ✓ | ✓ | −12 % |
-| WTS | Watts Water Technologies | +0,9 pts | 101 → 115 | · | · | −11 % |
-| DCI | Donaldson Company | +0,9 pts | 102 → 58 ▲ | ✓ | · | −21 % |
-| UNP | Union Pacific Corporation | +0,4 pts | 103 → 160 ▼ | · | · | −9 % |
-| DRS | Leonardo DRS | +0,1 pts | 104 → 23 ▲ | ✓ | · | −26 % |
-| NSC | Norfolk Southern | +0,1 pts | 105 → 114 | · | · | −11 % |
-| FDX | FedEx | +0,0 pts | 106 → 164 ▼ | · | · | −11 % |
-| OTIS | Otis Worldwide | −0,1 pts | 107 → 183 ▼ | · | · | −26 % |
-| UAL | United Airlines Holdings | −0,3 pts | 108 → 109 | · | · | −23 % |
-| CSX | CSX Corporation | −0,5 pts | 109 → 173 ▼ | · | · | −11 % |
-| FDXF | FedEx Freight | −0,8 pts | 110 → 179 ▼ | · | · | — % |
-| HUBB | Hubbell Incorporated | −1,5 pts | 111 → 69 ▲ | · | · | −23 % |
-| KRMN | Karman Holdings | −2,2 pts | 112 → 74 ▲ | ✓ | · | −69 % |
-| FTAI | FTAI Aviation | −2,4 pts | 113 → 31 ▲ | ✓ | · | −40 % |
-| NXT | Nextpower | −2,5 pts | 114 → 138 | · | · | −52 % |
-| TXT | Textron | −2,8 pts | 115 → 145 | · | · | −23 % |
-| WSC | WillScot Mobile Mini | −2,9 pts | 116 → 176 ▼ | · | · | −40 % |
-| ODFL | Old Dominion Freight Line | −3,0 pts | 117 → 119 | · | · | −32 % |
-| MSM | MSC Industrial Direct | −3,0 pts | 118 → 105 | · | · | −13 % |
-| KBR | KBR, Inc. | −3,6 pts | 119 → 68 ▲ | · | · | −21 % |
-| LII | Lennox International | −3,8 pts | 120 → 49 ▲ | · | · | −40 % |
-| GFL | GFL Environmental | −3,9 pts | 121 → 175 ▼ | · | · | −15 % |
-| CHRW | C.H. Robinson | −4,0 pts | 122 → 35 ▲ | ✓ | · | −30 % |
-| RHI | Robert Half | −4,2 pts | 123 → 189 ▼ | · | · | −23 % |
-| AAL | American Airlines Group | −4,7 pts | 124 → 168 ▼ | · | · | −34 % |
-| QXO | QXO, Inc. | −4,8 pts | 125 → 139 | · | · | −61 % |
-| TTEK | Tetra Tech | −4,9 pts | 126 → 182 ▼ | · | · | −19 % |
-| ROK | Rockwell Automation | −5,0 pts | 127 → 99 | · | · | −21 % |
-| TRU | TransUnion | −5,1 pts | 128 → 174 ▼ | · | · | −20 % |
-| WCC | Wesco International | −5,3 pts | 129 → 89 ▲ | · | · | −18 % |
-| PAYX | Paychex | −6,0 pts | 130 → 157 | · | · | −14 % |
-| POWL | Powell Industries | −6,0 pts | 131 → 22 ▲ | ✓ | · | −48 % |
-| JBHT | J. B. Hunt | −6,5 pts | 132 → 116 | · | · | −26 % |
-| LYFT | Lyft | −6,5 pts | 133 → 186 ▼ | · | · | −27 % |
-| TT | Trane Technologies | −6,6 pts | 134 → 137 | · | · | −22 % |
-| ALK | Alaska Air Group | −6,7 pts | 135 → 80 ▲ | · | · | −39 % |
-| AIT | Applied Industrial Technologies | −7,0 pts | 136 → 100 | · | · | −20 % |
-| EME | Emcor | −7,1 pts | 137 → 38 ▲ | ✓ | · | −28 % |
-| OSK | Oshkosh Corporation | −7,4 pts | 138 → 141 | · | · | −24 % |
-| DE | Deere & Company | −7,4 pts | 139 → 158 | · | · | −13 % |
-| WSO | Watsco | −7,5 pts | 140 → 166 | · | · | −38 % |
-| SNA | Snap-on | −7,7 pts | 141 → 155 | · | · | −18 % |
-| BWXT | BWX Technologies | −7,7 pts | 142 → 13 ▲ | ✓ | · | −44 % |
-| TKR | Timken Company | −8,1 pts | 143 → 63 ▲ | · | · | −27 % |
-| GGG | Graco Inc. | −8,1 pts | 144 → 121 | · | · | −26 % |
-| CARR | Carrier Global | −8,4 pts | 145 → 142 | · | · | −35 % |
-| PRIM | Primoris Services Corporation | −8,7 pts | 146 → 46 ▲ | ✓ | · | −66 % |
-| KEX | Kirby Corporation | −8,8 pts | 147 → 117 | · | · | −19 % |
-| WMS | Advanced Drainage Systems | −9,2 pts | 148 → 144 | · | · | −35 % |
-| GTES | Gates Corporation | −9,5 pts | 149 → 165 | · | · | −23 % |
-| SAIA | Saia | −9,6 pts | 150 → 170 | · | · | −37 % |
-| ST | Sensata Technologies | −9,9 pts | 151 → 88 ▲ | · | · | −30 % |
-| KNX | Knight-Swift | −10,1 pts | 152 → 161 | · | · | −29 % |
-| RKLB | Rocket Lab | −10,2 pts | 153 → 52 ▲ | ✓ | · | −62 % |
-| XYL | Xylem Inc. | −10,6 pts | 154 → 82 ▲ | · | · | −34 % |
-| AXON | Axon Enterprise | −10,8 pts | 155 → 2 ▲ | ✓ | · | −36 % |
-| CLH | Clean Harbors | −11,1 pts | 156 → 122 | · | · | −14 % |
-| CNM | Core & Main | −11,7 pts | 157 → 184 | · | · | −36 % |
-| PCAR | Paccar | −11,7 pts | 158 → 110 ▲ | · | · | −25 % |
-| GEV | GE Vernova | −12,2 pts | 159 → 50 ▲ | · | · | −31 % |
-| LSTR | Landstar | −12,6 pts | 160 → 130 | · | · | −35 % |
-| HXL | Hexcel | −13,2 pts | 161 → 56 ▲ | · | · | −29 % |
-| MLI | Mueller Industries | −13,3 pts | 162 → 125 | · | · | −26 % |
-| AVAV | AeroVironment | −13,7 pts | 163 → 3 ▲ | ✓ | · | −66 % |
-| CW | Curtiss-Wright | −13,7 pts | 164 → 29 ▲ | ✓ | · | −38 % |
-| VMI | Valmont Industries | −14,1 pts | 165 → 101 ▲ | · | · | −31 % |
-| CNH | CNH Industrial | −14,5 pts | 166 → 65 ▲ | · | · | −20 % |
-| SPXC | SPX Technologies | −15,3 pts | 167 → 47 ▲ | · | · | −39 % |
-| SNDR | Schneider National | −15,6 pts | 168 → 148 | · | · | −29 % |
-| ETN | Eaton Corporation | −15,7 pts | 169 → 112 ▲ | · | · | −28 % |
-| UBER | Uber | −16,3 pts | 170 → 188 | · | · | −33 % |
-| CMI | Cummins | −16,4 pts | 171 → 77 ▲ | · | · | −40 % |
-| MTZ | MasTec | −16,4 pts | 172 → 30 ▲ | ✓ | · | −57 % |
-| UHAL-B | U-Haul(Series N) | −16,6 pts | 173 → 127 ▲ | · | · | −30 % |
-| NVT | nVent Electric | −17,9 pts | 174 → 21 ▲ | · | · | −35 % |
-| UHAL | U-Haul | −18,0 pts | 175 → 150 | · | · | −32 % |
-| ECG | Everus Construction Group | −18,3 pts | 176 → 39 ▲ | · | · | −47 % |
-| BLDR | Builders FirstSource | −19,3 pts | 177 → 190 | · | · | −63 % |
-| VICR | Vicor Corporation | −19,6 pts | 178 → 67 ▲ | · | · | −61 % |
-| VRT | Vertiv | −19,8 pts | 179 → 91 ▲ | · | · | −49 % |
-| BE | Bloom Energy | −20,7 pts | 180 → 4 ▲ | ✓ | · | −39 % |
-| AGCO | AGCO | −20,9 pts | 181 → 185 | · | · | −33 % |
-| PL | Planet Labs | −22,6 pts | 182 → 111 ▲ | · | · | −76 % |
-| FIX | Comfort Systems USA | −23,0 pts | 183 → 20 ▲ | · | · | −41 % |
-| BA | Boeing | −23,9 pts | 184 → 169 | · | · | −40 % |
-| CAT | Caterpillar Inc. | −26,4 pts | 185 → 95 ▲ | · | · | −46 % |
-| KTOS | Kratos Defense & Security Soluti | −30,8 pts | 186 → 44 ▲ | · | · | −75 % |
-| FPS | Forgent Power Solutions | −31,5 pts | 187 → 18 ▲ | · | · | −63 % |
-| STRL | Sterling Infrastructure | −33,4 pts | 188 → 10 ▲ | · | · | −68 % |
-| DY | Dycom Industries | −36,4 pts | 189 → 191 | · | · | −66 % |
-| XE | X-energy | −39,1 pts | 190 → 187 | · | · | — % |
-| IESC | IES Holdings | −42,9 pts | 191 → 26 ▲ | · | · | −54 % |
+| CCI | Crown Castle | +23,5 pts | 1 → 3 | ✓ | ✓ | −1 % |
+| JAN | Janus Living | +19,7 pts | 2 → 2 | ✓ | ✓ | — % |
+| AHR | American Healthcare REIT | +19,5 pts | 3 → 5 | ✓ | ✓ | −0 % |
+| HHH | Howard Hughes Holdings | +17,1 pts | 4 → 60 ▼ | · | · | −16 % |
+| AMT | American Tower | +14,1 pts | 5 → 7 | ✓ | ✓ | +0 % |
+| EXR | Extra Space Storage | +13,2 pts | 6 → 26 ▼ | ✓ | ✓ | −3 % |
+| HR | Healthcare Realty Trust | +10,7 pts | 7 → 9 | ✓ | ✓ | −6 % |
+| HST | Host Hotels & Resorts | +10,6 pts | 8 → 54 ▼ | · | · | −8 % |
+| KIM | Kimco Realty | +10,5 pts | 9 → 44 ▼ | ✓ | ✓ | −4 % |
+| UDR | UDR, Inc. | +9,6 pts | 10 → 14 | ✓ | · | −8 % |
+| WELL | Welltower | +9,4 pts | 11 → 15 | ✓ | ✓ | −0 % |
+| SPG | Simon Property Group | +9,4 pts | 12 → 46 ▼ | ✓ | ✓ | −5 % |
+| CUBE | CubeSmart | +9,1 pts | 13 → 43 ▼ | ✓ | ✓ | −6 % |
+| PSA | Public Storage | +8,7 pts | 14 → 33 ▼ | ✓ | ✓ | −5 % |
+| VNO | Vornado Realty Trust | +6,2 pts | 15 → 6 | ✓ | ✓ | −10 % |
+| BRX | Brixmor Property Group | +6,1 pts | 16 → 48 ▼ | · | · | −9 % |
+| AMH | American Homes 4 Rent | +5,9 pts | 17 → 12 | ✓ | ✓ | −4 % |
+| ADC | Agree Realty | +5,8 pts | 18 → 17 | ✓ | · | −10 % |
+| VMRK | Vivmark Residential | +5,5 pts | 19 → 11 | ✓ | ✓ | −5 % |
+| SBAC | SBA Communications | +4,5 pts | 20 → 4 ▲ | ✓ | · | −14 % |
+| SUI | Sun Communities | +3,9 pts | 21 → 23 | ✓ | · | −11 % |
+| CSGP | CoStar Group | +3,9 pts | 22 → 18 | · | · | −55 % |
+| EPR | EPR Properties | +3,7 pts | 23 → 41 ▼ | ✓ | ✓ | −7 % |
+| LAMR | Lamar Advertising | +3,7 pts | 24 → 51 ▼ | · | · | −8 % |
+| CUZ | Cousins Properties | +3,5 pts | 25 → 39 ▼ | · | · | −9 % |
+| COLD | Americold | +3,5 pts | 26 → 55 ▼ | · | · | −9 % |
+| EQIX | Equinix | +3,2 pts | 27 → 19 | ✓ | · | −5 % |
+| VTR | Ventas, Inc. | +2,8 pts | 28 → 20 | ✓ | ✓ | −10 % |
+| O | Realty Income | +2,8 pts | 29 → 28 | ✓ | · | −10 % |
+| JLL | Jones Lang LaSalle | +2,4 pts | 30 → 53 ▼ | · | · | −12 % |
+| OHI | Omega Healthcare Investors | +2,1 pts | 31 → 21 | ✓ | ✓ | −5 % |
+| ELS | Equity Lifestyle Properties | +1,2 pts | 32 → 29 | · | · | −9 % |
+| INVH | Invitation Homes | +0,8 pts | 33 → 16 ▲ | · | · | −10 % |
+| ESS | Essex Property Trust | +0,7 pts | 34 → 35 | · | · | −9 % |
+| REG | Regency Centers | +0,5 pts | 35 → 40 | · | · | −10 % |
+| DOC | Healthpeak Properties | +0,3 pts | 36 → 8 ▲ | ✓ | ✓ | −9 % |
+| VICI | Vici Properties | −0,8 pts | 37 → 38 | · | · | −17 % |
+| BXP | BXP, Inc. | −0,8 pts | 38 → 37 | ✓ | ✓ | −13 % |
+| IRM | Iron Mountain | −0,8 pts | 39 → 24 ▲ | ✓ | · | −14 % |
+| KRC | Kilroy Realty | −1,4 pts | 40 → 56 ▼ | · | · | −16 % |
+| FRT | Federal Realty Investment Trust | −1,6 pts | 41 → 45 | · | · | −13 % |
+| CPT | Camden Property Trust | −2,0 pts | 42 → 27 ▲ | · | · | −16 % |
+| MAA | Mid-America Apartment Communitie | −2,2 pts | 43 → 22 ▲ | · | · | −16 % |
+| STAG | STAG Industrial | −2,4 pts | 44 → 34 | · | · | −13 % |
+| EGP | EastGroup Properties | −2,5 pts | 45 → 30 ▲ | · | · | −12 % |
+| NNN | NNN Reit | −2,7 pts | 46 → 36 | · | · | −17 % |
+| WPC | W. P. Carey | −2,9 pts | 47 → 47 | · | · | −16 % |
+| CBRE | CBRE Group | −3,4 pts | 48 → 13 ▲ | ✓ | · | −22 % |
+| PLD | Prologis | −4,0 pts | 49 → 10 ▲ | ✓ | · | −13 % |
+| GLPI | Gaming and Leisure Properties | −5,3 pts | 50 → 32 ▲ | · | · | −20 % |
+| DLR | Digital Realty | −5,6 pts | 51 → 42 | ✓ | · | −13 % |
+| REXR | Rexford Industrial | −5,6 pts | 52 → 31 ▲ | · | · | −10 % |
+| RYN | Rayonier | −6,0 pts | 53 → 58 | · | · | −21 % |
+| Z | Zillow(Class C) | −10,5 pts | 54 → 50 | · | · | −61 % |
+| FR | First Industrial Realty Trust | −10,7 pts | 55 → 25 ▲ | · | · | −19 % |
+| WY | Weyerhaeuser | −11,6 pts | 56 → 49 | · | · | −27 % |
+| ZG | Zillow(Class A) | −11,6 pts | 57 → 52 | · | · | −61 % |
+| LINE | Lineage, Inc. | −19,1 pts | 58 → 59 | · | · | −31 % |
+| ARE | Alexandria Real Estate Equities | −30,9 pts | 59 → 57 | · | · | −33 % |
+| MPT | Medical Properties Trust | −40,4 pts | 60 → 1 ▲ | · | · | −62 % |
+| FRMI | Fermi Inc. | −57,9 pts | 61 → 61 | · | · | −82 % |
 
 </details>
 
@@ -750,163 +750,163 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| LSCC | Lattice Semiconductor | +71,3 pts | 1 → 1 | ✓ | · | +0 % |
-| PTC | PTC Inc. | +50,7 pts | 2 → 90 ▼ | ✓ | ✓ | −0 % |
-| PCOR | Procore | +42,7 pts | 3 → 94 ▼ | ✓ | ✓ | −9 % |
-| ZS | Zscaler | +41,1 pts | 4 → 4 | ✓ | ✓ | −11 % |
-| S | SentinelOne | +39,1 pts | 5 → 2 | ✓ | ✓ | −5 % |
-| UI | Ubiquiti | +38,7 pts | 6 → 29 | ✓ | · | −27 % |
-| APP | AppLovin | +38,5 pts | 7 → 41 ▼ | ✓ | · | −39 % |
-| VNT | Vontier | +35,5 pts | 8 → 95 ▼ | ✓ | ✓ | −8 % |
-| MPWR | Monolithic Power Systems | +35,1 pts | 9 → 34 | ✓ | · | −9 % |
-| P | Everpure | +30,8 pts | 10 → 18 | ✓ | ✓ | −19 % |
-| KD | Kyndryl | +30,1 pts | 11 → 71 ▼ | ✓ | ✓ | −40 % |
-| EPAM | EPAM Systems | +28,1 pts | 12 → 105 ▼ | ✓ | ✓ | −33 % |
-| BILL | Bill.com | +26,9 pts | 13 → 111 ▼ | ✓ | ✓ | −6 % |
-| SAIL | SailPoint | +26,8 pts | 14 → 13 | ✓ | ✓ | −6 % |
-| SNPS | Synopsys | +26,0 pts | 15 → 53 ▼ | ✓ | ✓ | −11 % |
-| ENTG | Entegris | +24,8 pts | 16 → 39 | ✓ | ✓ | −12 % |
-| PANW | Palo Alto Networks | +24,7 pts | 17 → 3 | ✓ | ✓ | −1 % |
-| BSY | Bentley Systems | +23,9 pts | 18 → 137 ▼ | · | · | −16 % |
-| CCC | CCC Intelligent Solutions | +22,8 pts | 19 → 91 ▼ | ✓ | ✓ | −10 % |
-| CDW | CDW | +21,4 pts | 20 → 45 | ✓ | ✓ | −2 % |
-| MSI | Motorola Solutions | +21,1 pts | 21 → 62 ▼ | ✓ | ✓ | −2 % |
-| PCTY | Paylocity | +18,9 pts | 22 → 97 ▼ | ✓ | ✓ | −8 % |
-| RMBS | Rambus | +18,1 pts | 23 → 24 | ✓ | · | −44 % |
-| CSCO | Cisco | +17,4 pts | 24 → 11 | ✓ | ✓ | −3 % |
-| KVYO | Klaviyo | +16,2 pts | 25 → 146 ▼ | · | · | −44 % |
-| TYL | Tyler Technologies | +16,2 pts | 26 → 98 ▼ | ✓ | ✓ | −14 % |
-| CDNS | Cadence Design Systems | +15,8 pts | 27 → 64 ▼ | ✓ | · | −23 % |
-| IBM | IBM | +15,5 pts | 28 → 33 | ✓ | ✓ | −17 % |
-| AVGO | Broadcom | +15,5 pts | 29 → 40 | ✓ | · | −19 % |
-| RBRK | Rubrik | +14,7 pts | 30 → 30 | ✓ | ✓ | −12 % |
-| ACN | Accenture | +14,4 pts | 31 → 131 ▼ | · | · | −24 % |
-| OKTA | Okta, Inc. | +13,8 pts | 32 → 22 | ✓ | ✓ | −8 % |
-| NET | Cloudflare | +13,4 pts | 33 → 12 | ✓ | ✓ | −5 % |
-| U | Unity Technologies | +13,1 pts | 34 → 117 ▼ | ✓ | ✓ | −13 % |
-| TXN | Texas Instruments | +12,8 pts | 35 → 96 ▼ | ✓ | ✓ | −12 % |
-| PLTR | Palantir Technologies | +12,4 pts | 36 → 19 | ✓ | ✓ | −7 % |
-| DOCU | DocuSign | +11,9 pts | 37 → 77 ▼ | · | · | −12 % |
-| ANET | Arista Networks | +11,9 pts | 38 → 32 | ✓ | ✓ | +0 % |
-| RAL | Ralliant | +11,1 pts | 39 → 47 | ✓ | ✓ | −2 % |
-| MANH | Manhattan Associates | +10,6 pts | 40 → 123 ▼ | · | · | −11 % |
-| VRSN | Verisign | +9,5 pts | 41 → 58 | ✓ | ✓ | −4 % |
-| MTSI | MACOM Technology Solutions | +8,4 pts | 42 → 28 | ✓ | · | −34 % |
-| AKAM | Akamai Technologies | +8,3 pts | 43 → 10 ▲ | ✓ | · | −30 % |
-| VIAV | Viavi Solutions | +7,9 pts | 44 → 20 | ✓ | · | −33 % |
-| GSAT | Globalstar | +7,5 pts | 45 → 87 ▼ | ✓ | ✓ | +0 % |
-| ON | ON Semiconductor | +7,0 pts | 46 → 69 | ✓ | · | −47 % |
-| INGM | Ingram Micro | +6,2 pts | 47 → 88 ▼ | ✓ | · | −13 % |
-| IOT | Samsara | +6,0 pts | 48 → 52 | ✓ | ✓ | −5 % |
-| PAYC | Paycom | +5,8 pts | 49 → 107 ▼ | · | · | −13 % |
-| ALGM | Allegro MicroSystems | +5,4 pts | 50 → 21 | ✓ | · | −50 % |
-| FTNT | Fortinet | +5,2 pts | 51 → 6 ▲ | ✓ | ✓ | −8 % |
-| FFIV | F5, Inc. | +5,0 pts | 52 → 5 ▲ | ✓ | ✓ | −8 % |
-| TOST | Toast, Inc. | +4,5 pts | 53 → 108 ▼ | · | · | −13 % |
-| JBL | Jabil | +4,3 pts | 54 → 14 ▲ | ✓ | · | −20 % |
-| KEYS | Keysight | +3,3 pts | 55 → 36 | ✓ | · | −15 % |
-| GTLB | GitLab | +2,3 pts | 56 → 44 | · | · | −14 % |
-| Q | Qnity Electronics | +1,9 pts | 57 → 83 | ✓ | · | −34 % |
-| GEN | Gen Digital | +1,8 pts | 58 → 66 | ✓ | ✓ | −6 % |
-| ADI | Analog Devices | +1,2 pts | 59 → 115 ▼ | · | · | −18 % |
-| APH | Amphenol | +1,0 pts | 60 → 86 | · | · | −13 % |
-| FN | Fabrinet | +0,8 pts | 61 → 17 ▲ | ✓ | · | −47 % |
-| CRWD | CrowdStrike | +0,6 pts | 62 → 50 | ✓ | ✓ | −14 % |
-| NTAP | Netapp | +0,5 pts | 63 → 49 | ✓ | ✓ | −20 % |
-| GDDY | GoDaddy | +0,4 pts | 64 → 124 ▼ | · | · | −22 % |
-| LFUS | Littelfuse | +0,1 pts | 65 → 72 | ✓ | · | −19 % |
-| ADSK | Autodesk | −0,1 pts | 66 → 143 ▼ | · | · | −27 % |
-| COHR | Coherent Corp. | −0,2 pts | 67 → 7 ▲ | ✓ | · | −33 % |
-| AAPL | Apple Inc. | −0,3 pts | 68 → 122 ▼ | · | · | −8 % |
-| AMD | Advanced Micro Devices | −0,3 pts | 69 → 89 | ✓ | ✓ | −22 % |
-| TRMB | Trimble Inc. | −0,9 pts | 70 → 63 | · | · | −31 % |
-| OLED | Universal Display Corporation | −2,2 pts | 71 → 138 ▼ | · | · | −43 % |
-| SSNC | SS&C Technologies | −2,3 pts | 72 → 92 | · | · | −13 % |
-| SITM | SiTime | −2,7 pts | 73 → 15 ▲ | ✓ | · | −41 % |
-| ZM | Zoom Communications | −2,9 pts | 74 → 104 | · | · | −21 % |
-| AFRM | Affirm Holdings | −3,6 pts | 75 → 38 ▲ | ✓ | ✓ | −20 % |
-| ZBRA | Zebra Technologies | −4,6 pts | 76 → 73 | · | · | −17 % |
-| CTSH | Cognizant | −4,8 pts | 77 → 101 | · | · | −31 % |
-| SANM | Sanmina Corporation | −4,9 pts | 78 → 25 ▲ | ✓ | · | −35 % |
-| GFS | GlobalFoundries | −5,3 pts | 79 → 81 | · | · | −55 % |
-| RNG | RingCentral | −5,5 pts | 80 → 110 | · | · | −20 % |
-| DBX | Dropbox | −5,7 pts | 81 → 78 | · | · | −10 % |
-| CRUS | Cirrus Logic | −5,7 pts | 82 → 113 ▼ | · | · | −38 % |
-| MU | Micron Technology | −6,5 pts | 83 → 26 ▲ | ✓ | · | −29 % |
-| MKSI | MKS Instruments | −6,7 pts | 84 → 59 | ✓ | · | −51 % |
-| SNX | TD Synnex | −6,7 pts | 85 → 76 | ✓ | ✓ | −17 % |
-| FOUR | Shift4 | −6,7 pts | 86 → 116 | · | · | −42 % |
-| AEIS | Advanced Energy | −7,1 pts | 87 → 48 ▲ | ✓ | · | −40 % |
-| MCHP | Microchip Technology | −7,2 pts | 88 → 56 ▲ | · | · | −37 % |
-| APPF | AppFolio | −7,4 pts | 89 → 109 | · | · | −14 % |
-| SWKS | Skyworks Solutions | −7,4 pts | 90 → 126 ▼ | · | · | −14 % |
-| DT | Dynatrace | −7,9 pts | 91 → 35 ▲ | · | · | −23 % |
-| QCOM | Qualcomm | −7,9 pts | 92 → 85 | ✓ | · | −32 % |
-| WDC | Western Digital | −8,1 pts | 93 → 8 ▲ | ✓ | · | −49 % |
-| KLAC | KLA Corporation | −8,8 pts | 94 → 65 | · | · | −50 % |
-| WU | Western Union | −8,9 pts | 95 → 106 | · | · | −37 % |
-| GWRE | Guidewire Software | −9,0 pts | 96 → 129 ▼ | · | · | −36 % |
-| ESTC | Elastic NV | −9,2 pts | 97 → 112 | · | · | −28 % |
-| MSFT | Microsoft | −9,6 pts | 98 → 139 ▼ | · | · | −21 % |
-| IONQ | IonQ | −9,6 pts | 99 → 9 ▲ | ✓ | · | −54 % |
-| IPGP | IPG Photonics | −9,6 pts | 100 → 55 ▲ | · | · | −55 % |
-| HPQ | HP Inc. | −9,8 pts | 101 → 80 | · | · | −18 % |
-| DLB | Dolby Laboratories | −10,5 pts | 102 → 135 ▼ | · | · | −24 % |
-| ALAB | Astera Labs | −11,0 pts | 103 → 43 ▲ | ✓ | · | −51 % |
-| IT | Gartner | −11,0 pts | 104 → 125 | · | · | −34 % |
-| CIEN | Ciena | −11,8 pts | 105 → 42 ▲ | · | · | −52 % |
-| DDOG | Datadog | −12,1 pts | 106 → 23 ▲ | · | · | −31 % |
-| WDAY | Workday, Inc. | −12,8 pts | 107 → 132 | · | · | −26 % |
-| INTU | Intuit | −12,8 pts | 108 → 144 ▼ | · | · | −59 % |
-| SNOW | Snowflake Inc. | −13,2 pts | 109 → 67 ▲ | · | · | −23 % |
-| AVT | Avnet | −14,2 pts | 110 → 99 | · | · | −26 % |
-| ORCL | Oracle Corporation | −15,2 pts | 111 → 68 ▲ | ✓ | · | −51 % |
-| HPE | Hewlett Packard Enterprise | −15,6 pts | 112 → 79 ▲ | · | · | −36 % |
-| ARW | Arrow Electronics | −16,6 pts | 113 → 118 | · | · | −28 % |
-| CGNX | Cognex Corporation | −17,3 pts | 114 → 82 ▲ | · | · | −32 % |
-| ADBE | Adobe Inc. | −18,5 pts | 115 → 142 | · | · | −43 % |
-| FLEX | Flex Ltd. | −18,5 pts | 116 → 27 ▲ | ✓ | · | −46 % |
-| FORM | FormFactor, Inc. | −18,9 pts | 117 → 84 ▲ | · | · | −47 % |
-| ONTO | Onto Innovation | −19,6 pts | 118 → 100 | · | · | −49 % |
-| AMAT | Applied Materials | −20,6 pts | 119 → 119 | · | · | −55 % |
-| GLW | Corning Inc. | −21,4 pts | 120 → 75 ▲ | · | · | −56 % |
-| FSLR | First Solar | −21,7 pts | 121 → 102 | · | · | −53 % |
-| MRVL | Marvell Technology | −22,4 pts | 122 → 31 ▲ | · | · | −44 % |
-| LITE | Lumentum | −23,2 pts | 123 → 16 ▲ | ✓ | · | −38 % |
-| TER | Teradyne | −24,5 pts | 124 → 51 ▲ | · | · | −47 % |
-| LRCX | Lam Research | −25,0 pts | 125 → 114 | · | · | −54 % |
-| TWLO | Twilio | −25,1 pts | 126 → 128 | · | · | −41 % |
-| DOX | Amdocs | −25,3 pts | 127 → 70 ▲ | · | · | −45 % |
-| PEGA | Pegasystems | −25,4 pts | 128 → 133 | · | · | −56 % |
-| SMTC | Semtech | −25,5 pts | 129 → 37 ▲ | ✓ | · | −37 % |
-| AMKR | Amkor Technology | −26,6 pts | 130 → 93 ▲ | · | · | −64 % |
-| MDB | MongoDB Inc. | −27,6 pts | 131 → 130 | · | · | −43 % |
-| NTNX | Nutanix | −28,2 pts | 132 → 141 | · | · | −35 % |
-| SMCI | Supermicro | −30,3 pts | 133 → 61 ▲ | · | · | −49 % |
-| HUBS | HubSpot | −30,6 pts | 134 → 155 | · | · | −60 % |
-| TEAM | Atlassian | −31,5 pts | 135 → 127 | · | · | −43 % |
-| DOCN | DigitalOcean | −31,6 pts | 136 → 60 ▲ | · | · | −54 % |
-| WULF | TeraWulf | −32,3 pts | 137 → 136 | · | · | −64 % |
-| CRDO | Credo Technology Group | −33,0 pts | 138 → 140 | · | · | −65 % |
-| PATH | UiPath | −33,4 pts | 139 → 156 | · | · | −52 % |
-| FIG | Figma | −34,3 pts | 140 → 149 | · | · | −62 % |
-| TTMI | TTM Technologies | −34,3 pts | 141 → 46 ▲ | · | · | −67 % |
-| NVDA | Nvidia | −34,8 pts | 142 → 134 | · | · | −42 % |
-| FICO | Fair Isaac | −35,4 pts | 143 → 120 | · | · | −64 % |
-| CRM | Salesforce | −35,5 pts | 144 → 152 | · | · | −40 % |
-| DELL | Dell Technologies | −37,1 pts | 145 → 54 ▲ | · | · | −40 % |
-| CRWV | CoreWeave | −37,4 pts | 146 → 74 ▲ | · | · | −63 % |
-| ENPH | Enphase Energy | −38,7 pts | 147 → 121 | · | · | −70 % |
-| INTC | Intel | −41,3 pts | 148 → 57 ▲ | · | · | −58 % |
-| NOW | ServiceNow | −42,7 pts | 149 → 145 | · | · | −50 % |
-| CRCL | Circle Internet Group | −43,5 pts | 150 → 151 | · | · | −66 % |
-| BMNR | Bitmine Immersion Technologies | −44,4 pts | 151 → 154 | · | · | −62 % |
-| AUR | Aurora Innovation | −46,3 pts | 152 → 147 | · | · | −60 % |
-| SNDK | SanDisk | −48,5 pts | 153 → 103 ▲ | · | · | −67 % |
-| APLD | Applied Digital | −51,8 pts | 154 → 153 | · | · | −77 % |
-| MSTR | MicroStrategy | −52,7 pts | 155 → 157 | · | · | −70 % |
-| AAOI | Applied Optoelectronics | −60,8 pts | 156 → 150 | · | · | −83 % |
-| IREN | IREN | −68,4 pts | 157 → 148 | · | · | −81 % |
+| LSCC | Lattice Semiconductor | +70,5 pts | 1 → 1 | ✓ | · | +0 % |
+| APP | AppLovin | +52,8 pts | 2 → 15 | ✓ | · | −33 % |
+| S | SentinelOne | +46,6 pts | 3 → 3 | ✓ | ✓ | +0 % |
+| PTC | PTC Inc. | +45,6 pts | 4 → 96 ▼ | ✓ | ✓ | −1 % |
+| PCOR | Procore | +44,6 pts | 5 → 106 ▼ | ✓ | ✓ | −8 % |
+| ZS | Zscaler | +44,0 pts | 6 → 5 | ✓ | ✓ | −6 % |
+| VNT | Vontier | +36,3 pts | 7 → 103 ▼ | ✓ | ✓ | −6 % |
+| SAIL | SailPoint | +35,6 pts | 8 → 20 | ✓ | ✓ | −0 % |
+| UI | Ubiquiti | +35,1 pts | 9 → 32 | ✓ | · | −25 % |
+| KD | Kyndryl | +34,2 pts | 10 → 45 ▼ | ✓ | ✓ | −37 % |
+| MPWR | Monolithic Power Systems | +31,6 pts | 11 → 33 | ✓ | · | −9 % |
+| EPAM | EPAM Systems | +31,1 pts | 12 → 99 ▼ | ✓ | ✓ | −31 % |
+| PANW | Palo Alto Networks | +29,9 pts | 13 → 6 | ✓ | ✓ | +0 % |
+| BILL | Bill.com | +29,3 pts | 14 → 132 ▼ | ✓ | ✓ | −7 % |
+| P | Everpure | +28,4 pts | 15 → 10 | ✓ | ✓ | −15 % |
+| SNPS | Synopsys | +26,1 pts | 16 → 48 ▼ | ✓ | ✓ | −10 % |
+| CDW | CDW | +25,2 pts | 17 → 49 ▼ | ✓ | ✓ | +0 % |
+| BSY | Bentley Systems | +23,7 pts | 18 → 140 ▼ | · | · | −15 % |
+| MSI | Motorola Solutions | +21,7 pts | 19 → 64 ▼ | ✓ | ✓ | −1 % |
+| RBRK | Rubrik | +21,6 pts | 20 → 29 | ✓ | ✓ | −3 % |
+| PCTY | Paylocity | +19,7 pts | 21 → 95 ▼ | ✓ | ✓ | −7 % |
+| TYL | Tyler Technologies | +19,3 pts | 22 → 100 ▼ | ✓ | ✓ | −12 % |
+| U | Unity Technologies | +19,3 pts | 23 → 86 ▼ | ✓ | ✓ | −8 % |
+| CSCO | Cisco | +19,2 pts | 24 → 9 | ✓ | ✓ | +0 % |
+| ENTG | Entegris | +18,8 pts | 25 → 46 | ✓ | ✓ | −13 % |
+| KVYO | Klaviyo | +18,3 pts | 26 → 149 ▼ | · | · | −44 % |
+| OKTA | Okta, Inc. | +17,7 pts | 27 → 41 | ✓ | ✓ | −4 % |
+| RAL | Ralliant | +17,6 pts | 28 → 30 | ✓ | ✓ | +0 % |
+| ACN | Accenture | +17,6 pts | 29 → 108 ▼ | · | · | −21 % |
+| IBM | IBM | +17,1 pts | 30 → 25 | ✓ | ✓ | −15 % |
+| CCC | CCC Intelligent Solutions | +16,7 pts | 31 → 94 ▼ | ✓ | ✓ | −10 % |
+| TXN | Texas Instruments | +16,7 pts | 32 → 84 ▼ | ✓ | ✓ | −9 % |
+| PLTR | Palantir Technologies | +15,8 pts | 33 → 11 | ✓ | ✓ | −2 % |
+| CDNS | Cadence Design Systems | +15,4 pts | 34 → 67 ▼ | ✓ | · | −22 % |
+| MANH | Manhattan Associates | +14,6 pts | 35 → 114 ▼ | · | · | −8 % |
+| DOCU | DocuSign | +14,1 pts | 36 → 72 ▼ | ✓ | ✓ | −9 % |
+| RMBS | Rambus | +13,4 pts | 37 → 19 | ✓ | · | −43 % |
+| ANET | Arista Networks | +13,3 pts | 38 → 35 | ✓ | ✓ | +0 % |
+| AVGO | Broadcom | +12,7 pts | 39 → 50 | ✓ | · | −19 % |
+| NET | Cloudflare | +12,2 pts | 40 → 18 | ✓ | ✓ | −2 % |
+| AKAM | Akamai Technologies | +11,2 pts | 41 → 12 | ✓ | · | −26 % |
+| FTNT | Fortinet | +9,9 pts | 42 → 4 ▲ | ✓ | ✓ | −3 % |
+| VRSN | Verisign | +9,7 pts | 43 → 59 | ✓ | ✓ | −2 % |
+| IOT | Samsara | +8,4 pts | 44 → 53 | ✓ | ✓ | −3 % |
+| TOST | Toast, Inc. | +7,6 pts | 45 → 110 ▼ | · | · | −11 % |
+| PAYC | Paycom | +7,6 pts | 46 → 98 ▼ | · | · | −11 % |
+| GEN | Gen Digital | +6,3 pts | 47 → 74 | ✓ | ✓ | −2 % |
+| GSAT | Globalstar | +6,2 pts | 48 → 90 ▼ | ✓ | ✓ | +0 % |
+| JBL | Jabil | +5,7 pts | 49 → 14 ▲ | ✓ | · | −19 % |
+| ON | ON Semiconductor | +5,0 pts | 50 → 63 | ✓ | · | −46 % |
+| FFIV | F5, Inc. | +4,4 pts | 51 → 7 ▲ | ✓ | ✓ | −5 % |
+| VIAV | Viavi Solutions | +4,1 pts | 52 → 23 | ✓ | · | −35 % |
+| GDDY | GoDaddy | +3,8 pts | 53 → 102 ▼ | · | · | −20 % |
+| CRWD | CrowdStrike | +3,8 pts | 54 → 60 | ✓ | ✓ | −9 % |
+| ALGM | Allegro MicroSystems | +3,5 pts | 55 → 28 | ✓ | · | −51 % |
+| INGM | Ingram Micro | +3,4 pts | 56 → 79 | ✓ | · | −11 % |
+| MTSI | MACOM Technology Solutions | +3,2 pts | 57 → 21 ▲ | ✓ | · | −34 % |
+| SSNC | SS&C Technologies | +3,1 pts | 58 → 55 | ✓ | ✓ | −8 % |
+| GTLB | GitLab | +2,2 pts | 59 → 39 | ✓ | ✓ | −11 % |
+| ADSK | Autodesk | +1,8 pts | 60 → 143 ▼ | · | · | −26 % |
+| FN | Fabrinet | +1,6 pts | 61 → 24 ▲ | ✓ | · | −48 % |
+| ADI | Analog Devices | +1,5 pts | 62 → 115 ▼ | · | · | −17 % |
+| NTAP | Netapp | +0,7 pts | 63 → 40 | ✓ | ✓ | −17 % |
+| APH | Amphenol | +0,4 pts | 64 → 81 | ✓ | ✓ | −11 % |
+| KEYS | Keysight | +0,3 pts | 65 → 36 | ✓ | · | −14 % |
+| AAPL | Apple Inc. | +0,2 pts | 66 → 116 ▼ | · | · | −6 % |
+| COHR | Coherent Corp. | −1,0 pts | 67 → 8 ▲ | ✓ | · | −31 % |
+| FOUR | Shift4 | −1,0 pts | 68 → 93 | · | · | −39 % |
+| LFUS | Littelfuse | −1,2 pts | 69 → 83 | ✓ | · | −19 % |
+| Q | Qnity Electronics | −1,2 pts | 70 → 97 | ✓ | · | −34 % |
+| TRMB | Trimble Inc. | −1,7 pts | 71 → 76 | · | · | −31 % |
+| AFRM | Affirm Holdings | −2,9 pts | 72 → 38 ▲ | ✓ | · | −20 % |
+| CTSH | Cognizant | −3,1 pts | 73 → 80 | · | · | −30 % |
+| APPF | AppFolio | −3,4 pts | 74 → 89 | · | · | −10 % |
+| OLED | Universal Display Corporation | −4,2 pts | 75 → 138 ▼ | · | · | −43 % |
+| ZM | Zoom Communications | −4,3 pts | 76 → 119 ▼ | · | · | −21 % |
+| ZBRA | Zebra Technologies | −5,5 pts | 77 → 82 | · | · | −16 % |
+| DBX | Dropbox | −5,9 pts | 78 → 85 | · | · | −10 % |
+| AMD | Advanced Micro Devices | −6,0 pts | 79 → 113 ▼ | ✓ | ✓ | −21 % |
+| SANM | Sanmina Corporation | −6,3 pts | 80 → 34 ▲ | ✓ | · | −35 % |
+| RNG | RingCentral | −6,7 pts | 81 → 107 | · | · | −19 % |
+| SNX | TD Synnex | −6,8 pts | 82 → 66 | ✓ | ✓ | −15 % |
+| IT | Gartner | −7,2 pts | 83 → 109 | · | · | −31 % |
+| DT | Dynatrace | −7,5 pts | 84 → 43 ▲ | · | · | −21 % |
+| WU | Western Union | −7,7 pts | 85 → 112 | · | · | −36 % |
+| CRUS | Cirrus Logic | −8,1 pts | 86 → 121 ▼ | · | · | −38 % |
+| GWRE | Guidewire Software | −8,2 pts | 87 → 118 ▼ | · | · | −36 % |
+| MCHP | Microchip Technology | −8,2 pts | 88 → 52 ▲ | · | · | −36 % |
+| AEIS | Advanced Energy | −8,7 pts | 89 → 57 ▲ | ✓ | · | −40 % |
+| IONQ | IonQ | −9,1 pts | 90 → 2 ▲ | ✓ | · | −49 % |
+| MSFT | Microsoft | −9,1 pts | 91 → 139 ▼ | · | · | −18 % |
+| IPGP | IPG Photonics | −9,4 pts | 92 → 75 | · | · | −55 % |
+| KLAC | KLA Corporation | −9,5 pts | 93 → 70 | ✓ | · | −49 % |
+| QCOM | Qualcomm | −10,1 pts | 94 → 65 | ✓ | · | −32 % |
+| ESTC | Elastic NV | −10,8 pts | 95 → 117 | · | · | −25 % |
+| DLB | Dolby Laboratories | −10,9 pts | 96 → 137 ▼ | · | · | −25 % |
+| INTU | Intuit | −11,0 pts | 97 → 141 ▼ | · | · | −58 % |
+| MKSI | MKS Instruments | −11,2 pts | 98 → 88 | ✓ | · | −52 % |
+| SWKS | Skyworks Solutions | −11,4 pts | 99 → 105 | · | · | −11 % |
+| SITM | SiTime | −12,3 pts | 100 → 16 ▲ | ✓ | · | −42 % |
+| GFS | GlobalFoundries | −12,3 pts | 101 → 91 | · | · | −55 % |
+| SNOW | Snowflake Inc. | −12,9 pts | 102 → 71 ▲ | · | · | −20 % |
+| HPQ | HP Inc. | −13,1 pts | 103 → 73 | ✓ | ✓ | −15 % |
+| WDC | Western Digital | −13,9 pts | 104 → 13 ▲ | ✓ | · | −51 % |
+| DDOG | Datadog | −14,0 pts | 105 → 22 ▲ | · | · | −31 % |
+| CIEN | Ciena | −14,9 pts | 106 → 51 ▲ | · | · | −53 % |
+| AVT | Avnet | −15,0 pts | 107 → 104 | · | · | −26 % |
+| MU | Micron Technology | −17,6 pts | 108 → 42 ▲ | ✓ | · | −34 % |
+| WDAY | Workday, Inc. | −17,8 pts | 109 → 134 | · | · | −26 % |
+| ALAB | Astera Labs | −18,1 pts | 110 → 47 ▲ | ✓ | · | −50 % |
+| ARW | Arrow Electronics | −18,2 pts | 111 → 123 | · | · | −27 % |
+| FLEX | Flex Ltd. | −18,6 pts | 112 → 31 ▲ | ✓ | · | −45 % |
+| CGNX | Cognex Corporation | −18,9 pts | 113 → 92 | · | · | −32 % |
+| ADBE | Adobe Inc. | −18,9 pts | 114 → 135 | · | · | −43 % |
+| ORCL | Oracle Corporation | −19,8 pts | 115 → 69 ▲ | ✓ | · | −51 % |
+| HPE | Hewlett Packard Enterprise | −20,6 pts | 116 → 68 ▲ | · | · | −34 % |
+| AMAT | Applied Materials | −21,3 pts | 117 → 130 | · | · | −54 % |
+| LITE | Lumentum | −22,7 pts | 118 → 17 ▲ | ✓ | · | −39 % |
+| DOX | Amdocs | −23,8 pts | 119 → 56 ▲ | · | · | −44 % |
+| GLW | Corning Inc. | −24,4 pts | 120 → 78 ▲ | · | · | −56 % |
+| FORM | FormFactor, Inc. | −24,6 pts | 121 → 87 ▲ | · | · | −47 % |
+| ONTO | Onto Innovation | −24,7 pts | 122 → 125 | · | · | −50 % |
+| PEGA | Pegasystems | −25,1 pts | 123 → 128 | · | · | −57 % |
+| FSLR | First Solar | −25,8 pts | 124 → 101 | · | · | −53 % |
+| LRCX | Lam Research | −26,7 pts | 125 → 131 | · | · | −54 % |
+| MRVL | Marvell Technology | −27,3 pts | 126 → 26 ▲ | · | · | −45 % |
+| NTNX | Nutanix | −28,9 pts | 127 → 145 | · | · | −33 % |
+| SMTC | Semtech | −29,8 pts | 128 → 27 ▲ | ✓ | · | −37 % |
+| HUBS | HubSpot | −30,1 pts | 129 → 155 | · | · | −60 % |
+| TER | Teradyne | −30,5 pts | 130 → 77 ▲ | · | · | −49 % |
+| CRWV | CoreWeave | −30,6 pts | 131 → 37 ▲ | ✓ | · | −60 % |
+| AMKR | Amkor Technology | −30,8 pts | 132 → 124 | · | · | −64 % |
+| MDB | MongoDB Inc. | −31,4 pts | 133 → 142 | · | · | −43 % |
+| TWLO | Twilio | −31,5 pts | 134 → 147 | · | · | −44 % |
+| WULF | TeraWulf | −31,8 pts | 135 → 127 | · | · | −61 % |
+| TEAM | Atlassian | −33,8 pts | 136 → 122 | · | · | −44 % |
+| PATH | UiPath | −33,8 pts | 137 → 156 | · | · | −51 % |
+| TTMI | TTM Technologies | −34,3 pts | 138 → 54 ▲ | · | · | −66 % |
+| FICO | Fair Isaac | −34,6 pts | 139 → 129 | · | · | −64 % |
+| DOCN | DigitalOcean | −34,7 pts | 140 → 58 ▲ | · | · | −52 % |
+| CRM | Salesforce | −35,0 pts | 141 → 153 | · | · | −40 % |
+| SMCI | Supermicro | −35,5 pts | 142 → 62 ▲ | · | · | −48 % |
+| NVDA | Nvidia | −35,6 pts | 143 → 126 | · | · | −41 % |
+| FIG | Figma | −36,9 pts | 144 → 150 | · | · | −63 % |
+| ENPH | Enphase Energy | −39,1 pts | 145 → 111 ▲ | · | · | −70 % |
+| CRDO | Credo Technology Group | −39,2 pts | 146 → 152 | · | · | −66 % |
+| DELL | Dell Technologies | −39,8 pts | 147 → 44 ▲ | · | · | −40 % |
+| NOW | ServiceNow | −42,7 pts | 148 → 144 | · | · | −50 % |
+| AUR | Aurora Innovation | −45,8 pts | 149 → 136 | · | · | −58 % |
+| INTC | Intel | −46,0 pts | 150 → 61 ▲ | · | · | −58 % |
+| CRCL | Circle Internet Group | −46,5 pts | 151 → 148 | · | · | −66 % |
+| BMNR | Bitmine Immersion Technologies | −47,0 pts | 152 → 154 | · | · | −62 % |
+| APLD | Applied Digital | −53,6 pts | 153 → 151 | · | · | −75 % |
+| SNDK | SanDisk | −54,3 pts | 154 → 120 ▲ | · | · | −68 % |
+| MSTR | MicroStrategy | −55,4 pts | 155 → 157 | · | · | −70 % |
+| AAOI | Applied Optoelectronics | −64,0 pts | 156 → 146 | · | · | −84 % |
+| IREN | IREN | −67,5 pts | 157 → 133 | · | · | −79 % |
 
 </details>
 
@@ -915,160 +915,160 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| CBOE | Cboe Global Markets | +35,7 pts | 1 → 31 | ✓ | ✓ | −6 % |
-| NDAQ | Nasdaq, Inc. | +25,5 pts | 2 → 6 | ✓ | ✓ | −5 % |
-| TW | Tradeweb | +20,4 pts | 3 → 52 ▼ | · | · | −8 % |
-| FRHC | Freedom Holding | +18,4 pts | 4 → 1 | ✓ | ✓ | +0 % |
-| RKT | Rocket Companies | +18,0 pts | 5 → 3 | ✓ | · | −35 % |
-| MRSH | Marsh McLennan | +17,7 pts | 6 → 24 | ✓ | ✓ | −6 % |
-| MSCI | MSCI | +17,7 pts | 7 → 27 | ✓ | ✓ | −6 % |
-| CPAY | Corpay | +15,7 pts | 8 → 14 | ✓ | ✓ | −1 % |
-| V | Visa Inc. | +15,1 pts | 9 → 15 | ✓ | ✓ | −4 % |
-| MA | Mastercard | +14,6 pts | 10 → 23 | ✓ | ✓ | −5 % |
-| ICE | Intercontinental Exchange | +13,9 pts | 11 → 16 | ✓ | ✓ | −5 % |
-| AJG | Arthur J. Gallagher & Co. | +13,9 pts | 12 → 32 | ✓ | ✓ | −6 % |
-| CME | CME Group | +13,7 pts | 13 → 29 | ✓ | ✓ | −5 % |
-| RYAN | Ryan Specialty | +13,6 pts | 14 → 41 | · | · | −15 % |
-| AMG | Affiliated Managers Group | +13,1 pts | 15 → 25 | ✓ | ✓ | −7 % |
-| KNSL | Kinsale Capital Group | +12,6 pts | 16 → 13 | ✓ | ✓ | −3 % |
-| SPGI | S&P Global | +12,5 pts | 17 → 20 | ✓ | ✓ | −11 % |
-| BAM | Brookfield Asset Management | +12,2 pts | 18 → 21 | ✓ | ✓ | −10 % |
-| WTW | Willis Towers Watson | +10,4 pts | 19 → 10 | ✓ | ✓ | −5 % |
-| MORN | Morningstar, Inc. | +10,4 pts | 20 → 77 ▼ | · | · | −11 % |
-| CHYM | Chime Financial | +10,2 pts | 21 → 9 | ✓ | ✓ | −7 % |
-| BRK-B | Berkshire Hathaway | +9,7 pts | 22 → 36 | ✓ | ✓ | −4 % |
-| BRO | Brown & Brown | +9,3 pts | 23 → 30 | · | · | −11 % |
-| FDS | FactSet | +7,9 pts | 24 → 62 ▼ | · | · | −14 % |
-| CBC | Central Bancompany | +7,5 pts | 25 → 116 ▼ | · | · | −13 % |
-| BLK | BlackRock | +6,6 pts | 26 → 71 ▼ | · | · | −10 % |
-| AON | Aon plc | +6,3 pts | 27 → 55 | · | · | −17 % |
-| RLI | RLI Corp. | +6,2 pts | 28 → 101 ▼ | · | · | −11 % |
-| EVR | Evercore | +5,6 pts | 29 → 54 | · | · | −28 % |
-| AIZ | Assurant | +5,5 pts | 30 → 80 ▼ | · | · | −9 % |
-| WRB | W. R. Berkley Corporation | +4,9 pts | 31 → 61 | · | · | −8 % |
-| PGR | Progressive Corporation | +4,8 pts | 32 → 40 | · | · | −6 % |
-| CB | Chubb Limited | +4,3 pts | 33 → 57 | · | · | −7 % |
-| AFG | American Financial Group | +4,3 pts | 34 → 99 ▼ | · | · | −11 % |
-| PYPL | PayPal | +3,8 pts | 35 → 63 | · | · | −13 % |
-| CINF | Cincinnati Financial | +3,8 pts | 36 → 76 ▼ | · | · | −9 % |
-| EG | Everest Group | +3,5 pts | 37 → 84 ▼ | · | · | −11 % |
-| ACGL | Arch Capital Group | +3,5 pts | 38 → 90 ▼ | · | · | −10 % |
-| MKTX | MarketAxess | +3,5 pts | 39 → 17 | ✓ | ✓ | −12 % |
-| ARES | Ares Management | +3,0 pts | 40 → 26 | · | · | −25 % |
-| MKL | Markel | +2,4 pts | 41 → 73 ▼ | · | · | −17 % |
-| MCO | Moody's Corporation | +1,0 pts | 42 → 38 | · | · | −13 % |
-| TRV | Travelers Companies (The) | +0,6 pts | 43 → 46 | · | · | −7 % |
-| AXS | AXIS Capital | +0,1 pts | 44 → 93 ▼ | · | · | −17 % |
-| GPN | Global Payments | +0,0 pts | 45 → 19 | · | · | −15 % |
-| RGA | Reinsurance Group of America | −0,0 pts | 46 → 85 ▼ | · | · | −12 % |
-| ALL | Allstate | −0,0 pts | 47 → 65 | · | · | −8 % |
-| FISV | Fiserv | −0,5 pts | 48 → 153 ▼ | · | · | −30 % |
-| FNF | Fidelity National Financial | −1,1 pts | 49 → 33 | ✓ | · | −24 % |
-| HLI | Houlihan Lokey | −1,3 pts | 50 → 74 | · | · | −33 % |
-| EEFT | Euronet Worldwide | −1,7 pts | 51 → 28 | ✓ | · | −19 % |
-| AIG | American International Group | −1,7 pts | 52 → 89 ▼ | · | · | −13 % |
-| AFL | Aflac | −1,8 pts | 53 → 106 ▼ | · | · | −12 % |
-| THG | Hanover Insurance | −2,2 pts | 54 → 95 ▼ | · | · | −10 % |
-| TPG | TPG Inc. | −2,3 pts | 55 → 39 | · | · | −33 % |
-| BEN | Franklin Templeton Investments | −2,8 pts | 56 → 94 ▼ | · | · | −14 % |
-| WTM | White Mountains Insurance Group | −3,0 pts | 57 → 108 ▼ | · | · | −16 % |
-| XYZ | Block, Inc. | −3,3 pts | 58 → 75 | · | · | −17 % |
-| RNR | RenaissanceRe | −3,4 pts | 59 → 105 ▼ | · | · | −13 % |
-| AXP | American Express | −3,6 pts | 60 → 56 | · | · | −22 % |
-| LAZ | Lazard | −4,5 pts | 61 → 122 ▼ | · | · | −38 % |
-| SEIC | SEI Investments Company | −4,9 pts | 62 → 66 | · | · | −12 % |
-| JKHY | Jack Henry & Associates | −4,9 pts | 63 → 147 ▼ | · | · | −21 % |
-| VIRT | Virtu Financial | −5,0 pts | 64 → 50 | · | · | −20 % |
-| L | Loews Corporation | −5,0 pts | 65 → 69 | · | · | −14 % |
-| CNA | CNA Financial | −5,0 pts | 66 → 64 | · | · | −17 % |
-| CG | Carlyle Group (The) | −6,2 pts | 67 → 34 ▲ | · | · | −42 % |
-| FCNCA | First Citizens BancShares | −6,3 pts | 68 → 135 ▼ | · | · | −18 % |
-| TROW | T. Rowe Price | −6,4 pts | 69 → 111 ▼ | · | · | −21 % |
-| IBKR | Interactive Brokers | −6,6 pts | 70 → 7 ▲ | ✓ | · | −18 % |
-| KKR | KKR & Co. Inc. | −6,8 pts | 71 → 51 | · | · | −34 % |
-| HIG | Hartford (The) | −7,0 pts | 72 → 86 | · | · | −14 % |
-| IVZ | Invesco | −7,1 pts | 73 → 47 | · | · | −17 % |
-| ORI | Old Republic International | −7,1 pts | 74 → 53 | · | · | −15 % |
-| PRU | Prudential Financial | −7,2 pts | 75 → 114 ▼ | · | · | −15 % |
-| MET | Metlife | −7,4 pts | 76 → 121 ▼ | · | · | −14 % |
-| NU | Nubank | −7,8 pts | 77 → 11 ▲ | · | · | −33 % |
-| APO | Apollo Global Management | −7,9 pts | 78 → 35 ▲ | · | · | −24 % |
-| RJF | Raymond James Financial | −7,9 pts | 79 → 87 | · | · | −17 % |
-| EQH | Equitable Holdings | −8,0 pts | 80 → 92 | · | · | −12 % |
-| BX | Blackstone Inc. | −8,0 pts | 81 → 43 ▲ | · | · | −29 % |
-| BNY | BNY Mellon | −8,1 pts | 82 → 72 | · | · | −15 % |
-| CRBG | Corebridge Financial | −8,5 pts | 83 → 98 | · | · | −13 % |
-| AGO | Assured Guaranty | −8,6 pts | 84 → 130 ▼ | · | · | −29 % |
-| OZK | Bank OZK | −8,7 pts | 85 → 138 ▼ | · | · | −18 % |
-| OWL | Blue Owl Capital | −8,8 pts | 86 → 37 ▲ | · | · | −39 % |
-| EWBC | East West Bancorp | −9,1 pts | 87 → 107 | · | · | −17 % |
-| LNC | Lincoln Financial | −9,2 pts | 88 → 81 | · | · | −19 % |
-| ALLY | Ally Financial | −9,3 pts | 89 → 42 ▲ | · | · | −23 % |
-| OMF | OneMain Financial | −10,0 pts | 90 → 68 | · | · | −20 % |
-| WFC | Wells Fargo | −10,4 pts | 91 → 70 | · | · | −18 % |
-| PB | Prosperity Bancshares | −10,4 pts | 92 → 129 ▼ | · | · | −16 % |
-| WTFC | Wintrust Financial | −10,5 pts | 93 → 127 ▼ | · | · | −21 % |
-| FITB | Fifth Third Bancorp | −10,9 pts | 94 → 117 | · | · | −22 % |
-| PRI | Primerica | −10,9 pts | 95 → 131 ▼ | · | · | −21 % |
-| WEX | WEX Inc. | −11,3 pts | 96 → 44 ▲ | · | · | −15 % |
-| PNFP | Pinnacle Financial Partners | −11,5 pts | 97 → 146 ▼ | · | · | −22 % |
-| NTRS | Northern Trust | −11,6 pts | 98 → 104 | · | · | −19 % |
-| SCHW | Charles Schwab Corporation | −11,6 pts | 99 → 22 ▲ | ✓ | · | −19 % |
-| USB | U.S. Bancorp | −11,7 pts | 100 → 120 | · | · | −20 % |
-| VOYA | Voya Financial | −11,8 pts | 101 → 128 | · | · | −16 % |
-| TFC | Truist Financial | −11,9 pts | 102 → 136 ▼ | · | · | −22 % |
-| RITM | Rithm Capital | −11,9 pts | 103 → 48 ▲ | · | · | −28 % |
-| GS | Goldman Sachs | −12,0 pts | 104 → 67 ▲ | · | · | −29 % |
-| COLB | Columbia Banking System | −12,4 pts | 105 → 137 ▼ | · | · | −22 % |
-| TFSL | Third Federal S&L | −12,5 pts | 106 → 96 | · | · | −20 % |
-| KEY | Keycorp | −12,5 pts | 107 → 133 | · | · | −24 % |
-| JPM | JPMorgan Chase | −12,6 pts | 108 → 91 | · | · | −17 % |
-| MTG | MGIC Investment Corporation | −12,8 pts | 109 → 59 ▲ | · | · | −19 % |
-| AMP | Ameriprise Financial | −13,2 pts | 110 → 83 | · | · | −18 % |
-| PNC | PNC Financial Services | −13,9 pts | 111 → 124 | · | · | −23 % |
-| NLY | Annaly Capital Management | −14,0 pts | 112 → 12 ▲ | · | · | −24 % |
-| JEF | Jefferies Financial Group | −14,0 pts | 113 → 58 ▲ | · | · | −38 % |
-| STT | State Street Corporation | −14,3 pts | 114 → 78 ▲ | · | · | −20 % |
-| SF | Stifel | −14,3 pts | 115 → 100 | · | · | −27 % |
-| RF | Regions Financial Corporation | −14,4 pts | 116 → 142 | · | · | −25 % |
-| ZION | Zions Bancorporation | −14,4 pts | 117 → 139 | · | · | −24 % |
-| FHN | First Horizon Corporation | −14,5 pts | 118 → 112 | · | · | −22 % |
-| FNB | FNB Corporation | −14,8 pts | 119 → 144 | · | · | −22 % |
-| HLNE | Hamilton Lane | −15,0 pts | 120 → 143 | · | · | −50 % |
-| SSB | SouthState Corporation | −15,3 pts | 121 → 148 | · | · | −22 % |
-| MTB | M&T Bank | −15,4 pts | 122 → 118 | · | · | −25 % |
-| UWMC | United Wholesale Mortgage | −15,6 pts | 123 → 110 | · | · | −82 % |
-| COF | Capital One | −15,7 pts | 124 → 97 | · | · | −33 % |
-| HBAN | Huntington Bancshares | −15,9 pts | 125 → 141 | · | · | −30 % |
-| BOKF | BOK Financial Corporation | −15,9 pts | 126 → 140 | · | · | −24 % |
-| MS | Morgan Stanley | −15,9 pts | 127 → 88 ▲ | · | · | −26 % |
-| FAF | First American Financial Corpora | −16,2 pts | 128 → 102 | · | · | −25 % |
-| SYF | Synchrony Financial | −16,4 pts | 129 → 119 | · | · | −29 % |
-| FHB | First Hawaiian, Inc. | −16,6 pts | 130 → 132 | · | · | −30 % |
-| AGNC | AGNC Investment | −16,7 pts | 131 → 18 ▲ | · | · | −27 % |
-| CFR | Frost Bank | −16,9 pts | 132 → 123 | · | · | −22 % |
-| CFG | Citizens Financial Group | −17,1 pts | 133 → 134 | · | · | −26 % |
-| C | Citigroup | −17,4 pts | 134 → 103 ▲ | · | · | −25 % |
-| PFG | Principal Financial Group | −17,5 pts | 135 → 145 | · | · | −20 % |
-| XP | XP Inc. | −17,7 pts | 136 → 4 ▲ | · | · | −51 % |
-| BPOP | Popular, Inc. | −18,3 pts | 137 → 149 | · | · | −26 % |
-| GL | Globe Life | −18,6 pts | 138 → 115 | · | · | −25 % |
-| WAL | Western Alliance Bancorporation | −18,7 pts | 139 → 126 | · | · | −34 % |
-| FIGR | Figure Technology Solutions | −18,8 pts | 140 → 5 ▲ | ✓ | · | −64 % |
-| BAC | Bank of America | −19,1 pts | 141 → 60 ▲ | · | · | −28 % |
-| CBSH | Commerce Bancshares | −20,3 pts | 142 → 150 | · | · | −25 % |
-| UNM | Unum | −21,6 pts | 143 → 45 ▲ | · | · | −24 % |
-| BLSH | Bullish | −24,4 pts | 144 → 2 ▲ | ✓ | · | −47 % |
-| SOFI | SoFi | −24,4 pts | 145 → 113 ▲ | · | · | −57 % |
-| CACC | Credit Acceptance | −24,7 pts | 146 → 82 ▲ | · | · | −32 % |
-| STWD | Starwood Property Trust | −25,1 pts | 147 → 49 ▲ | · | · | −38 % |
-| LPLA | LPL Financial | −25,5 pts | 148 → 125 | · | · | −37 % |
-| HOOD | Robinhood Markets | −29,9 pts | 149 → 8 ▲ | · | · | −42 % |
-| FIS | Fidelity National Information Se | −33,0 pts | 150 → 109 ▲ | · | · | −63 % |
-| SLM | Sallie Mae | −40,2 pts | 151 → 79 ▲ | · | · | −46 % |
-| BHF | Brighthouse Financial | −41,8 pts | 152 → 154 | · | · | −58 % |
-| COIN | Coinbase | −42,9 pts | 153 → 151 | · | · | −64 % |
-| GLXY | Galaxy Digital | −52,3 pts | 154 → 152 | · | · | −69 % |
+| CBOE | Cboe Global Markets | +39,3 pts | 1 → 14 | ✓ | ✓ | −5 % |
+| RKT | Rocket Companies | +23,9 pts | 2 → 4 | ✓ | · | −33 % |
+| NDAQ | Nasdaq, Inc. | +23,2 pts | 3 → 6 | ✓ | ✓ | −3 % |
+| TW | Tradeweb | +21,7 pts | 4 → 42 ▼ | · | · | −6 % |
+| MRSH | Marsh McLennan | +19,5 pts | 5 → 27 | ✓ | ✓ | −5 % |
+| FRHC | Freedom Holding | +19,3 pts | 6 → 1 | ✓ | ✓ | +0 % |
+| CPAY | Corpay | +16,5 pts | 7 → 11 | ✓ | ✓ | +0 % |
+| AJG | Arthur J. Gallagher & Co. | +16,4 pts | 8 → 33 | ✓ | ✓ | −4 % |
+| MSCI | MSCI | +16,0 pts | 9 → 31 | ✓ | ✓ | −5 % |
+| V | Visa Inc. | +15,9 pts | 10 → 15 | ✓ | ✓ | −3 % |
+| MA | Mastercard | +15,8 pts | 11 → 22 | ✓ | ✓ | −3 % |
+| CME | CME Group | +15,6 pts | 12 → 24 | ✓ | ✓ | −3 % |
+| ICE | Intercontinental Exchange | +15,3 pts | 13 → 17 | ✓ | ✓ | −4 % |
+| RYAN | Ryan Specialty | +15,2 pts | 14 → 66 ▼ | ✓ | ✓ | −14 % |
+| SPGI | S&P Global | +14,3 pts | 15 → 12 | ✓ | ✓ | −10 % |
+| BRK-B | Berkshire Hathaway | +13,1 pts | 16 → 28 | ✓ | ✓ | −3 % |
+| KNSL | Kinsale Capital Group | +13,0 pts | 17 → 20 | ✓ | ✓ | −2 % |
+| BAM | Brookfield Asset Management | +12,0 pts | 18 → 25 | ✓ | ✓ | −9 % |
+| BRO | Brown & Brown | +11,8 pts | 19 → 32 | ✓ | ✓ | −9 % |
+| WTW | Willis Towers Watson | +11,3 pts | 20 → 10 | ✓ | ✓ | −4 % |
+| CHYM | Chime Financial | +10,5 pts | 21 → 9 | ✓ | ✓ | −8 % |
+| MORN | Morningstar, Inc. | +10,0 pts | 22 → 77 ▼ | · | · | −10 % |
+| AMG | Affiliated Managers Group | +9,2 pts | 23 → 40 | ✓ | ✓ | −7 % |
+| FDS | FactSet | +9,1 pts | 24 → 58 ▼ | · | · | −11 % |
+| AON | Aon plc | +8,3 pts | 25 → 56 ▼ | · | · | −16 % |
+| EVR | Evercore | +6,4 pts | 26 → 52 | · | · | −26 % |
+| CBC | Central Bancompany | +6,4 pts | 27 → 125 ▼ | · | · | −13 % |
+| AIZ | Assurant | +5,9 pts | 28 → 71 ▼ | · | · | −8 % |
+| BLK | BlackRock | +5,4 pts | 29 → 67 ▼ | · | · | −9 % |
+| RLI | RLI Corp. | +5,3 pts | 30 → 120 ▼ | · | · | −11 % |
+| WRB | W. R. Berkley Corporation | +5,0 pts | 31 → 63 ▼ | · | · | −7 % |
+| PYPL | PayPal | +4,8 pts | 32 → 59 | · | · | −11 % |
+| PGR | Progressive Corporation | +4,5 pts | 33 → 35 | · | · | −5 % |
+| CINF | Cincinnati Financial | +4,4 pts | 34 → 79 ▼ | · | · | −9 % |
+| CB | Chubb Limited | +3,9 pts | 35 → 61 | · | · | −7 % |
+| AFG | American Financial Group | +3,7 pts | 36 → 101 ▼ | · | · | −11 % |
+| ACGL | Arch Capital Group | +3,5 pts | 37 → 95 ▼ | · | · | −10 % |
+| ARES | Ares Management | +3,4 pts | 38 → 23 | ✓ | ✓ | −24 % |
+| EEFT | Euronet Worldwide | +3,2 pts | 39 → 16 | ✓ | · | −16 % |
+| GPN | Global Payments | +3,0 pts | 40 → 18 | · | · | −13 % |
+| EG | Everest Group | +2,9 pts | 41 → 83 ▼ | · | · | −10 % |
+| MKTX | MarketAxess | +2,7 pts | 42 → 26 | ✓ | ✓ | −12 % |
+| MKL | Markel | +2,7 pts | 43 → 70 | · | · | −16 % |
+| MCO | Moody's Corporation | +2,2 pts | 44 → 39 | · | · | −12 % |
+| ALL | Allstate | +1,9 pts | 45 → 53 | · | · | −6 % |
+| TPG | TPG Inc. | +0,5 pts | 46 → 36 | · | · | −31 % |
+| TRV | Travelers Companies (The) | +0,4 pts | 47 → 43 | · | · | −7 % |
+| RGA | Reinsurance Group of America | −0,1 pts | 48 → 96 ▼ | · | · | −12 % |
+| AXS | AXIS Capital | −0,6 pts | 49 → 92 ▼ | · | · | −17 % |
+| FISV | Fiserv | −0,8 pts | 50 → 153 ▼ | · | · | −30 % |
+| AIG | American International Group | −1,0 pts | 51 → 85 ▼ | · | · | −12 % |
+| THG | Hanover Insurance | −1,7 pts | 52 → 98 ▼ | · | · | −10 % |
+| FNF | Fidelity National Financial | −1,7 pts | 53 → 41 | ✓ | · | −24 % |
+| JKHY | Jack Henry & Associates | −2,2 pts | 54 → 133 ▼ | · | · | −20 % |
+| AFL | Aflac | −2,2 pts | 55 → 105 ▼ | · | · | −11 % |
+| AXP | American Express | −2,7 pts | 56 → 62 | · | · | −20 % |
+| SEIC | SEI Investments Company | −2,8 pts | 57 → 51 | · | · | −9 % |
+| RNR | RenaissanceRe | −2,9 pts | 58 → 97 ▼ | · | · | −12 % |
+| HLI | Houlihan Lokey | −2,9 pts | 59 → 91 ▼ | · | · | −32 % |
+| WTM | White Mountains Insurance Group | −3,4 pts | 60 → 117 ▼ | · | · | −16 % |
+| XYZ | Block, Inc. | −3,5 pts | 61 → 80 | · | · | −17 % |
+| LAZ | Lazard | −4,2 pts | 62 → 143 ▼ | · | · | −38 % |
+| VIRT | Virtu Financial | −4,4 pts | 63 → 57 | · | · | −19 % |
+| L | Loews Corporation | −4,9 pts | 64 → 75 | · | · | −14 % |
+| BEN | Franklin Templeton Investments | −5,0 pts | 65 → 107 ▼ | · | · | −14 % |
+| CNA | CNA Financial | −5,2 pts | 66 → 81 | · | · | −17 % |
+| OWL | Blue Owl Capital | −5,9 pts | 67 → 34 ▲ | · | · | −38 % |
+| KKR | KKR & Co. Inc. | −5,9 pts | 68 → 37 ▲ | · | · | −32 % |
+| HIG | Hartford (The) | −6,3 pts | 69 → 99 | · | · | −14 % |
+| CG | Carlyle Group (The) | −6,5 pts | 70 → 47 | · | · | −42 % |
+| ORI | Old Republic International | −7,0 pts | 71 → 73 | · | · | −15 % |
+| RJF | Raymond James Financial | −7,2 pts | 72 → 82 | · | · | −16 % |
+| TROW | T. Rowe Price | −7,2 pts | 73 → 141 ▼ | · | · | −21 % |
+| IVZ | Invesco | −7,3 pts | 74 → 46 | · | · | −16 % |
+| FCNCA | First Citizens BancShares | −7,4 pts | 75 → 129 ▼ | · | · | −18 % |
+| PRU | Prudential Financial | −7,7 pts | 76 → 115 ▼ | · | · | −14 % |
+| MET | Metlife | −7,8 pts | 77 → 119 ▼ | · | · | −13 % |
+| BNY | BNY Mellon | −7,8 pts | 78 → 65 | · | · | −14 % |
+| IBKR | Interactive Brokers | −7,8 pts | 79 → 5 ▲ | ✓ | · | −17 % |
+| NU | Nubank | −7,9 pts | 80 → 8 ▲ | · | · | −32 % |
+| AGO | Assured Guaranty | −8,3 pts | 81 → 135 ▼ | · | · | −28 % |
+| LNC | Lincoln Financial | −8,3 pts | 82 → 100 | · | · | −17 % |
+| EQH | Equitable Holdings | −8,3 pts | 83 → 86 | · | · | −12 % |
+| BX | Blackstone Inc. | −8,6 pts | 84 → 38 ▲ | · | · | −28 % |
+| CRBG | Corebridge Financial | −8,7 pts | 85 → 93 | · | · | −12 % |
+| OZK | Bank OZK | −9,0 pts | 86 → 142 ▼ | · | · | −18 % |
+| APO | Apollo Global Management | −9,1 pts | 87 → 44 ▲ | · | · | −24 % |
+| EWBC | East West Bancorp | −9,1 pts | 88 → 108 | · | · | −16 % |
+| WFC | Wells Fargo | −9,3 pts | 89 → 48 ▲ | · | · | −17 % |
+| ALLY | Ally Financial | −9,5 pts | 90 → 50 ▲ | · | · | −22 % |
+| RITM | Rithm Capital | −10,0 pts | 91 → 30 ▲ | · | · | −25 % |
+| WEX | WEX Inc. | −10,0 pts | 92 → 49 ▲ | · | · | −14 % |
+| PRI | Primerica | −10,1 pts | 93 → 124 ▼ | · | · | −20 % |
+| VOYA | Voya Financial | −10,9 pts | 94 → 110 | · | · | −15 % |
+| OMF | OneMain Financial | −11,0 pts | 95 → 89 | · | · | −20 % |
+| SCHW | Charles Schwab Corporation | −11,1 pts | 96 → 29 ▲ | ✓ | · | −18 % |
+| PB | Prosperity Bancshares | −11,2 pts | 97 → 131 ▼ | · | · | −16 % |
+| WTFC | Wintrust Financial | −11,3 pts | 98 → 139 ▼ | · | · | −21 % |
+| NTRS | Northern Trust | −11,9 pts | 99 → 102 | · | · | −18 % |
+| FITB | Fifth Third Bancorp | −12,0 pts | 100 → 118 | · | · | −21 % |
+| TFC | Truist Financial | −12,3 pts | 101 → 128 | · | · | −21 % |
+| USB | U.S. Bancorp | −12,3 pts | 102 → 112 | · | · | −19 % |
+| PNFP | Pinnacle Financial Partners | −12,4 pts | 103 → 147 ▼ | · | · | −22 % |
+| JPM | JPMorgan Chase | −12,6 pts | 104 → 74 | · | · | −16 % |
+| GS | Goldman Sachs | −13,1 pts | 105 → 69 ▲ | · | · | −28 % |
+| MTG | MGIC Investment Corporation | −13,1 pts | 106 → 68 ▲ | · | · | −18 % |
+| PNC | PNC Financial Services | −13,5 pts | 107 → 111 | · | · | −22 % |
+| AMP | Ameriprise Financial | −13,7 pts | 108 → 76 ▲ | · | · | −17 % |
+| KEY | Keycorp | −13,7 pts | 109 → 126 | · | · | −24 % |
+| COLB | Columbia Banking System | −13,8 pts | 110 → 140 | · | · | −22 % |
+| HLNE | Hamilton Lane | −14,0 pts | 111 → 144 ▼ | · | · | −50 % |
+| RF | Regions Financial Corporation | −14,4 pts | 112 → 137 | · | · | −24 % |
+| NLY | Annaly Capital Management | −14,7 pts | 113 → 13 ▲ | · | · | −23 % |
+| JEF | Jefferies Financial Group | −14,8 pts | 114 → 64 ▲ | · | · | −37 % |
+| ZION | Zions Bancorporation | −14,8 pts | 115 → 136 | · | · | −23 % |
+| TFSL | Third Federal S&L | −14,9 pts | 116 → 114 | · | · | −22 % |
+| COF | Capital One | −15,1 pts | 117 → 88 | · | · | −33 % |
+| STT | State Street Corporation | −15,1 pts | 118 → 78 ▲ | · | · | −20 % |
+| FHN | First Horizon Corporation | −15,3 pts | 119 → 109 | · | · | −22 % |
+| SF | Stifel | −15,5 pts | 120 → 106 | · | · | −27 % |
+| SYF | Synchrony Financial | −15,7 pts | 121 → 122 | · | · | −28 % |
+| HBAN | Huntington Bancshares | −15,8 pts | 122 → 116 | · | · | −28 % |
+| SSB | SouthState Corporation | −15,9 pts | 123 → 148 | · | · | −22 % |
+| MTB | M&T Bank | −16,0 pts | 124 → 123 | · | · | −25 % |
+| FNB | FNB Corporation | −16,1 pts | 125 → 145 | · | · | −22 % |
+| C | Citigroup | −16,4 pts | 126 → 72 ▲ | · | · | −23 % |
+| BOKF | BOK Financial Corporation | −16,5 pts | 127 → 146 | · | · | −24 % |
+| AGNC | AGNC Investment | −16,6 pts | 128 → 19 ▲ | · | · | −26 % |
+| UWMC | United Wholesale Mortgage | −16,8 pts | 129 → 113 | · | · | −81 % |
+| PFG | Principal Financial Group | −16,8 pts | 130 → 134 | · | · | −19 % |
+| MS | Morgan Stanley | −16,9 pts | 131 → 87 ▲ | · | · | −26 % |
+| FAF | First American Financial Corpora | −17,8 pts | 132 → 103 | · | · | −25 % |
+| CFR | Frost Bank | −18,1 pts | 133 → 132 | · | · | −23 % |
+| CFG | Citizens Financial Group | −18,3 pts | 134 → 127 | · | · | −26 % |
+| FHB | First Hawaiian, Inc. | −18,3 pts | 135 → 138 | · | · | −30 % |
+| BPOP | Popular, Inc. | −18,9 pts | 136 → 149 | · | · | −26 % |
+| XP | XP Inc. | −18,9 pts | 137 → 3 ▲ | · | · | −50 % |
+| BAC | Bank of America | −19,5 pts | 138 → 60 ▲ | · | · | −27 % |
+| GL | Globe Life | −19,6 pts | 139 → 121 | · | · | −25 % |
+| WAL | Western Alliance Bancorporation | −21,1 pts | 140 → 130 | · | · | −34 % |
+| FIGR | Figure Technology Solutions | −21,3 pts | 141 → 21 ▲ | ✓ | · | −64 % |
+| CBSH | Commerce Bancshares | −21,5 pts | 142 → 151 | · | · | −25 % |
+| SOFI | SoFi | −21,6 pts | 143 → 84 ▲ | · | · | −55 % |
+| UNM | Unum | −21,9 pts | 144 → 45 ▲ | · | · | −23 % |
+| CACC | Credit Acceptance | −23,1 pts | 145 → 90 ▲ | · | · | −31 % |
+| LPLA | LPL Financial | −24,2 pts | 146 → 104 ▲ | · | · | −36 % |
+| STWD | Starwood Property Trust | −25,6 pts | 147 → 55 ▲ | · | · | −37 % |
+| BLSH | Bullish | −30,7 pts | 148 → 2 ▲ | ✓ | · | −47 % |
+| FIS | Fidelity National Information Se | −32,4 pts | 149 → 94 ▲ | · | · | −62 % |
+| HOOD | Robinhood Markets | −33,5 pts | 150 → 7 ▲ | · | · | −41 % |
+| SLM | Sallie Mae | −40,0 pts | 151 → 54 ▲ | · | · | −46 % |
+| BHF | Brighthouse Financial | −43,7 pts | 152 → 154 | · | · | −58 % |
+| COIN | Coinbase | −46,2 pts | 153 → 150 | · | · | −63 % |
+| GLXY | Galaxy Digital | −51,3 pts | 154 → 152 | · | · | −68 % |
 
 </details>
 
@@ -1077,63 +1077,63 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| VVV | Valvoline | +35,6 pts | 1 → 3 | ✓ | ✓ | −9 % |
-| SOLS | Solstice Advanced Materials | +26,8 pts | 2 → 2 | ✓ | · | −17 % |
-| DD | DuPont | +20,4 pts | 3 → 7 | ✓ | ✓ | −5 % |
-| VMC | Vulcan Materials | +14,4 pts | 4 → 9 | ✓ | · | −15 % |
-| AXTA | Axalta | +11,4 pts | 5 → 6 | ✓ | ✓ | −6 % |
-| ECL | Ecolab | +10,0 pts | 6 → 15 | · | · | −5 % |
-| PPG | PPG Industries | +9,9 pts | 7 → 32 ▼ | · | · | −11 % |
-| MLM | Martin Marietta Materials | +9,0 pts | 8 → 4 | ✓ | · | −24 % |
-| ATR | AptarGroup | +7,7 pts | 9 → 25 ▼ | · | · | −9 % |
-| LIN | Linde plc | +7,5 pts | 10 → 21 ▼ | · | · | −9 % |
-| LPX | Louisiana-Pacific | +6,9 pts | 11 → 34 ▼ | · | · | −29 % |
-| CCK | Crown Holdings | +6,0 pts | 12 → 17 | · | · | −6 % |
-| SHW | Sherwin-Williams | +5,6 pts | 13 → 18 | · | · | −9 % |
-| GPK | Graphic Packaging | +4,8 pts | 14 → 23 | · | · | −35 % |
-| RGLD | Royal Gold | +4,6 pts | 15 → 8 | ✓ | ✓ | −16 % |
-| ESI | Element Solutions | +2,7 pts | 16 → 5 ▲ | · | · | −33 % |
-| BALL | Ball Corporation | +2,2 pts | 17 → 22 | · | · | −9 % |
-| APD | Air Products | +2,0 pts | 18 → 35 ▼ | · | · | −11 % |
-| AVY | Avery Dennison | +1,4 pts | 19 → 39 ▼ | · | · | −11 % |
-| RS | Reliance, Inc. | +1,2 pts | 20 → 33 ▼ | · | · | −12 % |
-| PKG | Packaging Corporation of America | +0,4 pts | 21 → 29 | · | · | −11 % |
-| RPM | RPM International | +0,4 pts | 22 → 20 | · | · | −16 % |
-| CRH | CRH plc | −0,6 pts | 23 → 36 ▼ | · | · | −34 % |
-| AMCR | Amcor | −1,4 pts | 24 → 27 | · | · | −16 % |
-| NUE | Nucor | −1,7 pts | 25 → 11 ▲ | · | · | −9 % |
-| SLGN | Silgan Holdings | −2,8 pts | 26 → 42 ▼ | · | · | −23 % |
-| EXP | Eagle Materials | −4,7 pts | 27 → 19 | · | · | −29 % |
-| IFF | International Flavors & Fragranc | −5,0 pts | 28 → 13 ▲ | · | · | −16 % |
-| CE | Celanese | −5,2 pts | 29 → 47 ▼ | · | · | −36 % |
-| SMG | Scotts Miracle-Gro Company | −5,4 pts | 30 → 56 ▼ | · | · | −29 % |
-| SON | Sonoco | −8,5 pts | 31 → 41 | · | · | −27 % |
-| CLF | Cleveland-Cliffs | −9,3 pts | 32 → 40 | · | · | −28 % |
-| JHX | James Hardie Industries | −9,7 pts | 33 → 49 ▼ | · | · | −23 % |
-| IP | International Paper | −12,0 pts | 34 → 45 ▼ | · | · | −37 % |
-| DOW | Dow Inc. | −12,7 pts | 35 → 55 ▼ | · | · | −36 % |
-| NEM | Newmont | −13,1 pts | 36 → 31 | · | · | −22 % |
-| STLD | Steel Dynamics | −13,1 pts | 37 → 46 | · | · | −27 % |
-| SW | Smurfit Westrock | −14,1 pts | 38 → 38 | · | · | −25 % |
-| EMN | Eastman Chemical Company | −14,4 pts | 39 → 53 ▼ | · | · | −30 % |
-| MOS | Mosaic Company (The) | −15,3 pts | 40 → 12 ▲ | ✓ | · | −32 % |
-| OLN | Olin Corporation | −15,8 pts | 41 → 54 ▼ | · | · | −52 % |
-| CF | CF Industries | −17,8 pts | 42 → 51 | · | · | −23 % |
-| WLK | Westlake Corporation | −17,9 pts | 43 → 30 ▲ | · | · | −53 % |
-| AUGO | Aura Minerals | −20,8 pts | 44 → 10 ▲ | · | · | −37 % |
-| NEU | NewMarket | −21,4 pts | 45 → 14 ▲ | · | · | −28 % |
-| CRS | Carpenter Technology Corporation | −21,6 pts | 46 → 1 ▲ | ✓ | · | −48 % |
-| AU | AngloGold Ashanti | −22,5 pts | 47 → 48 | · | · | −38 % |
-| AA | Alcoa | −22,8 pts | 48 → 26 ▲ | · | · | −58 % |
-| ALB | Albemarle Corporation | −24,3 pts | 49 → 37 ▲ | · | · | −62 % |
-| SCCO | Southern Copper | −25,2 pts | 50 → 52 | · | · | −36 % |
-| FCX | Freeport-McMoRan | −26,2 pts | 51 → 44 | · | · | −37 % |
-| LYB | LyondellBasell | −26,8 pts | 52 → 57 | · | · | −42 % |
-| MP | MP Materials | −31,5 pts | 53 → 24 ▲ | · | · | −54 % |
-| CDE | Coeur Mining | −33,8 pts | 54 → 28 ▲ | · | · | −54 % |
-| CTVA | Corteva | −33,8 pts | 55 → 50 | · | · | −45 % |
-| HL | Hecla Mining | −35,2 pts | 56 → 43 ▲ | · | · | −64 % |
-| ALM | Almonty Industries | −40,5 pts | 57 → 16 ▲ | · | · | −66 % |
+| VVV | Valvoline | +35,8 pts | 1 → 3 | ✓ | ✓ | −9 % |
+| SOLS | Solstice Advanced Materials | +25,3 pts | 2 → 2 | ✓ | · | −17 % |
+| DD | DuPont | +20,4 pts | 3 → 10 | ✓ | ✓ | −4 % |
+| VMC | Vulcan Materials | +13,2 pts | 4 → 22 ▼ | ✓ | ✓ | −16 % |
+| AXTA | Axalta | +12,5 pts | 5 → 15 | ✓ | ✓ | −6 % |
+| ECL | Ecolab | +11,4 pts | 6 → 16 | ✓ | ✓ | −4 % |
+| PPG | PPG Industries | +10,5 pts | 7 → 39 ▼ | · | · | −10 % |
+| MLM | Martin Marietta Materials | +10,4 pts | 8 → 7 | ✓ | · | −23 % |
+| LIN | Linde plc | +8,0 pts | 9 → 27 ▼ | · | · | −9 % |
+| CCK | Crown Holdings | +7,2 pts | 10 → 23 ▼ | · | · | −6 % |
+| SHW | Sherwin-Williams | +6,3 pts | 11 → 24 ▼ | · | · | −8 % |
+| ATR | AptarGroup | +6,2 pts | 12 → 43 ▼ | · | · | −9 % |
+| LPX | Louisiana-Pacific | +4,8 pts | 13 → 47 ▼ | · | · | −29 % |
+| BALL | Ball Corporation | +2,8 pts | 14 → 28 ▼ | · | · | −8 % |
+| GPK | Graphic Packaging | +2,3 pts | 15 → 34 ▼ | · | · | −35 % |
+| RGLD | Royal Gold | +2,1 pts | 16 → 6 | ✓ | ✓ | −15 % |
+| RPM | RPM International | +1,9 pts | 17 → 30 ▼ | · | · | −15 % |
+| AVY | Avery Dennison | +1,9 pts | 18 → 45 ▼ | · | · | −10 % |
+| APD | Air Products | +1,7 pts | 19 → 42 ▼ | · | · | −11 % |
+| RS | Reliance, Inc. | +0,9 pts | 20 → 29 | · | · | −10 % |
+| NUE | Nucor | +0,7 pts | 21 → 5 ▲ | ✓ | ✓ | −4 % |
+| CRH | CRH plc | −0,7 pts | 22 → 46 ▼ | · | · | −34 % |
+| ESI | Element Solutions | −1,1 pts | 23 → 14 | · | · | −33 % |
+| SLGN | Silgan Holdings | −1,7 pts | 24 → 48 ▼ | · | · | −22 % |
+| AMCR | Amcor | −3,0 pts | 25 → 40 ▼ | · | · | −16 % |
+| PKG | Packaging Corporation of America | −3,0 pts | 26 → 41 ▼ | · | · | −12 % |
+| SMG | Scotts Miracle-Gro Company | −3,8 pts | 27 → 57 ▼ | · | · | −29 % |
+| EXP | Eagle Materials | −5,0 pts | 28 → 38 | · | · | −29 % |
+| IFF | International Flavors & Fragranc | −5,8 pts | 29 → 18 ▲ | · | · | −16 % |
+| JHX | James Hardie Industries | −6,5 pts | 30 → 52 ▼ | · | · | −22 % |
+| CLF | Cleveland-Cliffs | −6,7 pts | 31 → 13 ▲ | · | · | −21 % |
+| CE | Celanese | −7,7 pts | 32 → 51 ▼ | · | · | −38 % |
+| SON | Sonoco | −10,1 pts | 33 → 49 ▼ | · | · | −27 % |
+| DOW | Dow Inc. | −12,2 pts | 34 → 55 ▼ | · | · | −37 % |
+| STLD | Steel Dynamics | −12,6 pts | 35 → 32 | · | · | −24 % |
+| NEM | Newmont | −14,5 pts | 36 → 11 ▲ | · | · | −21 % |
+| MOS | Mosaic Company (The) | −14,9 pts | 37 → 4 ▲ | ✓ | · | −30 % |
+| SW | Smurfit Westrock | −15,3 pts | 38 → 37 | · | · | −24 % |
+| EMN | Eastman Chemical Company | −16,5 pts | 39 → 53 ▼ | · | · | −29 % |
+| OLN | Olin Corporation | −16,7 pts | 40 → 54 ▼ | · | · | −52 % |
+| IP | International Paper | −17,1 pts | 41 → 50 | · | · | −38 % |
+| CF | CF Industries | −18,3 pts | 42 → 33 | · | · | −21 % |
+| WLK | Westlake Corporation | −18,7 pts | 43 → 31 ▲ | · | · | −53 % |
+| NEU | NewMarket | −21,8 pts | 44 → 20 ▲ | · | · | −27 % |
+| AA | Alcoa | −23,0 pts | 45 → 19 ▲ | · | · | −57 % |
+| CRS | Carpenter Technology Corporation | −23,1 pts | 46 → 1 ▲ | ✓ | · | −49 % |
+| AUGO | Aura Minerals | −24,3 pts | 47 → 8 ▲ | · | · | −37 % |
+| LYB | LyondellBasell | −26,1 pts | 48 → 56 | · | · | −41 % |
+| AU | AngloGold Ashanti | −26,3 pts | 49 → 36 ▲ | · | · | −39 % |
+| SCCO | Southern Copper | −26,9 pts | 50 → 26 ▲ | · | · | −35 % |
+| FCX | Freeport-McMoRan | −28,1 pts | 51 → 21 ▲ | · | · | −36 % |
+| MP | MP Materials | −29,0 pts | 52 → 25 ▲ | · | · | −52 % |
+| ALB | Albemarle Corporation | −29,1 pts | 53 → 35 ▲ | · | · | −62 % |
+| CTVA | Corteva | −36,5 pts | 54 → 44 | · | · | −46 % |
+| CDE | Coeur Mining | −36,9 pts | 55 → 9 ▲ | · | · | −53 % |
+| HL | Hecla Mining | −38,4 pts | 56 → 17 ▲ | · | · | −63 % |
+| ALM | Almonty Industries | −44,2 pts | 57 → 12 ▲ | · | · | −66 % |
 
 </details>
 
@@ -1142,41 +1142,41 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| RRC | Range Resources | +16,5 pts | 1 → 21 ▼ | · | · | −20 % |
-| LNG | Cheniere Energy | +15,1 pts | 2 → 4 | ✓ | ✓ | −7 % |
-| TRGP | Targa Resources | +6,1 pts | 3 → 2 | ✓ | ✓ | −5 % |
-| KMI | Kinder Morgan | +5,1 pts | 4 → 6 | · | · | −7 % |
-| WMB | Williams Companies | +0,7 pts | 5 → 1 | ✓ | · | −9 % |
-| AM | Antero Midstream | −2,3 pts | 6 → 7 | · | · | −11 % |
-| OKE | Oneok | −2,7 pts | 7 → 8 | · | · | −8 % |
-| COP | ConocoPhillips | −2,8 pts | 8 → 20 ▼ | · | · | −17 % |
-| EOG | EOG Resources | −3,0 pts | 9 → 26 ▼ | · | · | −16 % |
-| DTM | DT Midstream | −4,1 pts | 10 → 5 | · | · | −21 % |
-| WFRD | Weatherford International | −4,9 pts | 11 → 14 | · | · | −30 % |
-| CVX | Chevron Corporation | −5,5 pts | 12 → 19 ▼ | · | · | −16 % |
-| XOM | ExxonMobil | −6,8 pts | 13 → 24 ▼ | · | · | −19 % |
-| EXE | Expand Energy | −7,1 pts | 14 → 10 | · | · | −27 % |
-| PSX | Phillips 66 | −7,6 pts | 15 → 16 | · | · | −18 % |
-| EQT | EQT Corporation | −8,3 pts | 16 → 22 | · | · | −32 % |
-| AR | Antero Resources | −8,6 pts | 17 → 29 ▼ | · | · | −28 % |
-| VNOM | Viper Energy | −10,3 pts | 18 → 17 | · | · | −22 % |
-| APA | APA Corporation | −11,5 pts | 19 → 34 ▼ | · | · | −26 % |
-| OVV | Ovintiv | −11,6 pts | 20 → 32 ▼ | · | · | −24 % |
-| VLO | Valero Energy | −12,8 pts | 21 → 11 ▲ | · | · | −24 % |
-| FANG | Diamondback Energy | −13,2 pts | 22 → 15 ▲ | · | · | −21 % |
-| PR | Permian Resources | −13,7 pts | 23 → 28 | · | · | −25 % |
-| MPC | Marathon Petroleum | −13,8 pts | 24 → 25 | · | · | −27 % |
-| NOV | NOV Inc. | −15,2 pts | 25 → 3 ▲ | · | · | −20 % |
-| SLB | Schlumberger | −15,8 pts | 26 → 27 | · | · | −27 % |
-| HAL | Halliburton | −15,8 pts | 27 → 23 | · | · | −32 % |
-| OXY | Occidental Petroleum | −15,9 pts | 28 → 31 | · | · | −25 % |
-| DVN | Devon Energy | −16,3 pts | 29 → 18 ▲ | · | · | −23 % |
-| FTI | TechnipFMC | −16,9 pts | 30 → 13 ▲ | · | · | −25 % |
-| BKR | Baker Hughes | −17,7 pts | 31 → 9 ▲ | · | · | −34 % |
-| CHRD | Chord Energy | −19,1 pts | 32 → 35 | · | · | −25 % |
-| TPL | Texas Pacific Land Corporation | −20,4 pts | 33 → 12 ▲ | · | · | −49 % |
-| DINO | HF Sinclair | −23,7 pts | 34 → 30 | · | · | −33 % |
-| MTDR | Matador Resources | −24,8 pts | 35 → 33 | · | · | −33 % |
+| RRC | Range Resources | +17,8 pts | 1 → 30 ▼ | · | · | −18 % |
+| LNG | Cheniere Energy | +13,8 pts | 2 → 7 | ✓ | ✓ | −7 % |
+| TRGP | Targa Resources | +7,6 pts | 3 → 2 | ✓ | ✓ | −3 % |
+| KMI | Kinder Morgan | +4,7 pts | 4 → 5 | ✓ | ✓ | −5 % |
+| WMB | Williams Companies | +1,1 pts | 5 → 1 | ✓ | · | −7 % |
+| WFRD | Weatherford International | +0,1 pts | 6 → 11 | ✓ | · | −26 % |
+| AM | Antero Midstream | −0,5 pts | 7 → 8 | ✓ | · | −8 % |
+| COP | ConocoPhillips | −2,0 pts | 8 → 19 ▼ | · | · | −15 % |
+| DTM | DT Midstream | −2,1 pts | 9 → 6 | ✓ | · | −18 % |
+| EOG | EOG Resources | −2,2 pts | 10 → 24 ▼ | · | · | −15 % |
+| OKE | Oneok | −2,7 pts | 11 → 9 | · | · | −7 % |
+| CVX | Chevron Corporation | −4,5 pts | 12 → 18 | · | · | −14 % |
+| XOM | ExxonMobil | −5,0 pts | 13 → 21 ▼ | · | · | −17 % |
+| EXE | Expand Energy | −5,5 pts | 14 → 14 | · | · | −26 % |
+| EQT | EQT Corporation | −6,6 pts | 15 → 29 ▼ | · | · | −30 % |
+| AR | Antero Resources | −8,2 pts | 16 → 32 ▼ | · | · | −28 % |
+| VNOM | Viper Energy | −8,3 pts | 17 → 15 | · | · | −20 % |
+| PSX | Phillips 66 | −9,7 pts | 18 → 10 ▲ | · | · | −17 % |
+| APA | APA Corporation | −11,0 pts | 19 → 33 ▼ | · | · | −24 % |
+| OVV | Ovintiv | −11,4 pts | 20 → 31 ▼ | · | · | −23 % |
+| VLO | Valero Energy | −13,1 pts | 21 → 3 ▲ | · | · | −22 % |
+| HAL | Halliburton | −13,2 pts | 22 → 25 | · | · | −31 % |
+| FANG | Diamondback Energy | −13,3 pts | 23 → 17 | · | · | −19 % |
+| SLB | Schlumberger | −13,5 pts | 24 → 27 | · | · | −25 % |
+| NOV | NOV Inc. | −14,5 pts | 25 → 4 ▲ | · | · | −19 % |
+| PR | Permian Resources | −14,5 pts | 26 → 28 | · | · | −24 % |
+| MPC | Marathon Petroleum | −14,6 pts | 27 → 20 ▲ | · | · | −26 % |
+| OXY | Occidental Petroleum | −15,1 pts | 28 → 26 | · | · | −23 % |
+| DVN | Devon Energy | −15,4 pts | 29 → 13 ▲ | · | · | −21 % |
+| FTI | TechnipFMC | −16,2 pts | 30 → 16 ▲ | · | · | −24 % |
+| BKR | Baker Hughes | −16,2 pts | 31 → 12 ▲ | · | · | −31 % |
+| CHRD | Chord Energy | −17,5 pts | 32 → 34 | · | · | −24 % |
+| TPL | Texas Pacific Land Corporation | −21,3 pts | 33 → 23 ▲ | · | · | −49 % |
+| MTDR | Matador Resources | −24,3 pts | 34 → 35 | · | · | −32 % |
+| DINO | HF Sinclair | −25,2 pts | 35 → 22 ▲ | · | · | −32 % |
 
 </details>
 
@@ -1188,4 +1188,4 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 - **Un secteur en rotation n'est pas un achat.** C'est un endroit où chercher : croiser avec les screeners et setups du marché.
 
 ---
-*Dernière séance : 17/12/2026. Généré le 18/12/2026 16:24 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
+*Dernière séance : 18/12/2026. Généré le 21/12/2026 11:01 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
