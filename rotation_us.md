@@ -18,12 +18,12 @@ Largeur du marché : **41 %** des titres au-dessus de leur MM50.
 | 3 | 4 ▲ | Conso. de base | +4,9 % | 31 % | −40 pts | 0 % | LEADER |
 | 4 | 2 ▼ | Santé | +3,9 % | 56 % | −10 pts | 4 % |  |
 | 5 | 11 ▲ | Immobilier | +2,4 % | 52 % | +3 pts | 5 % |  |
-| 6 | 10 ▲ | Industrie | +2,3 % | 53 % | +2 pts | 0 % |  |
+| 6 | 10 ▲ | Industrie | +2,3 % | 53 % | +1 pts | 0 % |  |
 | 7 | 8 ▲ | Conso. discrétionnaire | +1,9 % | 31 % | −31 pts | 0 % |  |
 | 8 | 7 ▼ | Finance | −4,1 % | 22 % | −29 pts | 0 % |  |
 | 9 | 1 ▼ | Énergie | −4,2 % | 23 % | −60 pts | 0 % | **LEADER ESSOUFFLÉ** |
 | 10 | 5 ▼ | Matériaux | −5,9 % | 23 % | −39 pts | 0 % |  |
-| 11 | 3 ▼ | Technologie | −8,0 % | 46 % | +10 pts | 6 % |  |
+| 11 | 3 ▼ | Technologie | −7,9 % | 46 % | +10 pts | 6 % |  |
 
 ## Signaux des 12 derniers mois
 
@@ -450,6 +450,8 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
+| HUBB | Hubbell Incorporated | +6,1 pts | 1 → 1 | · | · | −22 % |
+| UHAL-B | U-Haul(Series N) | −6,1 pts | 2 → 2 | · | · | −30 % |
 | CAT | Caterpillar Inc. | — pts | — → — | · | · | — % |
 | GE | GE Aerospace | — pts | — → — | · | · | — % |
 | RTX | RTX Corporation | — pts | — → — | · | · | — % |
@@ -514,7 +516,6 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | ATI | ATI Inc. | — pts | — → — | · | · | — % |
 | EXPD | Expeditors International | — pts | — → — | · | · | — % |
 | NVT | nVent Electric | — pts | — → — | · | · | — % |
-| HUBB | Hubbell Incorporated | — pts | — → — | · | · | — % |
 | VLTO | Veralto | — pts | — → — | · | · | — % |
 | VRSK | Verisk Analytics | — pts | — → — | · | · | — % |
 | JBHT | J. B. Hunt | — pts | — → — | · | · | — % |
@@ -566,7 +567,6 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 | WTS | Watts Water Technologies | — pts | — → — | · | · | — % |
 | AIT | Applied Industrial Technologies | — pts | — → — | · | · | — % |
 | CR | Crane Co. | — pts | — → — | · | · | — % |
-| UHAL-B | U-Haul(Series N) | — pts | — → — | · | · | — % |
 | KNX | Knight-Swift | — pts | — → — | · | · | — % |
 | HII | Huntington Ingalls Industries | — pts | — → — | · | · | — % |
 | OC | Owens Corning | — pts | — → — | · | · | — % |
@@ -1209,4 +1209,4 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 - **Un secteur en rotation n'est pas un achat.** C'est un endroit où chercher : croiser avec les screeners et setups du marché.
 
 ---
-*Dernière séance : 22/12/2026. Généré le 23/12/2026 02:34 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
+*Dernière séance : 22/12/2026. Généré le 23/12/2026 16:57 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
