@@ -15,6 +15,8 @@ Tourne tout seul sur GitHub Actions du lundi au vendredi soir (cron 22 h 17 UTC,
 
 En local : `pip install yfinance pandas numpy` puis `python rotation_fr.py` ou `python rotation_us.py`.
 
+Le rapport FR liste aussi, à part, les **petites valeurs dont les échanges accélèrent** : moins de 300 k€/jour sur 60 séances, mais au moins 300 k€ sur les 20 dernières (médianes). Elles n'entrent ni dans le classement ni dans les signaux.
+
 ## Univers
 
 Instantanés réduits à 3 colonnes (`ticker, name, sector`) de :

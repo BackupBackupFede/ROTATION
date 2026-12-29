@@ -55,6 +55,7 @@ ALERT_TXT      = os.path.join(ROOT, "alert_fr.txt")
 
 CURRENCY       = "€"
 MIN_TURNOVER   = 300_000   # échanges quotidiens médians (60 séances), en €
+SMALL_WINDOW   = 20        # petites valeurs : même seuil, mais sur les 20 dernières séances (liste à part)
 MARKET_TZ      = "Europe/Paris"
 SESSION_READY  = (18, 0)   # clôture 17 h 35 + marge : avant, la séance du jour est ignorée
 MIN_PER_SECTOR = 5          # un secteur de moins de titres liquides est ignoré
@@ -330,7 +331,39 @@ def _stock_rows(df):
     return rows
 
 
-def build_report(h, last_date, stocks):
+def small_caps_table(close, volume, uni, market):
+    """Titres sous le seuil de liquidité sur 60 séances mais au-dessus sur les 20 dernières :
+    trop peu échangés pour compter dans les secteurs, mais les échanges accélèrent.
+    market : tickers liquides, dont la médiane sert de référence de performance."""
+    value = close * volume
+    t60, t20 = value.tail(60).median(), value.tail(SMALL_WINDOW).median()
+    tks = t60.index[(t60 < MIN_TURNOVER) & (t20 >= MIN_TURNOVER)]
+    perf = close.iloc[-1] / close.iloc[-1 - MOM_WEEKS * 5] - 1
+    ma50 = close[tks].rolling(50, min_periods=50).mean().iloc[-1]
+    hi252 = close[tks].rolling(252, min_periods=200).max().iloc[-1]
+    info = uni.set_index("ticker")
+    return pd.DataFrame({
+        "name": info["name"].reindex(tks),
+        "sector": info["sector"].reindex(tks),
+        "rel13": (perf[tks] - perf[market].median()) * 100,
+        "t60": t60[tks],
+        "t20": t20[tks],
+        "above50": close[tks].iloc[-1] > ma50,
+        "from_high": (close[tks].iloc[-1] / hi252 - 1) * 100,
+    }).sort_values("rel13", ascending=False)
+
+
+def _small_rows(df):
+    rows = ["| Ticker | Société | Secteur | Perf. 13 sem. vs marché | Échanges/jour 60 j → 20 j | > MM50 | Vs plus haut 52 s. |",
+            "|---|---|---|---:|---:|:---:|---:|"]
+    for tk, r in df.iterrows():
+        rows.append(f"| {tk} | {str(r['name'])[:32]} | {SECTOR_FR.get(r.sector, r.sector)} | {_fmt(r.rel13, 1, True)} pts "
+                    f"| {_fmt(r.t60 / 1000)} → {_fmt(r.t20 / 1000)} k{CURRENCY} "
+                    f"| {'✓' if r.above50 else '·'} | {_fmt(r.from_high, 0, True)} % |")
+    return rows
+
+
+def build_report(h, last_date, stocks, small_caps):
     weeks = sorted(h["week"].unique())
     cur_w = weeks[-1]
     cur = h[h["week"] == cur_w].sort_values("rank")
@@ -397,6 +430,13 @@ def build_report(h, last_date, stocks):
                   f"_{len(st)} titres dans le secteur ; {hint}. "
                   f"{int(st['above50'].sum())} sur {len(st)} au-dessus de leur MM50._", ""]
             L += _stock_rows(sub) + [""]
+
+    # --- Petites valeurs : hors secteurs, hors signaux ---
+    L += ["", "## Petites valeurs dont les échanges accélèrent", "",
+          f"_Moins de {MIN_TURNOVER // 1000} k{CURRENCY} échangés par jour sur 60 séances (médiane), mais au moins autant sur les "
+          f"{SMALL_WINDOW} dernières. Liste à part : ces titres ne comptent ni dans le classement des secteurs ni dans "
+          "les signaux. Des échanges en hausse peuvent accompagner une baisse : regarder la performance._", ""]
+    L += _small_rows(small_caps) if len(small_caps) else ["Aucun titre."]
 
     # --- Toutes les actions, secteur par secteur (repliées) ---
     L += ["", "## Toutes les actions par secteur", "",
@@ -478,7 +518,9 @@ def main():
     hist = hist[hist.isin(sectors.unique()) & hist.index.isin(full.columns[liquid_hist.any()])]
     h = compute_history(full, hist, liquid_hist)
     stocks = stock_table(close, sectors, uni.set_index("ticker")["name"])
-    report, new = build_report(h, last_date, stocks)
+    small_caps = small_caps_table(full, volume, uni, liquid)
+    print(f"Petites valeurs dont les échanges accélèrent : {len(small_caps)}")
+    report, new = build_report(h, last_date, stocks, small_caps)
 
     # Lancé chaque soir : on n'alerte que si le signal n'était pas déjà là hier
     already = set()
