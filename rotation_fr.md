@@ -39,6 +39,23 @@ _Première semaine de chaque épisode confirmé. Sert à juger si le signal a eu
 | 06/03/2026 | Matériaux de base | LEADER ESSOUFFLÉ | 10 | 10 |
 | 09/01/2026 | Services publics | ROTATION ENTRANTE | 3 | 2 |
 
+## Petites valeurs dont les échanges accélèrent
+
+_Moins de 300 k€ échangés par jour sur 60 séances (médiane), mais au moins autant sur les 20 dernières. Liste à part : ces titres ne comptent ni dans le classement des secteurs ni dans les signaux. Des échanges en hausse peuvent accompagner une baisse : regarder la performance._
+
+| Ticker | Société | Secteur | Perf. 13 sem. vs marché | Échanges/jour 60 j → 20 j | > MM50 | Vs plus haut 52 s. |
+|---|---|---|---:|---:|:---:|---:|
+| EKI.PA | EKINOPS | Télécoms | +44,4 pts | 179 → 341 k€ | ✓ | −13 % |
+| ALLIX.PA | WALLIX | Technologie | +36,2 pts | 216 → 584 k€ | ✓ | +0 % |
+| VIL.PA | VIEL ET COMPAGNIE | Finance | +18,9 pts | 189 → 391 k€ | ✓ | +0 % |
+| ATEME.PA | ATEME | Technologie | +12,9 pts | 221 → 308 k€ | ✓ | −3 % |
+| ASY.PA | ASSYSTEM | Industrie | +4,7 pts | 222 → 348 k€ | ✓ | −7 % |
+| MTU.PA | MANITOU BF | Industrie | +2,1 pts | 227 → 313 k€ | ✓ | −7 % |
+| PARRO.PA | PARROT | Télécoms | +0,2 pts | 276 → 308 k€ | ✓ | −27 % |
+| ANTIN.PA | ANTIN INFRA PARTN | Finance | −1,0 pts | 252 → 392 k€ | · | −31 % |
+| VAC.PA | PIERRE VACANCES | Conso. discrétionnaire | −3,7 pts | 226 → 306 k€ | ✓ | −5 % |
+| GDS.PA | RAMSAY GEN SANTE | Santé | −77,1 pts | 13 → 630 k€ | · | −76 % |
+
 ## Toutes les actions par secteur
 
 _Cliquer sur un secteur pour déplier. Tri par performance 13 semaines contre la médiane du marché._
@@ -290,4 +307,4 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 - **Un secteur en rotation n'est pas un achat.** C'est un endroit où chercher : croiser avec les screeners et setups du marché.
 
 ---
-*Dernière séance : 28/12/2026. Généré le 29/12/2026 16:18 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
+*Dernière séance : 28/12/2026. Généré le 30/12/2026 02:46 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
