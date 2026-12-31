@@ -1,4 +1,4 @@
-# Rotation sectorielle FR — 29/12/2026
+# Rotation sectorielle FR — 30/12/2026
 
 Classement des 10 secteurs — Euronext Paris + Growth, industries ICB — **à parts égales**, sur la variation de leur force relative en 13 semaines. **Ce qui compte : qui monte**, pas qui est premier.
 
@@ -6,22 +6,22 @@ Classement des 10 secteurs — Euronext Paris + Growth, industries ICB — **à 
 
 - Aucun nouveau signal. C'est le cas normal la plupart des semaines.
 
-Largeur du marché : **77 %** des titres au-dessus de leur MM50.
+Largeur du marché : **78 %** des titres au-dessus de leur MM50.
 
 ## Classement
 
 | Rang | Il y a 8 sem. | Secteur | RS 13 sem. | % > MM50 | Δ 8 sem. | % plus haut 52 s. | Statut |
 |---:|---:|---|---:|---:|---:|---:|---|
-| 1 | 10 ▲ | Services publics | +4,6 % | 86 % | +29 pts | 14 % | LEADER |
-| 2 | 9 ▲ | Immobilier | +3,2 % | 100 % | +44 pts | 22 % | LEADER |
-| 3 | 4 ▲ | Finance | +2,2 % | 100 % | +38 pts | 33 % | LEADER |
+| 1 | 10 ▲ | Services publics | +4,4 % | 86 % | +29 pts | 14 % | LEADER |
+| 2 | 9 ▲ | Immobilier | +2,3 % | 100 % | +44 pts | 22 % | LEADER |
+| 3 | 4 ▲ | Finance | +2,0 % | 100 % | +38 pts | 33 % | LEADER |
 | 4 | 2 ▼ | Conso. de base | +1,6 % | 33 % | −33 pts | 0 % |  |
-| 5 | 6 ▲ | Industrie | +0,8 % | 87 % | +39 pts | 13 % |  |
-| 6 | 5 ▼ | Conso. discrétionnaire | −0,1 % | 80 % | +13 pts | 3 % |  |
-| 7 | 7 | Santé | −0,9 % | 52 % | +8 pts | 13 % |  |
-| 8 | 8 | Technologie | −3,0 % | 86 % | +44 pts | 19 % |  |
-| 9 | 1 ▼ | Énergie | −3,7 % | 62 % | +12 pts | 0 % |  |
-| 10 | 3 ▼ | Matériaux de base | −14,4 % | 40 % | −40 pts | 0 % |  |
+| 5 | 6 ▲ | Industrie | +0,7 % | 87 % | +39 pts | 13 % |  |
+| 6 | 5 ▼ | Conso. discrétionnaire | −0,2 % | 80 % | +13 pts | 3 % |  |
+| 7 | 7 | Santé | −0,7 % | 52 % | +8 pts | 13 % |  |
+| 8 | 8 | Technologie | −2,6 % | 90 % | +48 pts | 24 % |  |
+| 9 | 1 ▼ | Énergie | −3,3 % | 62 % | +12 pts | 0 % |  |
+| 10 | 3 ▼ | Matériaux de base | −14,5 % | 60 % | −20 pts | 0 % |  |
 
 ## Signaux des 12 derniers mois
 
@@ -45,15 +45,15 @@ _Moins de 300 k€ échangés par jour sur 60 séances (médiane), mais au moins
 
 | Ticker | Société | Secteur | Perf. 13 sem. vs marché | Échanges/jour 60 j → 20 j | > MM50 | Vs plus haut 52 s. |
 |---|---|---|---:|---:|:---:|---:|
-| ALLIX.PA | WALLIX | Technologie | +44,5 pts | 232 → 601 k€ | ✓ | +0 % |
-| EKI.PA | EKINOPS | Télécoms | +38,8 pts | 184 → 367 k€ | ✓ | −11 % |
-| VIL.PA | VIEL ET COMPAGNIE | Finance | +19,6 pts | 192 → 386 k€ | ✓ | +0 % |
-| ATEME.PA | ATEME | Technologie | +14,5 pts | 221 → 308 k€ | ✓ | +0 % |
-| ASY.PA | ASSYSTEM | Industrie | +8,0 pts | 222 → 357 k€ | ✓ | −4 % |
-| MTU.PA | MANITOU BF | Industrie | +4,7 pts | 230 → 313 k€ | ✓ | −4 % |
-| PARRO.PA | PARROT | Télécoms | +0,7 pts | 276 → 317 k€ | ✓ | −26 % |
-| ANTIN.PA | ANTIN INFRA PARTN | Finance | −2,3 pts | 239 → 357 k€ | · | −30 % |
-| GDS.PA | RAMSAY GEN SANTE | Santé | −77,0 pts | 14 → 733 k€ | · | −75 % |
+| EKI.PA | EKINOPS | Télécoms | +44,7 pts | 192 → 397 k€ | ✓ | −7 % |
+| ALLIX.PA | WALLIX | Technologie | +36,4 pts | 259 → 643 k€ | ✓ | −2 % |
+| VIL.PA | VIEL ET COMPAGNIE | Finance | +18,3 pts | 193 → 386 k€ | ✓ | −0 % |
+| ATEME.PA | ATEME | Technologie | +10,4 pts | 219 → 308 k€ | ✓ | −1 % |
+| ASY.PA | ASSYSTEM | Industrie | +9,6 pts | 222 → 357 k€ | ✓ | −4 % |
+| MTU.PA | MANITOU BF | Industrie | +1,2 pts | 237 → 324 k€ | ✓ | −5 % |
+| PARRO.PA | PARROT | Télécoms | +0,9 pts | 277 → 342 k€ | ✓ | −25 % |
+| ANTIN.PA | ANTIN INFRA PARTN | Finance | −6,8 pts | 239 → 357 k€ | · | −33 % |
+| GDS.PA | RAMSAY GEN SANTE | Santé | −77,6 pts | 14 → 895 k€ | · | −74 % |
 
 ## Toutes les actions par secteur
 
@@ -66,13 +66,13 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| ODET.PA | COMPAGNIE ODET | +21,1 pts | 1 → 2 | ✓ | ✓ | +0 % |
-| FDE.PA | FRANCAISE ENERGIE | +10,3 pts | 2 → 1 | ✓ | · | −47 % |
-| VIE.PA | VEOLIA ENVIRON. | +8,5 pts | 3 → 6 ▼ | ✓ | ✓ | −5 % |
-| ENGI.PA | ENGIE | +7,8 pts | 4 → 5 | ✓ | · | −6 % |
-| SCHP.PA | SECHE ENVIRONNEM. | +3,1 pts | 5 → 4 | ✓ | · | −7 % |
-| DBG.PA | DERICHEBOURG | −7,2 pts | 6 → 3 ▲ | ✓ | · | −20 % |
-| VLTSA.PA | VOLTALIA | −22,1 pts | 7 → 7 | · | · | −58 % |
+| ODET.PA | COMPAGNIE ODET | +15,4 pts | 1 → 2 | ✓ | ✓ | +0 % |
+| FDE.PA | FRANCAISE ENERGIE | +7,4 pts | 2 → 1 | ✓ | · | −47 % |
+| ENGI.PA | ENGIE | +6,8 pts | 3 → 4 | ✓ | · | −5 % |
+| VIE.PA | VEOLIA ENVIRON. | +6,8 pts | 4 → 6 ▼ | ✓ | ✓ | −5 % |
+| SCHP.PA | SECHE ENVIRONNEM. | +1,7 pts | 5 → 5 | ✓ | · | −8 % |
+| DBG.PA | DERICHEBOURG | −8,9 pts | 6 → 3 ▲ | ✓ | · | −21 % |
+| VLTSA.PA | VOLTALIA | −25,7 pts | 7 → 7 | · | · | −58 % |
 
 </details>
 
@@ -81,15 +81,15 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| CARM.PA | CARMILA | +9,9 pts | 1 → 1 | ✓ | · | +0 % |
-| LI.PA | KLEPIERRE | +3,3 pts | 2 → 5 ▼ | ✓ | ✓ | −1 % |
-| ARG.PA | ARGAN | +0,8 pts | 3 → 3 | ✓ | ✓ | −3 % |
-| GFC.PA | GECINA | −0,9 pts | 4 → 8 ▼ | ✓ | · | −13 % |
-| URW.PA | UNIBAIL-RODAMCO-WE | −1,3 pts | 5 → 9 ▼ | ✓ | · | −9 % |
-| MERY.PA | MERCIALYS | −2,0 pts | 6 → 6 | ✓ | · | −14 % |
-| COV.PA | COVIVIO | −4,8 pts | 7 → 4 ▲ | ✓ | · | −19 % |
-| ALTA.PA | ALTAREA | −11,9 pts | 8 → 2 ▲ | ✓ | · | −34 % |
-| ICAD.PA | ICADE | −13,6 pts | 9 → 7 ▲ | ✓ | · | −26 % |
+| CARM.PA | CARMILA | +7,4 pts | 1 → 1 | ✓ | · | −0 % |
+| LI.PA | KLEPIERRE | +1,5 pts | 2 → 7 ▼ | ✓ | ✓ | −1 % |
+| ARG.PA | ARGAN | −1,5 pts | 3 → 3 | ✓ | ✓ | −4 % |
+| URW.PA | UNIBAIL-RODAMCO-WE | −2,7 pts | 4 → 9 ▼ | ✓ | · | −9 % |
+| GFC.PA | GECINA | −3,6 pts | 5 → 8 ▼ | ✓ | · | −13 % |
+| MERY.PA | MERCIALYS | −4,5 pts | 6 → 6 | ✓ | · | −15 % |
+| COV.PA | COVIVIO | −7,2 pts | 7 → 2 ▲ | ✓ | · | −20 % |
+| ALTA.PA | ALTAREA | −15,1 pts | 8 → 4 ▲ | ✓ | · | −35 % |
+| ICAD.PA | ICADE | −15,9 pts | 9 → 5 ▲ | ✓ | · | −27 % |
 
 </details>
 
@@ -98,18 +98,18 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| SCR.PA | SCOR SE | +12,5 pts | 1 → 2 | ✓ | ✓ | +0 % |
-| ENX.PA | EURONEXT | +6,4 pts | 2 → 5 ▼ | ✓ | ✓ | +0 % |
-| CS.PA | AXA | +4,7 pts | 3 → 4 | ✓ | ✓ | +0 % |
-| AMUN.PA | AMUNDI | +3,7 pts | 4 → 3 | ✓ | ✓ | +0 % |
-| RF.PA | EURAZEO | +2,7 pts | 5 → 8 ▼ | ✓ | ✓ | −5 % |
-| MF.PA | WENDEL | +2,4 pts | 6 → 12 ▼ | ✓ | ✓ | −5 % |
-| PEUG.PA | PEUGEOT INVEST | −4,4 pts | 7 → 11 ▼ | ✓ | · | −28 % |
-| TKO.PA | TIKEHAU CAPITAL | −5,5 pts | 8 → 10 ▼ | ✓ | · | −13 % |
-| COFA.PA | COFACE | −5,7 pts | 9 → 7 ▲ | ✓ | ✓ | −5 % |
-| GLE.PA | SOCIETE GENERALE | −6,2 pts | 10 → 1 ▲ | ✓ | · | −15 % |
-| BNP.PA | BNP PARIBAS ACT.A | −8,0 pts | 11 → 6 ▲ | ✓ | · | −11 % |
-| ACA.PA | CREDIT AGRICOLE | −14,8 pts | 12 → 9 ▲ | ✓ | · | −18 % |
+| SCR.PA | SCOR SE | +10,7 pts | 1 → 2 | ✓ | ✓ | −1 % |
+| CS.PA | AXA | +4,2 pts | 2 → 3 | ✓ | ✓ | +0 % |
+| ENX.PA | EURONEXT | +4,1 pts | 3 → 7 ▼ | ✓ | ✓ | −0 % |
+| RF.PA | EURAZEO | +2,3 pts | 4 → 8 ▼ | ✓ | ✓ | −6 % |
+| AMUN.PA | AMUNDI | +1,1 pts | 5 → 5 | ✓ | ✓ | −0 % |
+| MF.PA | WENDEL | +0,3 pts | 6 → 12 ▼ | ✓ | ✓ | −5 % |
+| GLE.PA | SOCIETE GENERALE | −6,5 pts | 7 → 1 ▲ | ✓ | · | −14 % |
+| COFA.PA | COFACE | −6,9 pts | 8 → 6 ▲ | ✓ | ✓ | −5 % |
+| PEUG.PA | PEUGEOT INVEST | −6,9 pts | 9 → 10 | ✓ | · | −28 % |
+| TKO.PA | TIKEHAU CAPITAL | −8,8 pts | 10 → 11 | ✓ | · | −13 % |
+| BNP.PA | BNP PARIBAS ACT.A | −9,0 pts | 11 → 4 ▲ | ✓ | · | −11 % |
+| ACA.PA | CREDIT AGRICOLE | −16,2 pts | 12 → 9 ▲ | ✓ | · | −18 % |
 
 </details>
 
@@ -118,12 +118,12 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| RCO.PA | REMY COINTREAU | +24,8 pts | 1 → 2 | ✓ | ✓ | −7 % |
-| RI.PA | PERNOD RICARD | +11,5 pts | 2 → 5 ▼ | · | · | −17 % |
-| BN.PA | DANONE | +4,6 pts | 3 → 4 | · | · | −12 % |
-| LOUP.PA | LDC | −4,0 pts | 4 → 1 ▲ | ✓ | · | −11 % |
-| BB.PA | BIC | −12,6 pts | 5 → 3 ▲ | · | · | −9 % |
-| CA.PA | CARREFOUR | −26,0 pts | 6 → 6 | · | · | −21 % |
+| RCO.PA | REMY COINTREAU | +21,9 pts | 1 → 4 ▼ | ✓ | ✓ | −7 % |
+| RI.PA | PERNOD RICARD | +7,4 pts | 2 → 5 ▼ | · | · | −17 % |
+| BN.PA | DANONE | +4,4 pts | 3 → 3 | · | · | −11 % |
+| LOUP.PA | LDC | −5,6 pts | 4 → 1 ▲ | ✓ | · | −11 % |
+| BB.PA | BIC | −14,2 pts | 5 → 2 ▲ | · | · | −9 % |
+| CA.PA | CARREFOUR | −26,5 pts | 6 → 6 | · | · | −21 % |
 
 </details>
 
@@ -132,37 +132,37 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| VU.PA | Vusion | +30,0 pts | 1 → 11 ▼ | ✓ | ✓ | −19 % |
-| AM.PA | DASSAULT AVIATION | +21,4 pts | 2 → 3 | ✓ | ✓ | +0 % |
-| HO.PA | THALES | +20,9 pts | 3 → 4 | ✓ | ✓ | +0 % |
-| BVI.PA | BUREAU VERITAS | +16,8 pts | 4 → 21 ▼ | ✓ | ✓ | −0 % |
-| IDL.PA | ID LOGISTICS GROUP | +16,0 pts | 5 → 22 ▼ | ✓ | ✓ | −10 % |
-| ELIS.PA | ELIS | +13,1 pts | 6 → 14 ▼ | ✓ | · | −7 % |
-| FII.PA | LISI | +10,2 pts | 7 → 6 | ✓ | ✓ | +0 % |
-| EXENS.PA | EXOSENS | +8,6 pts | 8 → 1 ▲ | ✓ | · | −5 % |
-| SPIE.PA | SPIE | +8,4 pts | 9 → 10 | ✓ | · | −6 % |
-| EN.PA | BOUYGUES | +5,5 pts | 10 → 7 | ✓ | · | −9 % |
-| GET.PA | GETLINK SE | +5,1 pts | 11 → 19 ▼ | ✓ | ✓ | −1 % |
-| ADP.PA | ADP | +3,0 pts | 12 → 20 ▼ | ✓ | ✓ | −2 % |
-| VCT.PA | VICAT | +2,1 pts | 13 → 25 ▼ | ✓ | ✓ | −16 % |
-| AIR.PA | AIRBUS | +1,6 pts | 14 → 15 | ✓ | ✓ | −3 % |
-| FGR.PA | EIFFAGE | −0,2 pts | 15 → 17 | ✓ | · | −20 % |
-| VRLA.PA | VERALLIA | −0,2 pts | 16 → 28 ▼ | ✓ | · | −16 % |
-| WLN.PA | WORLDLINE | −0,4 pts | 17 → 2 ▲ | ✓ | · | −29 % |
-| DG.PA | VINCI | −1,1 pts | 18 → 27 ▼ | ✓ | · | −15 % |
-| EXA.PA | EXAIL TECHNOLOGIES | −2,6 pts | 19 → 18 | ✓ | ✓ | −13 % |
-| SGO.PA | SAINT GOBAIN | −2,7 pts | 20 → 29 ▼ | ✓ | · | −17 % |
-| LR.PA | LEGRAND | −3,9 pts | 21 → 8 ▲ | ✓ | · | −12 % |
-| MRN.PA | MERSEN | −4,6 pts | 22 → 5 ▲ | ✓ | ✓ | −5 % |
-| SAF.PA | SAFRAN | −7,2 pts | 23 → 12 ▲ | ✓ | · | −9 % |
-| RXL.PA | REXEL | −10,5 pts | 24 → 23 | · | · | −14 % |
-| TEP.PA | TELEPERFORMANCE | −15,6 pts | 25 → 30 | · | · | −21 % |
-| EDEN.PA | EDENRED | −15,7 pts | 26 → 24 | ✓ | ✓ | −16 % |
-| PLX.PA | PLUXEE | −18,8 pts | 27 → 26 | ✓ | · | −21 % |
-| SU.PA | SCHNEIDER ELECTRIC | −24,5 pts | 28 → 13 ▲ | ✓ | · | −23 % |
-| NEX.PA | NEXANS | −29,3 pts | 29 → 31 | · | · | −37 % |
-| ALO.PA | ALSTOM | −43,1 pts | 30 → 16 ▲ | · | · | −69 % |
-| ALSTI.PA | STIF | −65,2 pts | 31 → 9 ▲ | ✓ | · | −71 % |
+| AM.PA | DASSAULT AVIATION | +21,2 pts | 1 → 3 | ✓ | ✓ | +0 % |
+| VU.PA | Vusion | +20,7 pts | 2 → 5 | ✓ | ✓ | −19 % |
+| HO.PA | THALES | +19,1 pts | 3 → 4 | ✓ | ✓ | +0 % |
+| IDL.PA | ID LOGISTICS GROUP | +14,4 pts | 4 → 24 ▼ | ✓ | ✓ | −10 % |
+| ELIS.PA | ELIS | +13,1 pts | 5 → 10 | ✓ | · | −7 % |
+| BVI.PA | BUREAU VERITAS | +12,7 pts | 6 → 21 ▼ | ✓ | ✓ | −0 % |
+| SPIE.PA | SPIE | +7,9 pts | 7 → 13 ▼ | ✓ | · | −6 % |
+| FII.PA | LISI | +7,2 pts | 8 → 6 | ✓ | ✓ | +0 % |
+| EXENS.PA | EXOSENS | +5,3 pts | 9 → 2 ▲ | ✓ | · | −6 % |
+| EN.PA | BOUYGUES | +4,7 pts | 10 → 9 | ✓ | · | −9 % |
+| WLN.PA | WORLDLINE | +4,2 pts | 11 → 1 ▲ | ✓ | · | −28 % |
+| GET.PA | GETLINK SE | +3,0 pts | 12 → 23 ▼ | ✓ | ✓ | −1 % |
+| ADP.PA | ADP | +1,9 pts | 13 → 19 ▼ | ✓ | ✓ | −2 % |
+| AIR.PA | AIRBUS | +1,4 pts | 14 → 12 | ✓ | ✓ | −3 % |
+| FGR.PA | EIFFAGE | +1,3 pts | 15 → 18 | ✓ | · | −20 % |
+| VCT.PA | VICAT | +0,5 pts | 16 → 15 | ✓ | ✓ | −16 % |
+| DG.PA | VINCI | −0,1 pts | 17 → 26 ▼ | ✓ | · | −15 % |
+| VRLA.PA | VERALLIA | −1,0 pts | 18 → 29 ▼ | ✓ | · | −17 % |
+| SGO.PA | SAINT GOBAIN | −3,8 pts | 19 → 30 ▼ | ✓ | · | −17 % |
+| EXA.PA | EXAIL TECHNOLOGIES | −4,9 pts | 20 → 22 | ✓ | ✓ | −13 % |
+| MRN.PA | MERSEN | −9,9 pts | 21 → 7 ▲ | ✓ | ✓ | −6 % |
+| SAF.PA | SAFRAN | −9,9 pts | 22 → 11 ▲ | ✓ | · | −9 % |
+| LR.PA | LEGRAND | −12,2 pts | 23 → 14 ▲ | ✓ | · | −12 % |
+| RXL.PA | REXEL | −16,0 pts | 24 → 28 | · | · | −14 % |
+| EDEN.PA | EDENRED | −18,2 pts | 25 → 25 | ✓ | ✓ | −16 % |
+| TEP.PA | TELEPERFORMANCE | −18,4 pts | 26 → 27 | · | · | −22 % |
+| PLX.PA | PLUXEE | −19,7 pts | 27 → 20 ▲ | ✓ | · | −20 % |
+| SU.PA | SCHNEIDER ELECTRIC | −28,5 pts | 28 → 16 ▲ | ✓ | · | −24 % |
+| NEX.PA | NEXANS | −31,5 pts | 29 → 31 | · | · | −38 % |
+| ALO.PA | ALSTOM | −46,1 pts | 30 → 17 ▲ | · | · | −69 % |
+| ALSTI.PA | STIF | −68,2 pts | 31 → 8 ▲ | ✓ | · | −72 % |
 
 </details>
 
@@ -171,41 +171,41 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| AF.PA | AIR FRANCE -KLM | +28,6 pts | 1 → 3 | ✓ | ✓ | −3 % |
-| VIV.PA | VIVENDI SE | +10,7 pts | 2 → 7 | ✓ | · | −29 % |
-| OR.PA | L'OREAL | +10,6 pts | 3 → 22 ▼ | ✓ | ✓ | −3 % |
-| FDJU.PA | FDJ UNITED | +7,7 pts | 4 → 9 | ✓ | · | −3 % |
-| ITP.PA | INTERPARFUMS | +6,7 pts | 5 → 30 ▼ | · | · | −7 % |
-| CDA.PA | ALPES (COMPAGNIE) | +6,7 pts | 6 → 23 ▼ | ✓ | · | −30 % |
-| SW.PA | SODEXO | +6,6 pts | 7 → 17 ▼ | ✓ | ✓ | −1 % |
-| MMT.PA | METROPOLE TV | +6,4 pts | 8 → 4 | ✓ | · | −2 % |
-| RUI.PA | RUBIS | +4,3 pts | 9 → 5 | ✓ | ✓ | +0 % |
-| DEC.PA | JCDECAUX | +3,5 pts | 10 → 29 ▼ | ✓ | ✓ | −2 % |
-| BOL.PA | BOLLORE | +3,4 pts | 11 → 6 | ✓ | · | −3 % |
-| RNO.PA | RENAULT | +3,4 pts | 12 → 28 ▼ | ✓ | ✓ | −11 % |
-| PUB.PA | PUBLICIS GROUPE SA | +2,9 pts | 13 → 19 | ✓ | ✓ | −3 % |
-| AC.PA | ACCOR | +2,0 pts | 14 → 20 | ✓ | ✓ | −5 % |
-| ALHG.PA | LOUIS HACHETTE | +2,0 pts | 15 → 13 | ✓ | ✓ | −0 % |
-| AYV.PA | AYVENS | +1,8 pts | 16 → 14 | ✓ | · | −9 % |
-| BEN.PA | BENETEAU | +0,2 pts | 17 → 18 | ✓ | · | −37 % |
-| TFI.PA | TF1 | −1,3 pts | 18 → 11 ▲ | ✓ | · | −12 % |
-| TRI.PA | TRIGANO | −3,4 pts | 19 → 10 ▲ | ✓ | · | −23 % |
-| CDI.PA | CHRISTIAN DIOR | −4,6 pts | 20 → 27 ▼ | · | · | −28 % |
-| IPS.PA | IPSOS | −6,0 pts | 21 → 26 | ✓ | · | −17 % |
-| KOF.PA | KAUFMAN ET BROAD | −6,6 pts | 22 → 21 | ✓ | · | −30 % |
-| NXI.PA | NEXITY | −7,1 pts | 23 → 24 | ✓ | · | −51 % |
-| FRVIA.PA | FORVIA | −8,0 pts | 24 → 25 | ✓ | · | −41 % |
-| ML.PA | MICHELIN | −9,5 pts | 25 → 15 ▲ | ✓ | · | −7 % |
-| ELIOR.PA | ELIOR GROUP | −10,1 pts | 26 → 16 ▲ | · | · | −42 % |
-| MC.PA | LVMH | −12,0 pts | 27 → 31 | · | · | −41 % |
-| SK.PA | S.E.B. | −12,1 pts | 28 → 12 ▲ | ✓ | ✓ | −10 % |
-| OPM.PA | OPMOBILITY | −15,8 pts | 29 → 2 ▲ | ✓ | · | −37 % |
-| UBI.PA | UBISOFT ENTERTAIN | −17,1 pts | 30 → 1 ▲ | ✓ | · | −32 % |
-| RMS.PA | HERMES INTL | −19,4 pts | 31 → 32 | · | · | −46 % |
-| FR.PA | VALEO | −24,5 pts | 32 → 8 ▲ | ✓ | · | −28 % |
-| STLAP.PA | STELLANTIS NV | −34,8 pts | 33 → 35 | · | · | −69 % |
-| SMCP.PA | SMCP | −38,0 pts | 34 → 33 | ✓ | · | −41 % |
-| KER.PA | KERING | −40,8 pts | 35 → 34 | · | · | −52 % |
+| AF.PA | AIR FRANCE -KLM | +28,1 pts | 1 → 2 | ✓ | ✓ | −1 % |
+| OR.PA | L'OREAL | +10,5 pts | 2 → 25 ▼ | ✓ | ✓ | −2 % |
+| VIV.PA | VIVENDI SE | +9,1 pts | 3 → 8 | ✓ | · | −29 % |
+| CDA.PA | ALPES (COMPAGNIE) | +6,4 pts | 4 → 21 ▼ | ✓ | · | −29 % |
+| FDJU.PA | FDJ UNITED | +5,8 pts | 5 → 10 | ✓ | · | −3 % |
+| SW.PA | SODEXO | +5,5 pts | 6 → 22 ▼ | ✓ | ✓ | −1 % |
+| ITP.PA | INTERPARFUMS | +4,7 pts | 7 → 33 ▼ | · | · | −7 % |
+| MMT.PA | METROPOLE TV | +4,0 pts | 8 → 3 | ✓ | · | −3 % |
+| RUI.PA | RUBIS | +2,9 pts | 9 → 5 | ✓ | ✓ | +0 % |
+| RNO.PA | RENAULT | +2,7 pts | 10 → 28 ▼ | ✓ | ✓ | −10 % |
+| PUB.PA | PUBLICIS GROUPE SA | +1,7 pts | 11 → 20 ▼ | ✓ | ✓ | −3 % |
+| DEC.PA | JCDECAUX | +0,9 pts | 12 → 29 ▼ | ✓ | ✓ | −3 % |
+| ALHG.PA | LOUIS HACHETTE | +0,5 pts | 13 → 12 | ✓ | ✓ | −1 % |
+| BOL.PA | BOLLORE | +0,2 pts | 14 → 6 ▲ | ✓ | · | −3 % |
+| AYV.PA | AYVENS | +0,1 pts | 15 → 15 | ✓ | · | −9 % |
+| AC.PA | ACCOR | +0,1 pts | 16 → 24 ▼ | ✓ | ✓ | −5 % |
+| TFI.PA | TF1 | −2,4 pts | 17 → 13 | ✓ | · | −12 % |
+| BEN.PA | BENETEAU | −2,9 pts | 18 → 18 | ✓ | · | −37 % |
+| CDI.PA | CHRISTIAN DIOR | −5,8 pts | 19 → 27 ▼ | · | · | −28 % |
+| NXI.PA | NEXITY | −6,1 pts | 20 → 9 ▲ | ✓ | · | −50 % |
+| TRI.PA | TRIGANO | −6,6 pts | 21 → 14 ▲ | ✓ | · | −23 % |
+| KOF.PA | KAUFMAN ET BROAD | −6,9 pts | 22 → 19 | ✓ | · | −30 % |
+| FRVIA.PA | FORVIA | −7,2 pts | 23 → 26 | ✓ | · | −41 % |
+| IPS.PA | IPSOS | −9,2 pts | 24 → 23 | ✓ | · | −17 % |
+| ML.PA | MICHELIN | −11,6 pts | 25 → 17 ▲ | ✓ | · | −6 % |
+| SK.PA | S.E.B. | −13,1 pts | 26 → 7 ▲ | ✓ | ✓ | −10 % |
+| MC.PA | LVMH | −13,4 pts | 27 → 31 | · | · | −41 % |
+| ELIOR.PA | ELIOR GROUP | −14,3 pts | 28 → 11 ▲ | · | · | −42 % |
+| OPM.PA | OPMOBILITY | −17,6 pts | 29 → 4 ▲ | ✓ | · | −37 % |
+| RMS.PA | HERMES INTL | −19,9 pts | 30 → 32 | · | · | −46 % |
+| UBI.PA | UBISOFT ENTERTAIN | −22,4 pts | 31 → 1 ▲ | ✓ | · | −33 % |
+| FR.PA | VALEO | −25,9 pts | 32 → 16 ▲ | ✓ | · | −28 % |
+| STLAP.PA | STELLANTIS NV | −34,6 pts | 33 → 35 | · | · | −69 % |
+| SMCP.PA | SMCP | −39,4 pts | 34 → 30 | ✓ | · | −40 % |
+| KER.PA | KERING | −42,8 pts | 35 → 34 | · | · | −53 % |
 
 </details>
 
@@ -214,29 +214,29 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| SAN.PA | SANOFI | +32,9 pts | 1 → 8 ▼ | ✓ | ✓ | −0 % |
-| MEDCL.PA | MEDINCELL | +23,6 pts | 2 → 5 | ✓ | ✓ | +0 % |
-| VIRP.PA | VIRBAC | +19,4 pts | 3 → 1 | ✓ | ✓ | +0 % |
-| CLARI.PA | CLARIANE | +16,8 pts | 4 → 10 ▼ | ✓ | ✓ | −1 % |
-| IPN.PA | IPSEN | +15,9 pts | 5 → 7 | ✓ | ✓ | −4 % |
-| BIM.PA | BIOMERIEUX | +14,8 pts | 6 → 3 | ✓ | ✓ | −15 % |
-| VETO.PA | VETOQUINOL | +14,1 pts | 7 → 11 | ✓ | ✓ | −3 % |
-| LBIRD.PA | LUMIBIRD | +14,0 pts | 8 → 12 | ✓ | ✓ | −2 % |
-| ADOC.PA | ADOCIA | +13,6 pts | 9 → 19 ▼ | · | · | −57 % |
-| ERF.PA | EUROFINS SCIENT. | +13,3 pts | 10 → 2 ▲ | ✓ | ✓ | +0 % |
-| DIM.PA | SARTORIUS STED BIO | +2,6 pts | 11 → 6 ▲ | ✓ | ✓ | −1 % |
-| GNFT.PA | GENFIT | +1,7 pts | 12 → 15 | · | · | −27 % |
-| EL.PA | ESSILORLUXOTTICA | +0,6 pts | 13 → 18 ▼ | · | · | −43 % |
-| EMEIS.PA | EMEIS | −1,6 pts | 14 → 9 ▲ | ✓ | · | −25 % |
-| ALMDT.PA | MEDIANTECHNOLOGIES | −13,2 pts | 15 → 21 ▼ | · | · | −47 % |
-| EQS.PA | EQUASENS | −16,8 pts | 16 → 4 ▲ | ✓ | · | −30 % |
-| ABVX.PA | ABIVAX | −17,3 pts | 17 → 13 | · | · | −45 % |
-| VLA.PA | VALNEVA | −22,2 pts | 18 → 14 | · | · | −54 % |
-| DBV.PA | DBV TECHNOLOGIES | −26,9 pts | 19 → 20 | · | · | −61 % |
-| NANO.PA | NANOBIOTIX | −30,7 pts | 20 → 22 | · | · | −54 % |
-| ALBPS.PA | BIOPHYTIS | −48,1 pts | 21 → 16 ▲ | · | · | −79 % |
-| IPH.PA | INNATE PHARMA | −50,7 pts | 22 → 17 ▲ | · | · | −64 % |
-| IVA.PA | INVENTIVA | −82,9 pts | 23 → 23 | · | · | −88 % |
+| SAN.PA | SANOFI | +32,1 pts | 1 → 7 ▼ | ✓ | ✓ | −0 % |
+| MEDCL.PA | MEDINCELL | +19,4 pts | 2 → 6 | ✓ | ✓ | −2 % |
+| ERF.PA | EUROFINS SCIENT. | +15,5 pts | 3 → 2 | ✓ | ✓ | +0 % |
+| VIRP.PA | VIRBAC | +15,4 pts | 4 → 1 | ✓ | ✓ | −1 % |
+| BIM.PA | BIOMERIEUX | +14,4 pts | 5 → 4 | ✓ | ✓ | −14 % |
+| CLARI.PA | CLARIANE | +14,0 pts | 6 → 12 ▼ | ✓ | ✓ | −1 % |
+| IPN.PA | IPSEN | +13,3 pts | 7 → 8 | ✓ | ✓ | −4 % |
+| LBIRD.PA | LUMIBIRD | +11,8 pts | 8 → 13 ▼ | ✓ | ✓ | −2 % |
+| VETO.PA | VETOQUINOL | +9,0 pts | 9 → 10 | ✓ | ✓ | −3 % |
+| ADOC.PA | ADOCIA | +7,4 pts | 10 → 20 ▼ | · | · | −58 % |
+| GNFT.PA | GENFIT | +3,0 pts | 11 → 15 | · | · | −28 % |
+| DIM.PA | SARTORIUS STED BIO | +0,7 pts | 12 → 5 ▲ | ✓ | ✓ | −0 % |
+| EL.PA | ESSILORLUXOTTICA | +0,4 pts | 13 → 17 | · | · | −43 % |
+| EMEIS.PA | EMEIS | −2,4 pts | 14 → 9 ▲ | ✓ | · | −26 % |
+| ALMDT.PA | MEDIANTECHNOLOGIES | −8,0 pts | 15 → 21 ▼ | · | · | −44 % |
+| EQS.PA | EQUASENS | −12,3 pts | 16 → 3 ▲ | ✓ | · | −29 % |
+| VLA.PA | VALNEVA | −21,7 pts | 17 → 19 | · | · | −54 % |
+| ABVX.PA | ABIVAX | −22,3 pts | 18 → 18 | · | · | −46 % |
+| DBV.PA | DBV TECHNOLOGIES | −29,4 pts | 19 → 11 ▲ | · | · | −63 % |
+| NANO.PA | NANOBIOTIX | −33,6 pts | 20 → 22 | · | · | −55 % |
+| IPH.PA | INNATE PHARMA | −50,1 pts | 21 → 14 ▲ | · | · | −63 % |
+| ALBPS.PA | BIOPHYTIS | −59,0 pts | 22 → 16 ▲ | · | · | −80 % |
+| IVA.PA | INVENTIVA | −81,4 pts | 23 → 23 | · | · | −87 % |
 
 </details>
 
@@ -245,27 +245,27 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| WAVE.PA | WAVESTONE | +50,7 pts | 1 → 4 | ✓ | · | −24 % |
-| AUB.PA | AUBAY | +49,4 pts | 2 → 1 | ✓ | ✓ | −0 % |
-| SWP.PA | SWORD GROUP | +38,6 pts | 3 → 8 ▼ | ✓ | ✓ | −2 % |
-| QDT.PA | QUADIENT | +24,5 pts | 4 → 12 ▼ | ✓ | ✓ | −0 % |
-| ATO.PA | ATOS GROUP | +22,1 pts | 5 → 5 | ✓ | · | −54 % |
-| SOP.PA | SOPRA STERIA GROUP | +21,1 pts | 6 → 17 ▼ | ✓ | ✓ | +0 % |
-| CAP.PA | CAPGEMINI | +20,4 pts | 7 → 16 ▼ | ✓ | ✓ | −11 % |
-| ATE.PA | ALTEN | +18,1 pts | 8 → 9 | ✓ | ✓ | +0 % |
-| DSY.PA | DASSAULT SYSTEMES | +6,4 pts | 9 → 19 ▼ | · | · | −9 % |
-| PLNW.PA | PLANISWARE | +4,2 pts | 10 → 15 ▼ | ✓ | ✓ | −5 % |
-| OVH.PA | OVH | +2,8 pts | 11 → 2 ▲ | ✓ | ✓ | +0 % |
-| S30.PA | SOLUTIONS 30 SE | −3,6 pts | 12 → 13 | ✓ | · | −52 % |
-| LSS.PA | LECTRA | −4,5 pts | 13 → 20 ▼ | ✓ | ✓ | −13 % |
-| ALRIB.PA | RIBER | −9,5 pts | 14 → 3 ▲ | ✓ | · | −47 % |
-| STMPA.PA | STMICROELECTRONICS | −14,6 pts | 15 → 11 ▲ | ✓ | · | −39 % |
-| ALSEM.PA | SEMCO TECHNOLOGIES | −15,1 pts | 16 → 6 ▲ | ✓ | · | −26 % |
-| ALKAL.PA | KALRAY | −19,6 pts | 17 → 7 ▲ | ✓ | · | −74 % |
-| XFAB.PA | X-FAB | −28,0 pts | 18 → 14 ▲ | ✓ | · | −59 % |
-| SOI.PA | SOITEC | −29,2 pts | 19 → 10 ▲ | ✓ | · | −43 % |
-| AL2SI.PA | 2CRSI | −39,8 pts | 20 → 18 | · | · | −67 % |
-| ALCPB.PA | CAPITAL B | −53,1 pts | 21 → 21 | · | · | −68 % |
+| WAVE.PA | WAVESTONE | +50,3 pts | 1 → 2 | ✓ | · | −23 % |
+| AUB.PA | AUBAY | +47,7 pts | 2 → 1 | ✓ | ✓ | −1 % |
+| SWP.PA | SWORD GROUP | +40,7 pts | 3 → 6 | ✓ | ✓ | +0 % |
+| ATO.PA | ATOS GROUP | +34,5 pts | 4 → 3 | ✓ | · | −52 % |
+| SOP.PA | SOPRA STERIA GROUP | +20,2 pts | 5 → 16 ▼ | ✓ | ✓ | +0 % |
+| CAP.PA | CAPGEMINI | +18,7 pts | 6 → 12 ▼ | ✓ | ✓ | −10 % |
+| ATE.PA | ALTEN | +14,5 pts | 7 → 7 | ✓ | ✓ | +0 % |
+| QDT.PA | QUADIENT | +12,4 pts | 8 → 11 | ✓ | ✓ | −0 % |
+| DSY.PA | DASSAULT SYSTEMES | +7,5 pts | 9 → 17 ▼ | ✓ | ✓ | −8 % |
+| PLNW.PA | PLANISWARE | +3,1 pts | 10 → 15 ▼ | ✓ | ✓ | −4 % |
+| OVH.PA | OVH | +3,0 pts | 11 → 4 ▲ | ✓ | ✓ | +0 % |
+| S30.PA | SOLUTIONS 30 SE | −3,9 pts | 12 → 10 | ✓ | · | −51 % |
+| LSS.PA | LECTRA | −6,2 pts | 13 → 18 ▼ | ✓ | ✓ | −13 % |
+| ALRIB.PA | RIBER | −16,4 pts | 14 → 5 ▲ | ✓ | · | −47 % |
+| STMPA.PA | STMICROELECTRONICS | −18,9 pts | 15 → 13 | ✓ | · | −39 % |
+| ALSEM.PA | SEMCO TECHNOLOGIES | −22,8 pts | 16 → 9 ▲ | ✓ | · | −29 % |
+| ALKAL.PA | KALRAY | −27,0 pts | 17 → 8 ▲ | ✓ | · | −75 % |
+| XFAB.PA | X-FAB | −36,1 pts | 18 → 19 | ✓ | · | −59 % |
+| SOI.PA | SOITEC | −37,1 pts | 19 → 14 ▲ | ✓ | · | −42 % |
+| AL2SI.PA | 2CRSI | −40,8 pts | 20 → 20 | · | · | −67 % |
+| ALCPB.PA | CAPITAL B | −55,7 pts | 21 → 21 | · | · | −68 % |
 
 </details>
 
@@ -274,14 +274,14 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| VIRI.PA | VIRIDIEN | +21,4 pts | 1 → 1 | ✓ | · | −25 % |
-| TE.PA | TECHNIP ENERGIES | +19,0 pts | 2 → 4 ▼ | ✓ | ✓ | −8 % |
-| TTE.PA | TOTALENERGIES | −4,8 pts | 3 → 6 ▼ | ✓ | ✓ | −6 % |
-| GTT.PA | GTT | −9,5 pts | 4 → 2 ▲ | ✓ | · | −6 % |
-| VK.PA | VALLOUREC | −19,4 pts | 5 → 5 | · | · | −39 % |
-| MAU.PA | MAUREL ET PROM | −25,8 pts | 6 → 7 | · | · | −40 % |
-| NAE.PA | North Atlantic En. | −30,3 pts | 7 → 8 | ✓ | ✓ | −32 % |
-| ALHAF.PA | HAFFNER ENERGY | −39,0 pts | 8 → 3 ▲ | · | · | −32 % |
+| TE.PA | TECHNIP ENERGIES | +18,5 pts | 1 → 5 ▼ | ✓ | ✓ | −8 % |
+| VIRI.PA | VIRIDIEN | +17,3 pts | 2 → 1 | ✓ | · | −25 % |
+| TTE.PA | TOTALENERGIES | −4,1 pts | 3 → 6 ▼ | ✓ | ✓ | −6 % |
+| GTT.PA | GTT | −10,2 pts | 4 → 3 | ✓ | · | −6 % |
+| VK.PA | VALLOUREC | −17,9 pts | 5 → 4 | · | · | −39 % |
+| MAU.PA | MAUREL ET PROM | −26,2 pts | 6 → 8 ▼ | · | · | −40 % |
+| NAE.PA | North Atlantic En. | −27,7 pts | 7 → 7 | ✓ | ✓ | −31 % |
+| ALHAF.PA | HAFFNER ENERGY | −35,8 pts | 8 → 2 ▲ | · | · | −31 % |
 
 </details>
 
@@ -290,11 +290,11 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 
 | Ticker | Société | Perf. 13 sem. vs marché | Rang secteur 3 m → 1 m | > MM50 | MM50 > MM200 | Vs plus haut 52 s. |
 |---|---|---:|:---:|:---:|:---:|---:|
-| NK.PA | IMERYS | +6,0 pts | 1 → 1 | ✓ | ✓ | −5 % |
-| RBT.PA | ROBERTET | +5,2 pts | 2 → 3 | ✓ | ✓ | −7 % |
-| AI.PA | AIR LIQUIDE | +3,9 pts | 3 → 5 ▼ | · | · | −5 % |
-| AKE.PA | ARKEMA | −8,0 pts | 4 → 2 ▲ | · | · | −12 % |
-| ERA.PA | ERAMET | −68,0 pts | 5 → 4 | · | · | −80 % |
+| NK.PA | IMERYS | +4,1 pts | 1 → 1 | ✓ | ✓ | −5 % |
+| RBT.PA | ROBERTET | +2,8 pts | 2 → 3 | ✓ | ✓ | −7 % |
+| AI.PA | AIR LIQUIDE | +1,8 pts | 3 → 4 | ✓ | ✓ | −4 % |
+| AKE.PA | ARKEMA | −9,0 pts | 4 → 2 ▲ | · | · | −12 % |
+| ERA.PA | ERAMET | −70,0 pts | 5 → 5 | · | · | −80 % |
 
 </details>
 
@@ -306,4 +306,4 @@ _Rang secteur 3 m → 1 m : place du titre dans son secteur sur 13 semaines, pui
 - **Un secteur en rotation n'est pas un achat.** C'est un endroit où chercher : croiser avec les screeners et setups du marché.
 
 ---
-*Dernière séance : 29/12/2026. Généré le 31/12/2026 02:43 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
+*Dernière séance : 30/12/2026. Généré le 31/12/2026 12:03 UTC. Travail d'analyse quantitative, sans valeur de conseil en investissement.*
