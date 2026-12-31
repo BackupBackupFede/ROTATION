@@ -1,5 +1,7 @@
 # ROTATION — rotation sectorielle FR et US
 
+[Tous les projets](https://github.com/BackupBackupFede)
+
 Repère le secteur qui **monte** dans le classement (la rotation qui commence) et le leader qui s'essouffle. Pas le premier : le premier a déjà tourné.
 
 Tourne tout seul sur GitHub Actions du lundi au vendredi soir (cron 22 h 17 UTC, départ réel souvent retardé par GitHub). Un **message Telegram** part uniquement le soir où un signal apparaît (secrets `TELEGRAM_TOKEN` et `TELEGRAM_CHAT_ID`, les mêmes que tes scanners FR).
@@ -33,3 +35,7 @@ Les secteurs bougent peu : un rafraîchissement par an suffit.
 - Un secteur en rotation indique où chercher, pas quoi acheter.
 
 *Travail d'analyse quantitative, sans valeur de conseil en investissement.*
+
+---
+
+Voir aussi : [FRESH_TAPE](https://github.com/BackupBackupFede/FRESH_TAPE) · [TCG_PREORDER](https://github.com/BackupBackupFede/TCG_PREORDER)
